@@ -49,6 +49,11 @@
     const via = c.via && c.via.length ? ` (${c.via.join(", ")})` : "";
     return `${c.stops} stop${c.stops > 1 ? "s" : ""}${via}`;
   }
+  function landsText(q) {  // BTG knows when the return lands
+    if (!q.return_lands) return null;
+    const d = new Date(q.return_lands);
+    return "back " + d.toLocaleDateString("en-GB", { weekday: "short" }) + " " + q.return_lands.slice(11, 16);
+  }
   function flightMeta(c, multiRoute) {
     return [
       multiRoute ? `${c.origin} → ${c.destination}` : null,
@@ -63,7 +68,8 @@
     const g = c.price != null ? { source: "Google Flights", price: c.price, airlines: c.airlines, stops: c.stops,
       via: c.via, depart_time: c.depart_time, checked_at: c.checked_at, url: c.google_url } : null;
     const b = c.btg && c.btg.price != null ? { source: "BTG", price: c.btg.price, airlines: c.btg.airlines,
-      stops: c.btg.stops, via: c.btg.via, depart_time: c.btg.depart_time, checked_at: c.btg.checked_at, url: c.btg_url } : null;
+      stops: c.btg.stops, via: c.btg.via, depart_time: c.btg.depart_time, return_lands: c.btg.return_lands,
+      checked_at: c.btg.checked_at, url: c.btg_url } : null;
     const win = g && b ? (b.price < g.price ? b : g) : (g || b);
     return win ? { ...c, ...win, google: g, btgq: b } : null;
   }
@@ -260,6 +266,7 @@
       trip.depart_after != null ? `leaves after ${String(trip.depart_after).padStart(2, "0")}:00` : null,
       trip.depart_before != null ? `leaves before ${String(trip.depart_before).padStart(2, "0")}:00` : null,
       trip.nights ? (trip.nights[0] === trip.nights[1] ? `${trip.nights[0]} nights` : `${trip.nights[0]}–${trip.nights[1]} nights`) : "one-way",
+      trip.home_by ? `home by ${trip.home_by}` : null,
       trip.max_stops === "fewest" ? "fewest stops" : trip.max_stops === 0 ? "nonstop" : trip.max_stops != null ? `max ${trip.max_stops} stop${trip.max_stops > 1 ? "s" : ""}` : null,
       `${trip.adults} adult${trip.adults > 1 ? "s" : ""}`,
       `${shortDay(parseDay(trip.depart_from))} – ${shortDay(parseDay(trip.depart_to))} ${trip.depart_to.slice(0, 4)}`,
@@ -274,7 +281,7 @@
       return out;
     }
 
-    const lowest = rows.length ? rows.reduce((a, b) => (b.price < a.price ? b : a)) : null;
+    const lowest = liveRows.length ? liveRows.reduce((a, b) => (b.price < a.price ? b : a)) : null;
     // change vs ~7 days ago (or since the first run)
     let change = null, changeNote = "";
     if (runPts.length > 1) {
@@ -400,7 +407,7 @@
         h("span", { class: "src-name" }, name),
         h("span", { class: "src-price" }, q ? brl(q.price) : "—"),
         h("span", { class: "src-note" }, q
-          ? [(q.airlines || []).join(" / "), stopsText(q), `checked ${ago(new Date(q.checked_at))}`].filter(Boolean).join(" · ")
+          ? [(q.airlines || []).join(" / "), stopsText(q), landsText(q), `checked ${ago(new Date(q.checked_at))}`].filter(Boolean).join(" · ")
           : (name === "BTG" && c.btg_checked_at ? `no matching flights · checked ${ago(new Date(c.btg_checked_at))}`
              : name === "BTG" ? "not checked yet" : "no price this run")));
       // one point per check: the cheaper source at that check
