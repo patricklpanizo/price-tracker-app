@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Flights</title>
+  <meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Flights">
+  <meta name="referrer" content="no-referrer">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Flights</h1>
+      <p id="updated" class="muted" aria-live="polite"></p>
+    </div>
+    <div class="topbar-actions">
+      <button id="refresh" class="icon-btn" aria-label="Refresh">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg>
+      </button>
+      <button id="open-settings" class="icon-btn" aria-label="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="app">
+    <div id="banner" class="banner" hidden></div>
+    <nav id="trip-tabs" class="tabs" hidden></nav>
+    <div id="content"></div>
+  </main>
+
+  <dialog id="settings">
+    <form method="dialog" id="settings-form">
+      <h2>Connect to your tracker</h2>
+      <p class="muted">The app reads your price data straight from your private GitHub repository.
+        The key is stored only on this phone.</p>
+      <label>Repository
+        <input id="repo" name="repo" autocomplete="off" autocapitalize="off" spellcheck="false"
+               placeholder="owner/repository" required>
+      </label>
+      <label>GitHub key (fine-grained token, read-only)
+        <input id="token" name="token" type="password" autocomplete="off" autocapitalize="off"
+               spellcheck="false" placeholder="github_pat_…">
+      </label>
+      <p id="settings-error" class="error" role="alert"></p>
+      <details>
+        <summary>How do I get a key?</summary>
+        <ol>
+          <li>On github.com open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens</b>, then <b>Generate new token</b>.</li>
+          <li>Name it “Flights app”. Pick an expiration (up to 1 year).</li>
+          <li>Repository access: <b>Only select repositories</b> → your tracker repository.</li>
+          <li>Permissions → Repository permissions → <b>Contents: Read-only</b>. Nothing else.</li>
+          <li>Generate, copy the key, paste it above.</li>
+        </ol>
+      </details>
+      <div class="dialog-actions">
+        <button type="button" id="forget" class="btn ghost">Remove key</button>
+        <button type="submit" id="save" class="btn primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
