@@ -47,7 +47,7 @@
         <input id="repo" name="repo" autocomplete="off" autocapitalize="off" spellcheck="false"
                placeholder="owner/repository" required>
       </label>
-      <label>GitHub key (fine-grained token, read-only)
+      <label>GitHub key (fine-grained token)
         <input id="token" name="token" type="password" autocomplete="off" autocapitalize="off"
                spellcheck="false" placeholder="github_pat_…">
       </label>
@@ -58,7 +58,7 @@
           <li>On github.com open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens</b>, then <b>Generate new token</b>.</li>
           <li>Name it “Flights app”. Pick an expiration (up to 1 year).</li>
           <li>Repository access: <b>Only select repositories</b> → your tracker repository.</li>
-          <li>Permissions → Repository permissions → <b>Contents: Read-only</b>. Nothing else.</li>
+          <li>Permissions → Repository permissions → <b>Contents: Read and write</b> (the app saves destinations you add). Nothing else.</li>
           <li>Generate, copy the key, paste it above.</li>
         </ol>
       </details>
@@ -68,6 +68,8 @@
       </div>
     </form>
   </dialog>
+
+  <dialog id="trip-dialog" class="trip-dialog" aria-labelledby="trip-dialog-title"></dialog>
 
   <script src="charts.js"></script>
   <script src="app.js"></script>

@@ -18,8 +18,8 @@
                view: localStorage.getItem("ft.view") || "flights", showOther: false };
   // colour theme per destination (see style.css); unknown cities take the next one in turn
   const THEMES = { SYD: "sky", BKK: "sunset", HKG: "neon" };
-  const THEME_ORDER = ["sky", "sunset", "neon", "jungle"];
-  const themeOf = (trip, i) => THEMES[trip.destinations[0]] || THEME_ORDER[i % THEME_ORDER.length];
+  const THEME_ORDER = ["sky", "sunset", "neon", "jungle", "berry", "gold", "ocean", "rose"];
+  const themeOf = (trip, i) => THEMES[trip.destinations[0]] || trip.theme || THEME_ORDER[i % THEME_ORDER.length];
   const cityOf = trip => (data.content && data.content.cities && data.content.cities[trip.destinations[0]]) || null;
   let data = null;       // { dashboard, prices: [rows], fetchedAt }
   let lastFetch = 0;
@@ -112,18 +112,23 @@
   /* ── data loading ───────────────────────────────────────── */
   class ApiError extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 
-  async function api(path, raw = true) {
+  async function api(path, raw = true, method = "GET", body = null) {
     const res = await fetch(`https://api.github.com/repos/${store.repo}${path}`, {
+      method,
       headers: {
         Authorization: `Bearer ${store.token}`,
         Accept: raw ? "application/vnd.github.raw+json" : "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
+        ...(body ? { "Content-Type": "application/json" } : {}),
       },
+      body: body ? JSON.stringify(body) : undefined,
       cache: "no-store",
     });
     if (!res.ok) throw new ApiError(res.status, `GitHub answered ${res.status}`);
     return res.text();
   }
+  const b64enc = s => { let bin = ""; for (const b of new TextEncoder().encode(s)) bin += String.fromCharCode(b); return btoa(bin); };
+  const b64dec = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g, "")), c => c.charCodeAt(0)));
 
   function parseCSV(text) {
     const rows = []; let row = [], field = "", q = false;
@@ -162,7 +167,10 @@
       let content = null;  // weather + events written for each city (content/cities.json)
       try { content = JSON.parse(await api("/contents/content/cities.json")); }
       catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      data = { dashboard: dash, prices, btgPrices, content, fetchedAt: Date.now() };
+      let tripsFile = null;  // the destinations list the app edits (trips.json)
+      try { tripsFile = JSON.parse(await api("/contents/trips.json")); }
+      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
+      data = { dashboard: dash, prices, btgPrices, content, tripsFile, fetchedAt: Date.now() };
       store.cache = data;
       lastFetch = Date.now();
       render();
@@ -202,6 +210,36 @@
     if (msgs.length) b.append(h("span", { class: "dot", "aria-hidden": "true" }), h("div", null, ...msgs.map(m => h("div", null, m))));
   }
 
+  /* trips.json is what you chose; dashboard.json is what the tracker has checked so far.
+     A destination added in the app shows straight away, marked as waiting for its first check. */
+  const WD = { mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun" };
+  function tripsForView() {
+    const dashTrips = data.dashboard.trips || [];
+    if (!data.tripsFile || !Array.isArray(data.tripsFile.trips)) return dashTrips;
+    const hour = v => (v == null ? null : parseInt(String(v), 10));
+    return data.tripsFile.trips.filter(t => t.enabled !== false && t.depart_to >= isoToday()).map(t => {
+      const nights = t.nights == null ? null : Array.isArray(t.nights) ? t.nights : [t.nights, t.nights];
+      const base = {
+        name: t.name, origins: t.origins.map(c => c.toUpperCase()), destinations: t.destinations.map(c => c.toUpperCase()),
+        depart_from: t.depart_from, depart_to: t.depart_to,
+        depart_weekdays: t.depart_weekdays ? t.depart_weekdays.map(d => WD[String(d).slice(0, 3).toLowerCase()]) : null,
+        depart_after: hour(t.depart_after), depart_before: hour(t.depart_before), nights, adults: t.adults || 1,
+        max_stops: t.max_stops ?? null, alert_below: t.alert_below ?? null,
+        home_by: t.home_by ? String(t.home_by).replace(/^(\w)(\w\w)\w*/, (m, a, b) => a.toUpperCase() + b) : null,
+        place: t.place || null, theme: t.theme || null, file: t,
+      };
+      const dash = dashTrips.find(d => d.name === t.name);
+      if (!dash) return { ...base, current: [], pending: true };
+      const days = c => Math.round((parseDay(c.return) - parseDay(c.depart)) / 864e5);
+      const current = (dash.current || []).filter(c => c.depart >= base.depart_from && c.depart <= base.depart_to &&
+        base.origins.includes(c.origin) && base.destinations.includes(c.destination) &&
+        (!nights || (c.return && days(c) >= nights[0] && days(c) <= nights[1])));
+      return { ...dash, ...base, current, pending: false };
+    });
+  }
+  const isoToday = () => iso(new Date());
+
+  let refreshTimer = null;
   function render(offlineNote) {
     const dash = data.dashboard;
     const updated = new Date(dash.updated_at);
@@ -212,14 +250,28 @@
     if ((Date.now() - updated) / 3.6e6 > STALE_HOURS)
       banners.push(`No new prices for ${ago(updated).replace(" ago", "")}. Check the Actions tab on GitHub.`);
     if (dash.tracker_trouble) banners.push("Google has been blocking most searches lately, so some prices may be out of date.");
+    const trips = tripsForView();
+    const waiting = trips.filter(t => t.pending || (t.place && !cityOf(t)));
+    if (ui.notice && !waiting.length) ui.notice = null;
+    if (ui.notice) banners.push(ui.notice);
     setBanner(banners);
+    // while a new destination waits for its first check, look again every 2 minutes
+    clearTimeout(refreshTimer);
+    if (waiting.length) refreshTimer = setTimeout(() => { if (document.visibilityState === "visible") load(); }, 120e3);
 
-    const trips = dash.trips || [];
-    if (!trips.length) { renderMessage("No trips", "Add a trip to config.yaml in your tracker repository."); return; }
+    const tabs = $("trip-tabs");
+    const addTab = h("button", { class: "tab-add", onclick: () => openTripEditor(), "aria-label": "Add a destination" },
+      h("span", { class: "tab-name" }, "＋ Add"), h("span", { class: "tab-price" }, "destination"));
+    if (!trips.length) {
+      tabs.hidden = false;
+      tabs.replaceChildren(addTab);
+      document.body.className = "theme-sky";
+      renderMessage("No destinations yet", "Tap ＋ Add to choose a city to track.");
+      return;
+    }
     if (!ui.trip) ui.trip = localStorage.getItem("ft.trip");
     if (!trips.find(t => t.name === ui.trip)) ui.trip = trips[0].name;
-    const tabs = $("trip-tabs");
-    tabs.hidden = trips.length < 2;
+    tabs.hidden = false;
     tabs.setAttribute("role", "tablist");
     tabs.setAttribute("aria-label", "Destinations");
     tabs.replaceChildren(...trips.map((t, i) => {
@@ -233,11 +285,14 @@
           ui.open.clear(); ui.selectedDepart = null; render(); window.scrollTo({ top: 0 });
         },
       },
-        h("span", { class: "tab-name" }, city ? `${city.emoji} ${t.name}` : t.name),
-        h("span", { class: "tab-price" }, cheapest != null ? (hit ? "✓ " : "") + "from " + brl(cheapest) : "no prices yet"));
-    }));
+        h("span", { class: "tab-name" }, city ? `${city.emoji} ${t.name}` : t.place ? `${flagOf(t.place.country_code)} ${t.name}` : t.name),
+        h("span", { class: "tab-price" }, cheapest != null ? (hit ? "✓ " : "") + "from " + brl(cheapest)
+          : t.pending ? "⏳ first check…" : "no prices yet"));
+    }), ...(data.tripsFile ? [addTab] : []));
 
     const trip = trips.find(t => t.name === ui.trip);
+    const sel = tabs.querySelector('[aria-selected="true"]');
+    if (sel) requestAnimationFrame(() => sel.scrollIntoView({ block: "nearest", inline: "nearest" }));
     const theme = themeOf(trip, trips.indexOf(trip));
     document.body.className = "theme-" + theme;
     const views = [["flights", "✈️", "Flights"], ["weather", "☀️", "Weather"], ["events", "🎉", "Events"]];
@@ -272,10 +327,13 @@
       h("div", { class: "cb-top" },
         h("div", null,
           h("p", { class: "cb-kicker" }, `${trip.origins.join(" / ")} → ${trip.destinations.join(" / ")}` +
-            (city ? ` · ${city.country}` : "")),
-          h("h2", { class: "cb-name" }, city ? `${trip.name} ${city.emoji}` : trip.name),
-          city ? h("p", { class: "cb-tag" }, city.tagline) : null),
-        best ? h("div", { class: "cb-price" }, h("span", null, "from"), h("strong", null, brl(best.price))) : null),
+            (city ? ` · ${city.country}` : trip.place && trip.place.country ? ` · ${trip.place.country}` : "")),
+          h("h2", { class: "cb-name" }, city ? `${trip.name} ${city.emoji}` : trip.place ? `${trip.name} ${flagOf(trip.place.country_code)}` : trip.name),
+          city && city.tagline ? h("p", { class: "cb-tag" }, city.tagline)
+            : trip.place ? h("p", { class: "cb-tag" }, [trip.place.airport, trip.place.country].filter(Boolean).join(" · ")) : null),
+        h("div", { class: "cb-side" },
+          best ? h("div", { class: "cb-price" }, h("span", null, "from"), h("strong", null, brl(best.price))) : null,
+          trip.file ? h("button", { class: "cb-edit", onclick: () => openTripEditor(trip), "aria-label": `Edit ${trip.name}` }, "✏️ Edit") : null)),
       h("div", { class: "chips" },
         h("span", { class: "chip" }, `📅 ${shortDay(parseDay(trip.depart_from))} – ${shortDay(parseDay(trip.depart_to))} ${trip.depart_to.slice(0, 4)}`),
         ...rulesText(trip).map(r => h("span", { class: "chip" }, r))));
@@ -312,7 +370,10 @@
 
     const summary = h("section", { class: "card summary" });
     if (!best) {
-      summary.append(h("p", { class: "muted" }, "No prices found yet for this trip. They'll appear after the next run."));
+      summary.append(trip.pending
+        ? h("div", null, h("p", { class: "hero-label" }, "⏳ First check in progress"),
+            h("p", null, `The tracker is looking up flights to ${trip.name} now. Prices usually appear within 15–20 minutes; this page refreshes by itself.`))
+        : h("p", { class: "muted" }, "No prices found yet for this trip. They'll appear after the next run."));
       out.push(summary);
       return out;
     }
@@ -545,12 +606,23 @@
         e.url ? h("a", { class: "ev-link", href: e.url, target: "_blank", rel: "noopener" }, "More info ↗") : null));
 
     const out = [];
-    out.push(h("section", { class: "card events-head" },
+    const researched = !city.auto || (city.research && city.research.status === "done");
+    if (researched) out.push(h("section", { class: "card events-head" },
       h("p", { class: "eyebrow" }, "🎉 What's on while you're there"),
       h("p", { class: "ev-summary" }, during.length
         ? `${during.length} event${during.length > 1 ? "s" : ""} during your dates` + (mine ? ` — ${mine} for cars, bikes, whisky, cigars or watches.` : ".")
         : "No big events found during your dates yet."),
-      h("p", { class: "muted small" }, data.content.note)));
+      h("p", { class: "muted small" }, !city.auto ? data.content.note
+        : city.research && city.research.status === "done"
+          ? `Researched by Claude with web search on ${shortDay(parseDay(city.research.at))}. Check dates on the official sites before booking.`
+          : "")));
+    if (city.auto && (!city.research || city.research.status !== "done")) {
+      out.push(h("section", { class: "card" },
+        h("h2", null, "🔎 Not researched yet"),
+        h("p", null, city.research && city.research.status === "no_key"
+          ? "Events and curiosities for new cities are researched by Claude with web search. To turn that on, add an ANTHROPIC_API_KEY secret to your tracker repository (see its README). Weather is already here."
+          : "Events for this city are being researched; they'll appear after the next check.")));
+    }
     out.push(...during.map(card));
     if (later.length) {
       out.push(h("button", { class: "btn more", "aria-expanded": String(ui.showOther), onclick: () => { ui.showOther = !ui.showOther; render(); } },
@@ -622,6 +694,216 @@
   }
 
   function drawCharts() { for (const job of chartJobs) job(); }
+
+  /* ── add / edit destinations (saved to trips.json in the tracker repository) ── */
+  let airports = null;
+  async function loadAirports() {
+    if (!airports) {
+      const res = await fetch("airports.json");
+      if (!res.ok) throw new Error("Couldn't load the airport list");
+      airports = (await res.json()).airports.map(a => ({
+        iata: a[0], city: a[1].replace(/\s*\(.*\)\s*$/, ""), name: a[2], country: a[3], cc: a[4], lat: a[5], lon: a[6], big: a[7],
+        key: norm([a[0], a[1], a[2], a[3], a[8] || ""].join(" ")),
+      }));
+    }
+    return airports;
+  }
+  const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  function searchAirports(q) {
+    q = norm(q.trim());
+    if (q.length < 2) return [];
+    const words = q.split(/\s+/);
+    const scored = [];
+    for (const a of airports) {
+      if (!words.every(w => a.key.includes(w))) continue;
+      const score = (a.iata.toLowerCase() === q ? 0 : norm(a.city).startsWith(q) ? 1 : norm(a.name).includes(q) ? 2 : 3) - a.big * 0.5;
+      scored.push([score, a]);
+    }
+    return scored.sort((x, y) => x[0] - y[0]).slice(0, 8).map(x => x[1]);
+  }
+  const flagOf = cc => (cc && /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(...[...cc].map(c => 0x1f1e6 + c.charCodeAt(0) - 65)) : "📍");
+
+  async function readTripsFile() {
+    const j = JSON.parse(await api("/contents/trips.json", false));
+    return { sha: j.sha, json: JSON.parse(b64dec(j.content)) };
+  }
+  async function writeTrips(change, message) {
+    for (let attempt = 0; ; attempt++) {
+      const f = await readTripsFile();
+      change(f.json.trips);
+      try {
+        await api("/contents/trips.json", false, "PUT",
+          { message, content: b64enc(JSON.stringify(f.json, null, 2) + "\n"), sha: f.sha });
+        return f.json;
+      } catch (e) {
+        if (e instanceof ApiError && (e.status === 409 || e.status === 422) && attempt === 0) continue;  // changed meanwhile
+        throw e;
+      }
+    }
+  }
+  function saveError(e) {
+    if (e instanceof ApiError && (e.status === 403 || e.status === 404))
+      return "Your GitHub key can only read. On github.com open Settings → Developer settings → Fine-grained tokens → your key, " +
+             "set Repository permissions → Contents to “Read and write”, save, and try again (no need to paste the key again).";
+    if (e instanceof ApiError && e.status === 401) return "GitHub didn't accept your key. Paste a new one in Settings.";
+    return "Couldn't save: " + (e.message || e);
+  }
+
+  const WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
+  function openTripEditor(trip) {
+    const dlg = $("trip-dialog");
+    const editing = !!trip;
+    const files = (data.tripsFile && data.tripsFile.trips) || [];
+    const model = files[0] || {};  // new trips copy your usual rules from the first one
+    const src = editing ? trip.file : {
+      origins: model.origins || ["GRU"], depart_weekdays: model.depart_weekdays || ["fri"],
+      depart_after: model.depart_after ?? "18:00", nights: model.nights || [11, 11], home_by: model.home_by ?? "wed 08:00",
+      adults: model.adults || 1, max_stops: model.max_stops ?? "fewest",
+    };
+    let place = editing ? { ...(trip.file.place || {}), iata: trip.destinations[0] } : null;
+
+    const field = (label, input, hint) => h("label", null, label, input, hint ? h("span", { class: "hint" }, hint) : null);
+    const err = h("p", { class: "error", role: "alert" });
+    // destination
+    const search = h("input", { type: "search", placeholder: "City or airport, e.g. Tokyo", autocomplete: "off", spellcheck: "false" });
+    const results = h("div", { class: "ap-results", role: "listbox" });
+    const chosen = h("div", { class: "ap-chosen" });
+    const cityName = h("input", { type: "text", maxlength: "40", autocomplete: "off" });
+    const showPlace = () => {
+      chosen.replaceChildren();
+      if (!place) { search.hidden = false; return; }
+      search.hidden = true; results.replaceChildren();
+      chosen.append(h("span", { class: "ap-flag" }, flagOf(place.country_code)),
+        h("span", null, h("strong", null, `${place.airport || place.iata} (${place.iata})`), h("br"), h("span", { class: "muted small" }, place.country || "")),
+        editing ? null : h("button", { type: "button", class: "btn small ghost", onclick: () => { place = null; showPlace(); search.focus(); } }, "Change"));
+    };
+    search.addEventListener("input", async () => {
+      try { await loadAirports(); } catch (e) { err.textContent = e.message; return; }
+      results.replaceChildren(...searchAirports(search.value).map(a => h("button", {
+        type: "button", class: "ap-item", role: "option",
+        onclick: () => {
+          place = { iata: a.iata, city: a.city, country: a.country, country_code: a.cc, airport: a.name, lat: a.lat, lon: a.lon };
+          if (!cityName.value) cityName.value = a.city || a.name;
+          showPlace();
+        },
+      }, h("span", { class: "ap-code" }, a.iata),
+        h("span", null, h("strong", null, a.city || a.name), h("br"), h("span", { class: "muted small" }, `${a.name} · ${a.country}`)))));
+    });
+    // dates and target
+    const from = h("input", { type: "date", required: "", min: isoToday(), value: src.depart_from || "" });
+    const to = h("input", { type: "date", required: "", min: isoToday(), value: src.depart_to || "" });
+    const target = h("input", { type: "text", inputmode: "numeric", placeholder: "e.g. 9000", value: src.alert_below != null ? String(src.alert_below) : "" });
+    const origin = h("input", { type: "text", maxlength: "3", autocapitalize: "characters", autocomplete: "off", value: (src.origins || ["GRU"])[0] });
+    // rules
+    const wdBoxes = WEEKDAYS.map(d => h("input", { type: "checkbox", value: d, checked: (src.depart_weekdays || []).map(x => String(x).slice(0, 3).toLowerCase()).includes(d) ? "" : null }));
+    const hourSel = (val, anyLabel) => h("select", null, h("option", { value: "" }, anyLabel),
+      ...Array.from({ length: 24 }, (_, i) => h("option", { value: String(i), selected: val != null && parseInt(val, 10) === i ? "" : null }, `${String(i).padStart(2, "0")}:00`)));
+    const after = hourSel(src.depart_after, "Any time");
+    const nightsIn = h("input", { type: "number", min: "1", max: "60", value: String((src.nights && (Array.isArray(src.nights) ? src.nights[1] : src.nights)) || 11) });
+    const [hbDay, hbTime] = src.home_by ? String(src.home_by).toLowerCase().split(/\s+/) : ["", "08:00"];
+    const homeDay = h("select", null, h("option", { value: "" }, "No limit"),
+      ...WEEKDAYS.map(d => h("option", { value: d, selected: hbDay.startsWith(d) ? "" : null }, WD[d])));
+    const homeTime = h("input", { type: "time", value: hbTime || "08:00", step: "900" });
+    const stops = h("select", null, ...[["fewest", "Fewest"], ["0", "Nonstop only"], ["1", "Up to 1 stop"], ["2", "Up to 2 stops"], ["", "Any"]]
+      .map(([v, l]) => h("option", { value: v, selected: String(src.max_stops ?? "") === v ? "" : null }, l)));
+    const adults = h("input", { type: "number", min: "1", max: "9", value: String(src.adults || 1) });
+    const save = h("button", { type: "submit", class: "btn primary" }, editing ? "Save changes" : "Add and start tracking");
+
+    const form = h("form", { method: "dialog" },
+      h("h2", { id: "trip-dialog-title" }, editing ? `Edit ${trip.name}` : "Add a destination"),
+      editing ? null : h("p", { class: "muted" }, "Pick the airport. Prices, weather and events appear in about 15 minutes."),
+      field("Destination", h("div", null, search, results, chosen)),
+      editing ? null : field("City name", cityName, "As shown in the app"),
+      h("div", { class: "grid2" }, field("First departure", from), field("Last departure", to)),
+      h("div", { class: "grid2" }, field("Target price (R$)", target, "Alert when the total is at or below"), field("From", origin, "Airport code")),
+      h("details", { class: "rules" }, h("summary", null, "Trip rules"),
+        h("fieldset", { class: "wd" }, h("legend", null, "Leave on"),
+          ...wdBoxes.map((b, i) => h("label", { class: "wd-chip" }, b, h("span", null, WD[WEEKDAYS[i]])))),
+        h("div", { class: "grid2" }, field("Leaves after", after), field("Nights", nightsIn, "Days until the return flight")),
+        h("div", { class: "grid2" }, field("Land home by", homeDay), field("at", homeTime)),
+        h("div", { class: "grid2" }, field("Stops", stops), field("Adults", adults))),
+      err,
+      h("div", { class: "dialog-actions" },
+        editing ? h("button", { type: "button", class: "btn ghost danger", onclick: () => removeTrip(trip, err) }, "Remove")
+                : h("button", { type: "button", class: "btn ghost", onclick: () => dlg.close() }, "Cancel"),
+        save));
+
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      err.textContent = "";
+      if (!place) { err.textContent = "Choose the destination airport."; return; }
+      if (!from.value || !to.value) { err.textContent = "Choose the first and last departure dates."; return; }
+      if (to.value < from.value) { err.textContent = "The last departure is before the first."; return; }
+      if (to.value < isoToday()) { err.textContent = "Those dates are in the past."; return; }
+      const days = WEEKDAYS.filter((d, i) => wdBoxes[i].checked);
+      const tval = target.value.replace(/[^\d]/g, "");
+      const orig = origin.value.trim().toUpperCase();
+      if (!/^[A-Z]{3}$/.test(orig)) { err.textContent = "“From” should be a 3-letter airport code, like GRU."; return; }
+      const n = parseInt(nightsIn.value, 10);
+      if (!(n >= 1 && n <= 60)) { err.textContent = "Nights should be between 1 and 60."; return; }
+      const rules = {
+        origins: [orig], destinations: [place.iata],
+        depart_from: from.value, depart_to: to.value,
+        ...(days.length && days.length < 7 ? { depart_weekdays: days } : {}),
+        ...(after.value !== "" ? { depart_after: `${after.value.padStart(2, "0")}:00` } : {}),
+        nights: [n, n],
+        ...(homeDay.value ? { home_by: `${homeDay.value} ${homeTime.value || "08:00"}` } : {}),
+        adults: Math.min(9, Math.max(1, parseInt(adults.value, 10) || 1)),
+        ...(stops.value === "fewest" ? { max_stops: "fewest" } : stops.value !== "" ? { max_stops: +stops.value } : {}),
+        ...(tval ? { alert_below: +tval } : {}),
+      };
+      save.disabled = true; save.textContent = "Saving…";
+      try {
+        let name;
+        const json = await writeTrips(list => {
+          if (editing) {
+            const i = list.findIndex(t => t.name === trip.name);
+            if (i < 0) throw new Error(`${trip.name} isn't in trips.json any more`);
+            const keep = { name: list[i].name, place: list[i].place, theme: list[i].theme, enabled: list[i].enabled };
+            list[i] = Object.fromEntries(Object.entries({ ...keep, ...rules }).filter(([, v]) => v !== undefined));
+            name = trip.name;
+          } else {
+            const base = (cityName.value.trim() || place.city || place.iata).replace(/\s+/g, " ");
+            name = base;
+            for (let k = 2; list.some(t => t.name.toLowerCase() === name.toLowerCase()); k++) name = `${base} ${k}`;
+            const used = new Set(list.map(t => t.theme));
+            const theme = THEME_ORDER.find(t => !used.has(t)) || THEME_ORDER[list.length % THEME_ORDER.length];
+            const { iata, ...where } = place;
+            list.push({ name, ...rules, enabled: true, theme, place: { ...where, city: base } });
+          }
+        }, editing ? `App: change ${trip.name}` : `App: add ${place.city || place.iata}`);
+        data.tripsFile = json;
+        store.cache = data;
+        ui.trip = name; localStorage.setItem("ft.trip", name);
+        ui.view = "flights";
+        ui.notice = editing ? `Saved. ${name} is being re-checked with the new settings.`
+          : `${name} added. The tracker is checking it now: prices, weather and events appear in about 15 minutes.`;
+        dlg.close();
+        render(); window.scrollTo({ top: 0 });
+      } catch (e2) {
+        err.textContent = saveError(e2);
+      } finally { save.disabled = false; save.textContent = editing ? "Save changes" : "Add and start tracking"; }
+    });
+
+    dlg.replaceChildren(h("button", { type: "button", class: "dlg-close", "aria-label": "Close", onclick: () => dlg.close() }, "✕"), form);
+    showPlace();
+    dlg.showModal();
+    if (!editing) setTimeout(() => search.focus(), 50);
+  }
+
+  async function removeTrip(trip, err) {
+    if (!confirm(`Stop tracking ${trip.name}? Its price history stays saved.`)) return;
+    try {
+      data.tripsFile = await writeTrips(list => {
+        const i = list.findIndex(t => t.name === trip.name);
+        if (i >= 0) list.splice(i, 1);
+      }, `App: remove ${trip.name}`);
+      store.cache = data;
+      ui.trip = null; localStorage.removeItem("ft.trip");
+      $("trip-dialog").close();
+      render(); window.scrollTo({ top: 0 });
+    } catch (e) { err.textContent = saveError(e); }
+  }
 
   /* ── settings ───────────────────────────────────────────── */
   function openSettings(error) {
