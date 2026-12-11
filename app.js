@@ -179,13 +179,25 @@
 
     const trips = dash.trips || [];
     if (!trips.length) { renderMessage("No trips", "Add a trip to config.yaml in your tracker repository."); return; }
+    if (!ui.trip) ui.trip = localStorage.getItem("ft.trip");
     if (!trips.find(t => t.name === ui.trip)) ui.trip = trips[0].name;
     const tabs = $("trip-tabs");
     tabs.hidden = trips.length < 2;
-    tabs.replaceChildren(...trips.map(t => h("button", {
-      role: "tab", "aria-selected": String(t.name === ui.trip),
-      onclick: () => { ui.trip = t.name; ui.open.clear(); ui.selectedDepart = null; render(); },
-    }, t.name)));
+    tabs.setAttribute("role", "tablist");
+    tabs.setAttribute("aria-label", "Destinations");
+    tabs.replaceChildren(...trips.map(t => {
+      const cheapest = (t.current || []).reduce((m, c) => (m == null || c.price < m ? c.price : m), null);
+      const hit = t.alert_below != null && cheapest != null && cheapest <= t.alert_below;
+      return h("button", {
+        role: "tab", "aria-selected": String(t.name === ui.trip),
+        onclick: () => {
+          ui.trip = t.name; localStorage.setItem("ft.trip", t.name);
+          ui.open.clear(); ui.selectedDepart = null; render(); window.scrollTo({ top: 0 });
+        },
+      },
+        h("span", { class: "tab-name" }, t.name),
+        h("span", { class: "tab-price" }, cheapest != null ? (hit ? "✓ " : "") + "from " + brl(cheapest) : "no prices yet"));
+    }));
 
     const trip = trips.find(t => t.name === ui.trip);
     $("content").replaceChildren(...tripView(trip));
@@ -248,7 +260,7 @@
       changeNote = older.length ? "vs 7 days ago" : `since ${shortDay(ref.t)}`;
     }
     const target = trip.alert_below;
-    summary.append(
+    summary.append(...[
       h("p", { class: "hero-label" }, "Cheapest right now"),
       h("p", { class: "hero" }, brl(best.price)),
       h("p", { class: "hero-detail" }, tripDates(best)),
@@ -262,7 +274,8 @@
              trip.adults > 1 ? null : change)),
       h("div", { class: "actions" },
         h("a", { class: "btn primary", href: best.google_url, target: "_blank", rel: "noopener" }, "Google Flights"),
-        h("a", { class: "btn", href: best.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner")));
+        h("a", { class: "btn", href: best.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner")),
+    ].filter(Boolean));
     out.push(summary);
 
     /* over-time chart */
