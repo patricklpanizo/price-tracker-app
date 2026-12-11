@@ -5,15 +5,22 @@
    charts use red for temperature and blue for rain. */
 :root {
   color-scheme: light;
-  --page: #f6f5fb;
+  --page: #e4f1ff;
   --surface: #ffffff;
-  --surface-2: #f3f2f8;
+  --surface-2: rgba(255, 255, 255, 0.55);
   --ink: #191919;
   --ink-2: #5f5f6b;
-  --grid: #e7e7ee;
+  --grid: rgba(60, 90, 150, 0.12);
   --axis: #c2c2cc;
-  --border: rgba(20, 16, 60, 0.08);
-  --shadow: 0 1px 2px rgba(30, 20, 80, 0.05), 0 8px 24px rgba(30, 20, 80, 0.07);
+  --border: rgba(255, 255, 255, 0.7);
+  --shadow: 0 1px 2px rgba(30, 60, 120, 0.05), 0 10px 30px rgba(30, 60, 120, 0.10);
+  /* liquid glass */
+  --glass: linear-gradient(150deg, rgba(255, 255, 255, 0.74) 0%, rgba(255, 255, 255, 0.42) 100%);
+  --glass-solid: rgba(255, 255, 255, 0.86);
+  --glass-blur: blur(24px) saturate(190%);
+  --glass-edge: inset 0 1px 1px rgba(255, 255, 255, 0.95), inset 0 -1px 1px rgba(255, 255, 255, 0.4),
+                inset 1px 0 1px rgba(255, 255, 255, 0.5), inset -1px 0 1px rgba(255, 255, 255, 0.3);
+  --sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.08) 48%, rgba(255, 255, 255, 0) 52%);
   --good-text: #006c10;
   --bad-text: #c03233;
   --warning: #fbb315;
@@ -21,53 +28,27 @@
   --rain: #257de0;
   --font: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --page: #0c0b14;
-    --surface: #17161f;
-    --surface-2: #211f2b;
-    --ink: #efefef;
-    --ink-2: #a3a1ae;
-    --grid: #2d2b37;
-    --axis: #4a4856;
-    --border: rgba(255, 255, 255, 0.08);
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.35);
-    --good-text: #53c556;
-    --bad-text: #eb6263;
-    --temp: #eb6263;
-    --rain: #338ced;
-  }
-}
-
 /* destination themes */
 .theme-sky {
   --grad: linear-gradient(135deg, #0b7285 0%, #1971c2 55%, #5f3dc4 100%);
   --series: #257de0; --series-strong: #1757ac; --series-wash: rgba(37, 125, 224, 0.12);
-  --tint: #e7f1fd; --glow-1: rgba(21, 170, 191, 0.22); --glow-2: rgba(95, 61, 196, 0.16);
+  --tint: rgba(37, 125, 224, 0.11); --glow-1: rgba(21, 170, 191, 0.30); --glow-2: rgba(95, 61, 196, 0.24);
 }
 .theme-sunset {
   --grad: linear-gradient(135deg, #e8590c 0%, #d6336c 60%, #9c36b5 100%);
   --series: #f47230; --series-strong: #b5441a; --series-wash: rgba(244, 114, 48, 0.13);
-  --tint: #fff0e8; --glow-1: rgba(247, 103, 7, 0.20); --glow-2: rgba(214, 51, 108, 0.16);
+  --tint: rgba(244, 114, 48, 0.12); --glow-1: rgba(247, 103, 7, 0.30); --glow-2: rgba(214, 51, 108, 0.24);
 }
 .theme-neon {
   --grad: linear-gradient(135deg, #c92a2a 0%, #d6336c 45%, #6741d9 100%);
   --series: #6a4ce2; --series-strong: #4a2fb8; --series-wash: rgba(106, 76, 226, 0.12);
-  --tint: #f0ecfd; --glow-1: rgba(214, 51, 108, 0.18); --glow-2: rgba(103, 65, 217, 0.20);
+  --tint: rgba(106, 76, 226, 0.11); --glow-1: rgba(214, 51, 108, 0.18); --glow-2: rgba(103, 65, 217, 0.24);
 }
 .theme-jungle {
   --grad: linear-gradient(135deg, #087f5b 0%, #0ca678 50%, #1971c2 100%);
   --series: #00b894; --series-strong: #00775f; --series-wash: rgba(0, 184, 148, 0.12);
-  --tint: #e3f8f2; --glow-1: rgba(12, 166, 120, 0.20); --glow-2: rgba(25, 113, 194, 0.15);
+  --tint: rgba(0, 184, 148, 0.12); --glow-1: rgba(12, 166, 120, 0.30); --glow-2: rgba(25, 113, 194, 0.24);
 }
-@media (prefers-color-scheme: dark) {
-  .theme-sky { --series: #338ced; --series-strong: #84b9f3; --series-wash: rgba(51, 140, 237, 0.16); --tint: rgba(51, 140, 237, 0.14); }
-  .theme-sunset { --series: #e76624; --series-strong: #f5a37a; --series-wash: rgba(231, 102, 36, 0.16); --tint: rgba(231, 102, 36, 0.15); }
-  .theme-neon { --series: #9887ef; --series-strong: #c3b8f7; --series-wash: rgba(152, 135, 239, 0.16); --tint: rgba(152, 135, 239, 0.15); }
-  .theme-jungle { --series: #00a888; --series-strong: #5fd3b8; --series-wash: rgba(0, 168, 136, 0.16); --tint: rgba(0, 168, 136, 0.15); }
-}
-
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
@@ -76,13 +57,19 @@ body {
   min-height: 100vh;
   color: var(--ink);
   font: 15px/1.45 var(--font);
-  background:
-    radial-gradient(900px 520px at -10% -8%, var(--glow-1, rgba(37, 125, 224, 0.18)), transparent 62%),
-    radial-gradient(800px 480px at 110% 4%, var(--glow-2, rgba(214, 51, 108, 0.14)), transparent 58%),
-    var(--page);
-  background-attachment: fixed;
+  background: linear-gradient(180deg, #eaf5ff 0%, #dcecff 55%, #e6f0ff 100%);
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   -webkit-tap-highlight-color: transparent;
+}
+body::before {
+  content: ""; position: fixed; inset: -10vh -10vw; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(42vmax 36vmax at 8% 6%, var(--glow-1, rgba(51, 154, 240, 0.30)), transparent 70%),
+    radial-gradient(40vmax 34vmax at 96% 18%, var(--glow-2, rgba(132, 94, 247, 0.22)), transparent 70%),
+    radial-gradient(38vmax 30vmax at 18% 62%, rgba(102, 217, 232, 0.30), transparent 70%),
+    radial-gradient(36vmax 30vmax at 88% 78%, rgba(247, 131, 172, 0.22), transparent 70%),
+    radial-gradient(30vmax 26vmax at 50% 100%, rgba(255, 212, 59, 0.18), transparent 70%);
+  transition: background 0.4s;
 }
 button, input { font: inherit; color: inherit; }
 a { color: inherit; }
@@ -95,8 +82,8 @@ a { color: inherit; }
   position: sticky; top: 0; z-index: 5;
   display: flex; justify-content: space-between; align-items: center;
   max-width: 680px; margin: 0 auto; padding: 12px 16px 8px;
-  background: color-mix(in srgb, var(--page) 78%, transparent);
-  -webkit-backdrop-filter: saturate(1.6) blur(14px); backdrop-filter: saturate(1.6) blur(14px);
+  background: rgba(234, 245, 255, 0.5);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
 }
 .topbar h1 {
   font-size: 30px; line-height: 1.15; margin: 0; font-weight: 800; letter-spacing: -0.03em;
@@ -377,3 +364,32 @@ dialog li { margin-bottom: 6px; }
 
 .welcome { text-align: center; padding: 40px 16px; }
 .welcome p { color: var(--ink-2); }
+
+/* ── liquid glass ────────────────────────────────────────── */
+.card, .views, .tabs button, .icon-btn, .btn, .banner, .event, .tooltip, dialog {
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: var(--glass-edge), var(--shadow);
+}
+.btn.ghost { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+/* glass sheen on the coloured pieces */
+.city-banner { background: var(--sheen), var(--grad); border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.6), inset 0 -1px 2px rgba(0, 0, 0, 0.08), 0 14px 36px var(--glow-1); }
+.tabs button[aria-selected="true"], .views button[aria-pressed="true"], .btn.primary, .fit.best, .row .price.best {
+  background: var(--sheen), var(--grad);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.6), inset 0 -1px 1px rgba(0, 0, 0, 0.08), 0 6px 16px var(--glow-1);
+}
+.btn.primary { border-color: rgba(255, 255, 255, 0.45); }
+.mtile, .ev-date { background-image: var(--sheen), var(--tg, linear-gradient(160deg, var(--c1), var(--c2)));
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), inset 0 -1px 1px rgba(0, 0, 0, 0.08); }
+.mtile.on { box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 5px var(--series), 0 6px 16px var(--glow-1); }
+.cb-price, .chip { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45); }
+/* inner pieces: frosted fills without another blur layer */
+.stat, .fits, .src, .fit, .seg, .curio .ci { box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7); }
+.src, .fit { background: rgba(255, 255, 255, 0.6); border-color: rgba(255, 255, 255, 0.8); }
+.seg button[aria-pressed="true"] { background: rgba(255, 255, 255, 0.92); }
+.row.open { background: var(--tint); }
+.tooltip { background: rgba(255, 255, 255, 0.82); }
+dialog { background: rgba(250, 252, 255, 0.86); }
+dialog input { background: rgba(255, 255, 255, 0.7); border-color: rgba(60, 90, 150, 0.25); }
