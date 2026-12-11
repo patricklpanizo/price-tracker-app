@@ -14,7 +14,13 @@
     get cache() { try { return JSON.parse(localStorage.getItem("ft.cache")); } catch { return null; } },
     set cache(v) { try { localStorage.setItem("ft.cache", JSON.stringify(v)); } catch { /* quota */ } },
   };
-  const ui = { trip: null, sort: "date", open: new Set(), selectedDepart: null };
+  const ui = { trip: null, sort: "date", open: new Set(), selectedDepart: null,
+               view: localStorage.getItem("ft.view") || "flights", showOther: false };
+  // colour theme per destination (see style.css); unknown cities take the next one in turn
+  const THEMES = { SYD: "sky", BKK: "sunset", HKG: "neon" };
+  const THEME_ORDER = ["sky", "sunset", "neon", "jungle"];
+  const themeOf = (trip, i) => THEMES[trip.destinations[0]] || THEME_ORDER[i % THEME_ORDER.length];
+  const cityOf = trip => (data.content && data.content.cities && data.content.cities[trip.destinations[0]]) || null;
   let data = null;       // { dashboard, prices: [rows], fetchedAt }
   let lastFetch = 0;
 
@@ -153,7 +159,10 @@
       let btgPrices = [];
       try { btgPrices = parseCSV(await api("/contents/data/btg_prices.csv")); }
       catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      data = { dashboard: dash, prices, btgPrices, fetchedAt: Date.now() };
+      let content = null;  // weather + events written for each city (content/cities.json)
+      try { content = JSON.parse(await api("/contents/content/cities.json")); }
+      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
+      data = { dashboard: dash, prices, btgPrices, content, fetchedAt: Date.now() };
       store.cache = data;
       lastFetch = Date.now();
       render();
@@ -213,28 +222,67 @@
     tabs.hidden = trips.length < 2;
     tabs.setAttribute("role", "tablist");
     tabs.setAttribute("aria-label", "Destinations");
-    tabs.replaceChildren(...trips.map(t => {
+    tabs.replaceChildren(...trips.map((t, i) => {
       const cheapest = currentOf(t).reduce((m, c) => (m == null || c.price < m ? c.price : m), null);
       const hit = t.alert_below != null && cheapest != null && cheapest <= t.alert_below;
+      const city = cityOf(t);
       return h("button", {
-        role: "tab", "aria-selected": String(t.name === ui.trip),
+        role: "tab", "aria-selected": String(t.name === ui.trip), class: "theme-" + themeOf(t, i),
         onclick: () => {
           ui.trip = t.name; localStorage.setItem("ft.trip", t.name);
           ui.open.clear(); ui.selectedDepart = null; render(); window.scrollTo({ top: 0 });
         },
       },
-        h("span", { class: "tab-name" }, t.name),
+        h("span", { class: "tab-name" }, city ? `${city.emoji} ${t.name}` : t.name),
         h("span", { class: "tab-price" }, cheapest != null ? (hit ? "✓ " : "") + "from " + brl(cheapest) : "no prices yet"));
     }));
 
     const trip = trips.find(t => t.name === ui.trip);
-    $("content").replaceChildren(...tripView(trip));
+    const theme = themeOf(trip, trips.indexOf(trip));
+    document.body.className = "theme-" + theme;
+    const views = [["flights", "✈️", "Flights"], ["weather", "☀️", "Weather"], ["events", "🎉", "Events"]];
+    if (!cityOf(trip) && ui.view !== "flights") ui.view = "flights";
+    const nav = h("nav", { class: "views", "aria-label": "Sections" }, ...views.map(([key, icon, label]) => h("button", {
+      "aria-pressed": String(ui.view === key), disabled: key !== "flights" && !cityOf(trip),
+      onclick: () => { ui.view = key; localStorage.setItem("ft.view", key); render(); window.scrollTo({ top: 0 }); },
+    }, h("span", { "aria-hidden": "true" }, icon), label)));
+    chartJobs = [];
+    const body = ui.view === "weather" ? weatherView(trip) : ui.view === "events" ? eventsView(trip) : tripView(trip);
+    $("content").replaceChildren(cityBanner(trip), nav, ...body);
     drawCharts(trip);
+  }
+
+  /* ── city banner (top of every section) ─────────────────── */
+  function rulesText(trip) {
+    return [
+      trip.depart_weekdays ? trip.depart_weekdays.map(d => DAY_NAMES[d] || d).join(", ") : null,
+      trip.depart_after != null ? `after ${String(trip.depart_after).padStart(2, "0")}:00` : null,
+      trip.depart_before != null ? `before ${String(trip.depart_before).padStart(2, "0")}:00` : null,
+      trip.nights ? (trip.nights[0] === trip.nights[1] ? `${trip.nights[0]} nights` : `${trip.nights[0]}–${trip.nights[1]} nights`) : "one-way",
+      trip.home_by ? `home by ${trip.home_by}` : null,
+      trip.max_stops === "fewest" ? "fewest stops" : trip.max_stops === 0 ? "nonstop" : trip.max_stops != null ? `max ${trip.max_stops} stop${trip.max_stops > 1 ? "s" : ""}` : null,
+      `${trip.adults} adult${trip.adults > 1 ? "s" : ""}`,
+    ].filter(Boolean);
+  }
+  function cityBanner(trip) {
+    const city = cityOf(trip);
+    const current = currentOf(trip);
+    const best = current.length ? current.reduce((a, b) => (b.price < a.price ? b : a)) : null;
+    return h("section", { class: "city-banner" },
+      h("div", { class: "cb-top" },
+        h("div", null,
+          h("p", { class: "cb-kicker" }, `${trip.origins.join(" / ")} → ${trip.destinations.join(" / ")}` +
+            (city ? ` · ${city.country}` : "")),
+          h("h2", { class: "cb-name" }, city ? `${trip.name} ${city.emoji}` : trip.name),
+          city ? h("p", { class: "cb-tag" }, city.tagline) : null),
+        best ? h("div", { class: "cb-price" }, h("span", null, "from"), h("strong", null, brl(best.price))) : null),
+      h("div", { class: "chips" },
+        h("span", { class: "chip" }, `📅 ${shortDay(parseDay(trip.depart_from))} – ${shortDay(parseDay(trip.depart_to))} ${trip.depart_to.slice(0, 4)}`),
+        ...rulesText(trip).map(r => h("span", { class: "chip" }, r))));
   }
 
   let chartJobs = [];
   function tripView(trip) {
-    chartJobs = [];
     const current = currentOf(trip);
     const multiRoute = trip.origins.length > 1 || trip.destinations.length > 1;
     const validKeys = new Set(current.map(c => c.key));
@@ -261,20 +309,8 @@
     const out = [];
     /* summary card */
     const best = current.length ? current.reduce((a, b) => (b.price < a.price ? b : a)) : null;
-    const rules = [
-      trip.depart_weekdays ? trip.depart_weekdays.map(d => DAY_NAMES[d] || d).join(", ") : null,
-      trip.depart_after != null ? `leaves after ${String(trip.depart_after).padStart(2, "0")}:00` : null,
-      trip.depart_before != null ? `leaves before ${String(trip.depart_before).padStart(2, "0")}:00` : null,
-      trip.nights ? (trip.nights[0] === trip.nights[1] ? `${trip.nights[0]} nights` : `${trip.nights[0]}–${trip.nights[1]} nights`) : "one-way",
-      trip.home_by ? `home by ${trip.home_by}` : null,
-      trip.max_stops === "fewest" ? "fewest stops" : trip.max_stops === 0 ? "nonstop" : trip.max_stops != null ? `max ${trip.max_stops} stop${trip.max_stops > 1 ? "s" : ""}` : null,
-      `${trip.adults} adult${trip.adults > 1 ? "s" : ""}`,
-      `${shortDay(parseDay(trip.depart_from))} – ${shortDay(parseDay(trip.depart_to))} ${trip.depart_to.slice(0, 4)}`,
-    ].filter(Boolean).join(" · ");
 
-    const summary = h("section", { class: "card" },
-      h("p", { class: "route" }, `${trip.origins.join(" / ")} → ${trip.destinations.join(" / ")}`),
-      h("p", { class: "trip-rules" }, rules));
+    const summary = h("section", { class: "card summary" });
     if (!best) {
       summary.append(h("p", { class: "muted" }, "No prices found yet for this trip. They'll appear after the next run."));
       out.push(summary);
@@ -370,6 +406,156 @@
     out.push(h("p", { class: "footer-note" },
       `Last run: ${lr.searches ?? "?"} searches${lr.failures ? `, ${lr.failures} failed` : ""}. Prices are round-trip totals. ` +
       "Google Flights checks every date; BTG checks a few dates each run (its total adds the outbound and return fares). Confirm before buying."));
+    return out;
+  }
+
+  /* ── trip dates (every allowed departure, with its return) ─ */
+  const DOW = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  function departures(trip) {
+    const days = trip.depart_weekdays ? new Set(trip.depart_weekdays.map(d => DOW[d])) : null;
+    const nights = trip.nights ? trip.nights[1] : 0;
+    const today = new Date();
+    const out = [];
+    for (let d = parseDay(trip.depart_from); d <= parseDay(trip.depart_to); d = addDays(d, 1)) {
+      if (d <= today || (days && !days.has(d.getDay()))) continue;
+      // overnight flights: you're in town from about two days after leaving until the return flight
+      out.push({ depart: d, arrive: addDays(d, 2), ret: addDays(d, nights) });
+    }
+    return out;
+  }
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function travelMonths(trip) {
+    const deps = departures(trip);
+    const set = new Set();
+    if (!deps.length) return set;
+    for (let d = deps[0].arrive; d <= deps[deps.length - 1].ret; d = addDays(d, 1)) set.add(d.getMonth());
+    return set;
+  }
+
+  /* ── weather ────────────────────────────────────────────── */
+  function weatherView(trip) {
+    const city = cityOf(trip), w = city.weather;
+    const months = travelMonths(trip);
+    const deg = v => `${Math.round(v)}°`;
+    const mm = v => `${Math.round(v)} mm`;
+    const out = [];
+
+    out.push(h("section", { class: "card verdict" },
+      h("p", { class: "eyebrow" }, "☀️ Best time to go"),
+      h("p", { class: "verdict-text" }, w.verdict),
+      h("div", { class: "month-tiles" }, ...[...months].sort((a, b) => a - b).map(m =>
+        h("div", { class: "mtile" },
+          h("span", { class: "mt-name" }, MONTHS[m]),
+          h("span", { class: "mt-temp" }, `${deg(w.tmin[m])}–${deg(w.tmax[m])}`),
+          h("span", { class: "mt-rain" }, `💧 ${mm(w.rain[m])}`),
+          w.rain_days ? h("span", { class: "mt-days" }, `${Math.round(w.rain_days[m])} rainy days`) : null)))));
+
+    const items = (vals, lo) => MONTHS.map((name, i) => ({
+      key: i, name, v: vals[i], lo: lo ? lo[i] : null,
+      label: lo ? `${name}: ${deg(lo[i])} to ${deg(vals[i])}` : `${name}: ${mm(vals[i])}`,
+    }));
+    const tBox = h("div"), rBox = h("div");
+    out.push(h("section", { class: "card" },
+      h("h2", null, "🌡️ Temperature"),
+      h("p", { class: "sub" }, "Average daily low and high, °C · bright months are your travel dates"),
+      tBox));
+    out.push(h("section", { class: "card" },
+      h("h2", null, "🌧️ Rain"),
+      h("p", { class: "sub" }, "Average rainfall per month, mm · bright months are your travel dates"),
+      rBox));
+    chartJobs.push(() => Charts.monthChart(tBox, { items: items(w.tmax, w.tmin), mode: "range", highlight: months,
+      format: deg, cls: "temp", height: 200, ariaLabel: `Average temperature by month in ${trip.name}` }));
+    chartJobs.push(() => Charts.monthChart(rBox, { items: items(w.rain), mode: "column", highlight: months,
+      format: v => String(Math.round(v)), cls: "rain", height: 180, ariaLabel: `Average rainfall by month in ${trip.name}` }));
+
+    // the same numbers as a table
+    const table = h("table", { class: "wtable" },
+      h("thead", null, h("tr", null, h("th", null, "Month"), h("th", null, "Low"), h("th", null, "High"), h("th", null, "Rain"),
+        w.rain_days ? h("th", null, "Rainy days") : null)),
+      h("tbody", null, ...MONTHS.map((name, i) => h("tr", { class: months.has(i) ? "on" : "" },
+        h("td", null, (months.has(i) ? "✈️ " : "") + name), h("td", null, deg(w.tmin[i])), h("td", null, deg(w.tmax[i])),
+        h("td", null, mm(w.rain[i])), w.rain_days ? h("td", null, w.rain_days[i] != null ? String(Math.round(w.rain_days[i])) : "–") : null))));
+    out.push(h("section", { class: "card" }, h("h2", null, "📋 Month by month"), h("div", { class: "table-wrap" }, table),
+      h("p", { class: "source" }, `${w.station}, ${w.period} averages. Source: `,
+        h("a", { href: w.source_url, target: "_blank", rel: "noopener" }, w.source), ".",
+        w.rain_days ? " Rainy days = days with 1 mm or more." : "")));
+    return out;
+  }
+
+  /* ── events & curiosities ───────────────────────────────── */
+  const CATS = { cars: ["🏎️", "Cars"], motorcycles: ["🏍️", "Motorcycles"], whisky: ["🥃", "Whisky"], cigars: ["🚬", "Cigars"],
+                 watches: ["⌚", "Watches"], culture: ["🎭", "Culture"], sport: ["🏉", "Sport"] };
+  const INTERESTS = new Set(["cars", "motorcycles", "whisky", "cigars", "watches"]);
+  const STATUS = { confirmed: "✓ Confirmed", expected: "Expected", tba: "Dates TBA", outside: "Not during your dates" };
+  function eventDates(e) {
+    if (!e.start) return null;
+    const a = parseDay(e.start), b = parseDay(e.end || e.start);
+    const f = (d, o) => d.toLocaleDateString("en-GB", o);
+    if (e.start === (e.end || e.start)) return f(a, { weekday: "short", day: "numeric", month: "short" });
+    if (a.getMonth() === b.getMonth()) return `${f(a, { weekday: "short", day: "numeric" })} – ${f(b, { weekday: "short", day: "numeric", month: "short" })}`;
+    return `${f(a, { weekday: "short", day: "numeric", month: "short" })} – ${f(b, { weekday: "short", day: "numeric", month: "short" })}`;
+  }
+  function eventsView(trip) {
+    const city = cityOf(trip);
+    const deps = departures(trip);
+    // cheapest current price per departure date
+    const priceByDepart = new Map();
+    for (const c of currentOf(trip)) {
+      const p = priceByDepart.get(c.depart);
+      if (p == null || c.price < p) priceByDepart.set(c.depart, c.price);
+    }
+    const cheapest = Math.min(...priceByDepart.values());
+    const evs = (city.events || []).map(e => {
+      const fits = e.start && e.status !== "outside"
+        ? deps.filter(d => parseDay(e.start) <= d.ret && parseDay(e.end || e.start) >= d.arrive) : [];
+      return { ...e, fits };
+    });
+    const during = evs.filter(e => e.fits.length)
+      .sort((a, b) => (INTERESTS.has(b.cats[0]) - INTERESTS.has(a.cats[0])) || a.start.localeCompare(b.start));
+    const later = evs.filter(e => !e.fits.length);
+    const mine = during.filter(e => e.cats.some(c => INTERESTS.has(c))).length;
+
+    const card = e => h("article", { class: "event cat-" + e.cats[0] },
+      h("div", { class: "ev-date" }, e.start
+        ? [h("span", { class: "ev-m" }, parseDay(e.start).toLocaleDateString("en-GB", { month: "short" })),
+           h("span", { class: "ev-d" }, String(parseDay(e.start).getDate()))]
+        : h("span", { class: "ev-m" }, "TBA")),
+      h("div", { class: "ev-body" },
+        h("div", { class: "ev-tags" }, ...e.cats.map(c => h("span", { class: "tag tag-" + c }, `${CATS[c][0]} ${CATS[c][1]}`)),
+          h("span", { class: "status st-" + e.status }, STATUS[e.status] || e.status)),
+        h("h3", null, e.name),
+        h("p", { class: "ev-when" }, [eventDates(e), e.when].filter(Boolean).join(" · ")),
+        h("p", { class: "ev-where" }, "📍 " + e.where),
+        h("p", { class: "ev-note" }, e.note),
+        e.fits.length ? h("div", { class: "fits" },
+          h("span", { class: "fits-label" }, "You'd be there if you leave"),
+          h("div", { class: "fit-chips" }, ...e.fits.map(d => {
+            const p = priceByDepart.get(iso(d.depart));
+            return h("span", { class: "fit" + (p === cheapest ? " best" : "") },
+              d.depart.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) + (p ? ` · ${brl(p)}` : ""));
+          }))) : null,
+        e.url ? h("a", { class: "ev-link", href: e.url, target: "_blank", rel: "noopener" }, "More info ↗") : null));
+
+    const out = [];
+    out.push(h("section", { class: "card events-head" },
+      h("p", { class: "eyebrow" }, "🎉 What's on while you're there"),
+      h("p", { class: "ev-summary" }, during.length
+        ? `${during.length} event${during.length > 1 ? "s" : ""} during your dates` + (mine ? ` — ${mine} for cars, bikes, whisky, cigars or watches.` : ".")
+        : "No big events found during your dates yet."),
+      h("p", { class: "muted small" }, data.content.note)));
+    out.push(...during.map(card));
+    if (later.length) {
+      out.push(h("button", { class: "btn more", "aria-expanded": String(ui.showOther), onclick: () => { ui.showOther = !ui.showOther; render(); } },
+        ui.showOther ? "Hide other events" : `Show ${later.length} more (dates not set, or outside your dates)`));
+      if (ui.showOther) out.push(...later.map(card));
+    }
+    if (city.curiosities && city.curiosities.length) {
+      out.push(h("section", { class: "card curio" },
+        h("h2", null, `💡 Good to know about ${trip.name}`),
+        h("ul", null, ...city.curiosities.map(([icon, txt]) => h("li", null, h("span", { class: "ci" }, icon), h("span", null, txt))))));
+    }
     return out;
   }
 

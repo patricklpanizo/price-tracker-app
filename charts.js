@@ -231,5 +231,59 @@
     });
   }
 
-  window.Charts = { lineChart, columnChart };
+  /**
+   * Twelve-month chart. mode "range": a floating bar from lo to v per month
+   * (temperature); mode "column": a column from zero (rain).
+   * opts: { items: [{key, name, lo?, v, label}], mode, highlight: Set(keys),
+   *         format: v => string, cls, height, ariaLabel }
+   * Highlighted months are drawn in full colour and labelled; the rest are faded.
+   */
+  function monthChart(container, opts) {
+    container.replaceChildren();
+    container.classList.add("chart", opts.cls || "");
+    const items = opts.items, hl = opts.highlight || new Set();
+    const range = opts.mode === "range";
+    const W = Math.max(container.clientWidth, 260);
+    const H = opts.height || 200;
+    const m = { top: 20, right: 6, bottom: 22, left: 34 };
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": opts.ariaLabel || "" }, container);
+    const pw = W - m.left - m.right, ph = H - m.top - m.bottom;
+
+    const his = items.map(i => i.v), los = range ? items.map(i => i.lo) : [0];
+    const ticks = range ? niceTicks(Math.min(...los) - 2, Math.max(...his) + 2, 4) : niceTicks(0, Math.max(...his) * 1.12, 4);
+    const lo = ticks[0], hi = ticks[ticks.length - 1];
+    const y = v => m.top + ph - ((v - lo) / (hi - lo)) * ph;
+    for (const tv of ticks) {
+      el("line", { x1: m.left, x2: W - m.right, y1: y(tv), y2: y(tv), class: !range && tv === 0 ? "baseline" : "gridline" }, svg);
+      text(svg, m.left - 6, y(tv) + 4, tv.toLocaleString("pt-BR"), "tick", "end");
+    }
+    const slot = pw / items.length;
+    const bw = Math.max(6, Math.min(22, slot - 6));
+    const tip = tooltip(container);
+    items.forEach((it, i) => {
+      const cx = m.left + slot * (i + 0.5), on = hl.has(it.key);
+      text(svg, cx, H - 5, slot < 24 ? it.name[0] : it.name, "tick" + (on ? " tick-on" : ""), "middle");
+      if (it.v == null) return;
+      const top = y(it.v), bot = range ? y(it.lo) : y(lo);
+      const r = Math.min(4, bw / 2, (bot - top) / 2), x0 = cx - bw / 2, x1 = cx + bw / 2;
+      const d = range
+        ? `M${x0},${bot - r}V${top + r}Q${x0},${top} ${x0 + r},${top}H${x1 - r}Q${x1},${top} ${x1},${top + r}V${bot - r}Q${x1},${bot} ${x1 - r},${bot}H${x0 + r}Q${x0},${bot} ${x0},${bot - r}Z`
+        : `M${x0},${bot}V${top + r}Q${x0},${top} ${x0 + r},${top}H${x1 - r}Q${x1},${top} ${x1},${top + r}V${bot}Z`;
+      el("path", { d, class: "mbar" + (on ? "" : " faded") }, svg);
+      if (on) {
+        text(svg, cx, top - 5, opts.format(it.v), "value-label small", "middle");
+        if (range) text(svg, cx, bot + 12, opts.format(it.lo), "value-label small", "middle");
+      }
+      const hit = el("rect", { x: m.left + slot * i, y: 0, width: slot, height: H, class: "hit", tabindex: 0,
+                               role: "img", "aria-label": it.label }, svg);
+      const show = () => tip.show(cx, top, range ? `${opts.format(it.lo)} – ${opts.format(it.v)}` : opts.format(it.v), it.name + (on ? " · your dates" : ""));
+      hit.addEventListener("pointerenter", show);
+      hit.addEventListener("pointerdown", show);
+      hit.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") tip.hide(); });
+      hit.addEventListener("focus", show);
+      hit.addEventListener("blur", () => tip.hide());
+    });
+  }
+
+  window.Charts = { lineChart, columnChart, monthChart };
 })();
