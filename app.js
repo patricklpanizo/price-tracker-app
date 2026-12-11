@@ -58,6 +58,25 @@
     ].filter(Boolean).join(" · ");
   }
 
+  /* Each date can have a Google Flights price and a BTG price; show the cheaper one. */
+  function effective(c) {
+    const g = c.price != null ? { source: "Google Flights", price: c.price, airlines: c.airlines, stops: c.stops,
+      via: c.via, depart_time: c.depart_time, checked_at: c.checked_at, url: c.google_url } : null;
+    const b = c.btg && c.btg.price != null ? { source: "BTG", price: c.btg.price, airlines: c.btg.airlines,
+      stops: c.btg.stops, via: c.btg.via, depart_time: c.btg.depart_time, checked_at: c.btg.checked_at, url: c.btg_url } : null;
+    const win = g && b ? (b.price < g.price ? b : g) : (g || b);
+    return win ? { ...c, ...win, google: g, btgq: b } : null;
+  }
+  const currentOf = t => (t.current || []).map(effective).filter(Boolean);
+  function siteButtons(c, small) {
+    const links = [["Google Flights", c.google_url], ["BTG", c.btg_url], ["Skyscanner", c.skyscanner_url]]
+      .filter(([, u]) => u);
+    links.sort((a, b) => (b[0] === c.source) - (a[0] === c.source));  // cheapest source first
+    return links.map(([label, url], i) => h("a", {
+      class: "btn" + (small ? " small" : "") + (i === 0 ? " primary" : ""), href: url, target: "_blank", rel: "noopener",
+    }, label));
+  }
+
   /* ── tiny DOM helper (strings always go in as text) ─────── */
   function h(tag, attrs, ...kids) {
     const n = document.createElement(tag);
@@ -125,7 +144,10 @@
       let prices = [];
       try { prices = parseCSV(await api("/contents/data/flights_prices.csv")); }
       catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      data = { dashboard: dash, prices, fetchedAt: Date.now() };
+      let btgPrices = [];
+      try { btgPrices = parseCSV(await api("/contents/data/btg_prices.csv")); }
+      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
+      data = { dashboard: dash, prices, btgPrices, fetchedAt: Date.now() };
       store.cache = data;
       lastFetch = Date.now();
       render();
@@ -186,7 +208,7 @@
     tabs.setAttribute("role", "tablist");
     tabs.setAttribute("aria-label", "Destinations");
     tabs.replaceChildren(...trips.map(t => {
-      const cheapest = (t.current || []).reduce((m, c) => (m == null || c.price < m ? c.price : m), null);
+      const cheapest = currentOf(t).reduce((m, c) => (m == null || c.price < m ? c.price : m), null);
       const hit = t.alert_below != null && cheapest != null && cheapest <= t.alert_below;
       return h("button", {
         role: "tab", "aria-selected": String(t.name === ui.trip),
@@ -207,10 +229,13 @@
   let chartJobs = [];
   function tripView(trip) {
     chartJobs = [];
-    const current = trip.current || [];
+    const current = currentOf(trip);
     const multiRoute = trip.origins.length > 1 || trip.destinations.length > 1;
     const validKeys = new Set(current.map(c => c.key));
-    const rows = data.prices.filter(r => r.trip === trip.name).map(r => ({ ...r, price: +r.price, key: keyOf(r) }));
+    const rows = [
+      ...data.prices.map(r => ({ ...r, source: "Google Flights" })),
+      ...(data.btgPrices || []).map(r => ({ ...r, source: "BTG" })),
+    ].filter(r => r.trip === trip.name).map(r => ({ ...r, price: +r.price, key: keyOf(r) }));
     const liveRows = rows.filter(r => validKeys.has(r.key));
 
     // per-run cheapest (for "over time")
@@ -220,7 +245,7 @@
       if (!cur || r.price < cur.price) runs.set(r.checked_at, r);
     }
     const runPts = [...runs.values()].sort((a, b) => a.checked_at.localeCompare(b.checked_at))
-      .map(r => ({ t: new Date(r.checked_at), v: r.price, label: `${when(new Date(r.checked_at))} · ${tripDates(r)}` }));
+      .map(r => ({ t: new Date(r.checked_at), v: r.price, label: `${when(new Date(r.checked_at))} · ${tripDates(r)} · ${r.source}` }));
 
     // per-combination history
     const byKey = new Map();
@@ -261,7 +286,7 @@
     }
     const target = trip.alert_below;
     summary.append(...[
-      h("p", { class: "hero-label" }, "Cheapest right now"),
+      h("p", { class: "hero-label" }, `Cheapest right now · on ${best.source}`),
       h("p", { class: "hero" }, brl(best.price)),
       h("p", { class: "hero-detail" }, tripDates(best)),
       h("p", { class: "hero-detail2" }, flightMeta(best, multiRoute) + ` · checked ${ago(new Date(best.checked_at))}`),
@@ -272,10 +297,7 @@
         stat("Lowest seen", lowest ? brl(lowest.price) : "—", lowest ? shortDay(new Date(lowest.checked_at)) : ""),
         stat(trip.adults > 1 ? "Per person" : "Change", trip.adults > 1 ? brl(best.price / trip.adults) : null, trip.adults > 1 ? "" : changeNote,
              trip.adults > 1 ? null : change)),
-      h("div", { class: "actions" },
-        h("a", { class: "btn primary", href: best.google_url, target: "_blank", rel: "noopener" }, "Google Flights"),
-        h("a", { class: "btn", href: best.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner"),
-        best.btg_url ? h("a", { class: "btn", href: best.btg_url, target: "_blank", rel: "noopener" }, "BTG") : null),
+      h("div", { class: "actions" }, ...siteButtons(best)),
     ].filter(Boolean));
     out.push(summary);
 
@@ -283,7 +305,7 @@
     const overTime = h("div");
     out.push(h("section", { class: "card" },
       h("h2", null, "Cheapest fare over time"),
-      h("p", { class: "sub" }, "Lowest price across all your dates, at each check (every 6 hours)"),
+      h("p", { class: "sub" }, "Lowest price found across all your dates and both sources, at each check (every 6 hours)"),
       overTime,
       runPts.length < 2 ? h("p", { class: "empty-chart" }, "The history line builds up as the tracker runs.") : null));
     chartJobs.push(() => Charts.lineChart(overTime, {
@@ -339,7 +361,8 @@
 
     const lr = data.dashboard.last_run || {};
     out.push(h("p", { class: "footer-note" },
-      `Last run: ${lr.searches ?? "?"} searches${lr.failures ? `, ${lr.failures} failed` : ""}. Prices are round-trip totals from Google Flights; confirm before buying.`));
+      `Last run: ${lr.searches ?? "?"} searches${lr.failures ? `, ${lr.failures} failed` : ""}. Prices are round-trip totals. ` +
+      "Google Flights checks every date; BTG checks a few dates each run (its total adds the outbound and return fares). Confirm before buying."));
     return out;
   }
 
@@ -358,7 +381,8 @@
 
   function rowView(c, hist, best, multiRoute, target) {
     const open = ui.open.has(c.key);
-    const prev = hist.length > 1 ? hist[hist.length - 2] : null;
+    // change since this source's previous check of the same dates
+    const prev = hist.filter(r => r.source === c.source && r.checked_at < c.checked_at).pop() || null;
     const li = h("li", { class: "row" + (open ? " open" : ""), "data-key": c.key });
     const btn = h("button", {
       "aria-expanded": String(open),
@@ -366,24 +390,32 @@
     },
       h("span", { class: "dates" }, tripDates(c)),
       h("span", { class: "price" + (c.key === best.key ? " best" : "") }, brl(c.price)),
-      h("span", { class: "meta" }, flightMeta(c, multiRoute)),
+      h("span", { class: "meta" }, flightMeta(c, multiRoute) + (c.source === "BTG" ? " · on BTG" : "")),
       h("span", { class: "rdelta" }, prev ? deltaEl(c.price - prev.price) : h("span", { class: "delta flat" }, "new")));
     li.append(btn);
     if (open) {
       const chartBox = h("div");
       const low = hist.length ? hist.reduce((a, b) => (b.price < a.price ? b : a)) : null;
+      const srcLine = (name, q) => h("div", { class: "src" + (q && q.source === c.source ? " win" : "") },
+        h("span", { class: "src-name" }, name),
+        h("span", { class: "src-price" }, q ? brl(q.price) : "—"),
+        h("span", { class: "src-note" }, q
+          ? [(q.airlines || []).join(" / "), stopsText(q), `checked ${ago(new Date(q.checked_at))}`].filter(Boolean).join(" · ")
+          : (name === "BTG" && c.btg_checked_at ? `no matching flights · checked ${ago(new Date(c.btg_checked_at))}`
+             : name === "BTG" ? "not checked yet" : "no price this run")));
+      // one point per check: the cheaper source at that check
+      const perCheck = new Map();
+      for (const r of hist) { const p = perCheck.get(r.checked_at); if (!p || r.price < p.price) perCheck.set(r.checked_at, r); }
+      const merged = [...perCheck.values()].sort((a, b) => a.checked_at.localeCompare(b.checked_at));
       li.append(h("div", { class: "detail" },
+        h("div", { class: "sources" }, srcLine("Google Flights", c.google), srcLine("BTG", c.btgq)),
         h("p", { class: "muted" },
-          `Checked ${ago(new Date(c.checked_at))}` +
-          (low ? ` · lowest seen ${brl(low.price)} on ${shortDay(new Date(low.checked_at))}` : "") +
-          (hist.length ? ` · ${hist.length} check${hist.length > 1 ? "s" : ""}` : "")),
+          (low ? `Lowest seen ${brl(low.price)} on ${shortDay(new Date(low.checked_at))} (${low.source})` : "") +
+          (merged.length ? ` · ${merged.length} check${merged.length > 1 ? "s" : ""}` : "")),
         chartBox,
-        h("div", { class: "actions", style: "margin-top:10px" },
-          h("a", { class: "btn small primary", href: c.google_url, target: "_blank", rel: "noopener" }, "Google Flights"),
-          h("a", { class: "btn small", href: c.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner"),
-          c.btg_url ? h("a", { class: "btn small", href: c.btg_url, target: "_blank", rel: "noopener" }, "BTG") : null)));
-      const pts = hist.length
-        ? hist.map(r => ({ t: new Date(r.checked_at), v: r.price, label: `${when(new Date(r.checked_at))} · ${(r.airlines || "").replace(/ \/ /g, " / ")}` }))
+        h("div", { class: "actions", style: "margin-top:10px" }, ...siteButtons(c, true))));
+      const pts = merged.length
+        ? merged.map(r => ({ t: new Date(r.checked_at), v: r.price, label: `${when(new Date(r.checked_at))} · ${r.airlines || ""} · ${r.source}` }))
         : [{ t: new Date(c.checked_at), v: c.price, label: when(new Date(c.checked_at)) }];
       chartJobs.push(() => Charts.lineChart(chartBox, { points: pts, target, format: brl, height: 140, ariaLabel: `Price history for ${tripDates(c)}` }));
     }

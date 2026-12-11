@@ -178,6 +178,15 @@ main { max-width: 680px; margin: 0 auto; padding: 0 12px 32px; }
 .row .rdelta { font-size: 13px; text-align: right; grid-column: 2; }
 .row .detail { padding: 0 16px 16px; }
 .row .detail p { margin: 0 0 8px; font-size: 14px; }
+/* per-source prices inside an open row */
+.sources { display: grid; gap: 6px; margin: 2px 0 10px; }
+.src { display: grid; grid-template-columns: auto 1fr; gap: 0 10px; padding: 8px 10px;
+       background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
+.src-name { font-size: 13px; font-weight: 600; }
+.src-price { font-size: 15px; font-weight: 650; text-align: right; font-variant-numeric: tabular-nums; }
+.src-note { grid-column: 1 / -1; font-size: 12px; color: var(--ink-2); }
+.src.win { border-color: var(--series); }
+.src.win .src-name::after { content: " · cheapest"; font-weight: 500; color: var(--ink-2); }
 .row.open { background: var(--page); }
 .row.open > button { padding-bottom: 6px; }
 
