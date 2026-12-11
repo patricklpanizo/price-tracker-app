@@ -335,7 +335,10 @@
           best ? h("div", { class: "cb-price" }, h("span", null, "from"), h("strong", null, brl(best.price))) : null,
           trip.file ? h("button", { class: "cb-edit", onclick: () => openTripEditor(trip), "aria-label": `Edit ${trip.name}` }, "✏️ Edit") : null)),
       h("div", { class: "chips" },
-        h("span", { class: "chip" }, `📅 ${shortDay(parseDay(trip.depart_from))} – ${shortDay(parseDay(trip.depart_to))} ${trip.depart_to.slice(0, 4)}`),
+        trip.file
+          ? h("button", { class: "chip chip-btn", onclick: () => openTripEditor(trip, { focus: "when" }), "aria-label": "Change dates" },
+              `📅 ${shortDay(parseDay(trip.depart_from))} – ${shortDay(parseDay(trip.depart_to))} ${trip.depart_to.slice(0, 4)} ✎`)
+          : h("span", { class: "chip" }, `📅 ${shortDay(parseDay(trip.depart_from))} – ${shortDay(parseDay(trip.depart_to))} ${trip.depart_to.slice(0, 4)}`),
         ...rulesText(trip).map(r => h("span", { class: "chip" }, r))));
   }
 
@@ -750,7 +753,9 @@
   }
 
   const WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
-  function openTripEditor(trip) {
+  const addIsoDays = (isoStr, n) => { const d = parseDay(isoStr); d.setDate(d.getDate() + n); return iso(d); };
+  const daysBetween = (a, b) => Math.round((parseDay(b) - parseDay(a)) / 864e5);
+  function openTripEditor(trip, opts = {}) {
     const dlg = $("trip-dialog");
     const editing = !!trip;
     const files = (data.tripsFile && data.tripsFile.trips) || [];
@@ -790,8 +795,17 @@
         h("span", null, h("strong", null, a.city || a.name), h("br"), h("span", { class: "muted small" }, `${a.name} · ${a.country}`)))));
     });
     // dates and target
-    const from = h("input", { type: "date", required: "", min: isoToday(), value: src.depart_from || "" });
-    const to = h("input", { type: "date", required: "", min: isoToday(), value: src.depart_to || "" });
+    const from = h("input", { type: "date", min: isoToday(), value: src.depart_from || "" });
+    const to = h("input", { type: "date", min: isoToday(), value: src.depart_to || "" });
+    // exact dates: one departure and one return date, optionally a few days either way
+    const srcNights = (src.nights && (Array.isArray(src.nights) ? src.nights[1] : src.nights)) || 11;
+    const exactInit = editing && !(src.depart_weekdays && src.depart_weekdays.length) && daysBetween(src.depart_from, src.depart_to) <= 6;
+    const flexInit = exactInit ? Math.floor(daysBetween(src.depart_from, src.depart_to) / 2) : 0;
+    const depDate = h("input", { type: "date", min: isoToday(), value: exactInit ? addIsoDays(src.depart_from, flexInit) : "" });
+    const retDate = h("input", { type: "date", min: isoToday(), value: exactInit ? addIsoDays(src.depart_from, flexInit + srcNights) : "" });
+    const flex = h("select", null, ...[[0, "Exact dates"], [1, "± 1 day"], [2, "± 2 days"], [3, "± 3 days"]]
+      .map(([v, l]) => h("option", { value: String(v), selected: v === flexInit ? "" : null }, l)));
+    let mode = exactInit ? "exact" : "weekly";
     const target = h("input", { type: "text", inputmode: "numeric", placeholder: "e.g. 9000", value: src.alert_below != null ? String(src.alert_below) : "" });
     const origin = h("input", { type: "text", maxlength: "3", autocapitalize: "characters", autocomplete: "off", value: (src.origins || ["GRU"])[0] });
     // rules
@@ -799,7 +813,7 @@
     const hourSel = (val, anyLabel) => h("select", null, h("option", { value: "" }, anyLabel),
       ...Array.from({ length: 24 }, (_, i) => h("option", { value: String(i), selected: val != null && parseInt(val, 10) === i ? "" : null }, `${String(i).padStart(2, "0")}:00`)));
     const after = hourSel(src.depart_after, "Any time");
-    const nightsIn = h("input", { type: "number", min: "1", max: "60", value: String((src.nights && (Array.isArray(src.nights) ? src.nights[1] : src.nights)) || 11) });
+    const nightsIn = h("input", { type: "number", min: "1", max: "60", value: String(srcNights) });
     const [hbDay, hbTime] = src.home_by ? String(src.home_by).toLowerCase().split(/\s+/) : ["", "08:00"];
     const homeDay = h("select", null, h("option", { value: "" }, "No limit"),
       ...WEEKDAYS.map(d => h("option", { value: d, selected: hbDay.startsWith(d) ? "" : null }, WD[d])));
@@ -809,18 +823,77 @@
     const adults = h("input", { type: "number", min: "1", max: "9", value: String(src.adults || 1) });
     const save = h("button", { type: "submit", class: "btn primary" }, editing ? "Save changes" : "Add and start tracking");
 
+    // ── when: departure and return dates ──
+    const modeBtns = [["weekly", "Every week"], ["exact", "Exact dates"]].map(([m, label]) =>
+      h("button", { type: "button", "aria-pressed": String(mode === m), onclick: () => { mode = m; syncWhen(); } }, label));
+    const weeklyBox = h("div", null,
+      h("div", { class: "grid2" }, field("First departure", from), field("Last departure", to)),
+      h("fieldset", { class: "wd" }, h("legend", null, "Leave on"),
+        ...wdBoxes.map((b, i) => h("label", { class: "wd-chip" }, b, h("span", null, WD[WEEKDAYS[i]])))),
+      field("Nights away", nightsIn, "Days from departure to the return flight"));
+    const exactBox = h("div", null,
+      h("div", { class: "grid2" }, field("Departure", depDate), field("Return flight", retDate)),
+      field("Flexibility", flex, "Also check a few days earlier and later (same trip length)"));
+    const preview = h("div", { class: "when-preview", "aria-live": "polite" });
+    const whenCard = h("section", { class: "when" },
+      h("p", { class: "eyebrow" }, "📅 When"),
+      h("div", { class: "seg mode" }, ...modeBtns),
+      weeklyBox, exactBox,
+      h("div", { class: "grid2" }, field("Leaves after", after), h("div")),
+      h("div", { class: "grid2" }, field("Land home by", homeDay, "Return must land by then"), field("at", homeTime)),
+      preview);
+
+    // the same date list the tracker will build
+    function plannedDates() {
+      const today = isoToday(), out = [];
+      if (mode === "weekly") {
+        const n = parseInt(nightsIn.value, 10);
+        const wds = WEEKDAYS.filter((d, i) => wdBoxes[i].checked);
+        if (!from.value || !to.value || !(n >= 1) || to.value < from.value) return null;
+        for (let d = from.value > today ? from.value : today; d <= to.value; d = addIsoDays(d, 1)) {
+          if (wds.length && !wds.includes(WEEKDAYS[(parseDay(d).getDay() + 6) % 7])) continue;
+          out.push([d, addIsoDays(d, n)]);
+          if (out.length > 200) break;
+        }
+      } else {
+        if (!depDate.value || !retDate.value || retDate.value <= depDate.value) return null;
+        const n = daysBetween(depDate.value, retDate.value), f = +flex.value;
+        for (let k = -f; k <= f; k++) { const d = addIsoDays(depDate.value, k); if (d >= today) out.push([d, addIsoDays(d, n)]); }
+      }
+      return out;
+    }
+    function syncWhen() {
+      modeBtns.forEach((b, i) => b.setAttribute("aria-pressed", String((i === 0 ? "weekly" : "exact") === mode)));
+      weeklyBox.hidden = mode !== "weekly"; exactBox.hidden = mode !== "exact";
+      const list = plannedDates();
+      preview.replaceChildren();
+      if (!list) { preview.append(h("p", { class: "muted small" }, mode === "weekly" ? "Choose the first and last departure dates." : "Choose the departure and return dates.")); return; }
+      if (!list.length) { preview.append(h("p", { class: "muted small" }, "No departures match these settings.")); return; }
+      const fmt = ([d, r]) => `${dayLabel(d)} → ${dayLabel(r)}`;
+      const shown = list.length <= 4 ? list : [list[0], list[1], null, list[list.length - 1]];
+      const home = homeDay.value ? ` · home by ${WD[homeDay.value]} ${homeTime.value || "08:00"}` : "";
+      preview.append(
+        h("p", { class: "wp-head" }, `${list.length} trip${list.length > 1 ? "s" : ""} to check`,
+          h("span", { class: "muted" }, ` · ${daysBetween(list[0][0], list[0][1])} nights${home}`)),
+        h("div", { class: "wp-list" }, ...shown.map(x => h("span", { class: "fit" + (x ? "" : " gap") }, x ? fmt(x) : "…"))),
+        ...(list.length > 20 ? [h("p", { class: "muted small" }, "That's a lot of dates: each one gets re-checked less often.")] : []));
+    }
+    for (const el of [from, to, nightsIn, depDate, retDate, flex, homeDay, homeTime, ...wdBoxes])
+      el.addEventListener(el.tagName === "SELECT" || el.type === "checkbox" ? "change" : "input", syncWhen);
+    depDate.addEventListener("change", () => {  // keep the trip length when the departure moves
+      if (depDate.value && (!retDate.value || retDate.value <= depDate.value)) retDate.value = addIsoDays(depDate.value, parseInt(nightsIn.value, 10) || 11);
+      syncWhen();
+    });
+    syncWhen();
+
     const form = h("form", { method: "dialog" },
       h("h2", { id: "trip-dialog-title" }, editing ? `Edit ${trip.name}` : "Add a destination"),
       editing ? null : h("p", { class: "muted" }, "Pick the airport. Prices, weather and events appear in about 15 minutes."),
       field("Destination", h("div", null, search, results, chosen)),
       editing ? null : field("City name", cityName, "As shown in the app"),
-      h("div", { class: "grid2" }, field("First departure", from), field("Last departure", to)),
+      whenCard,
       h("div", { class: "grid2" }, field("Target price (R$)", target, "Alert when the total is at or below"), field("From", origin, "Airport code")),
-      h("details", { class: "rules" }, h("summary", null, "Trip rules"),
-        h("fieldset", { class: "wd" }, h("legend", null, "Leave on"),
-          ...wdBoxes.map((b, i) => h("label", { class: "wd-chip" }, b, h("span", null, WD[WEEKDAYS[i]])))),
-        h("div", { class: "grid2" }, field("Leaves after", after), field("Nights", nightsIn, "Days until the return flight")),
-        h("div", { class: "grid2" }, field("Land home by", homeDay), field("at", homeTime)),
+      h("details", { class: "rules" }, h("summary", null, "More options"),
         h("div", { class: "grid2" }, field("Stops", stops), field("Adults", adults))),
       err,
       h("div", { class: "dialog-actions" },
@@ -832,18 +905,29 @@
       e.preventDefault();
       err.textContent = "";
       if (!place) { err.textContent = "Choose the destination airport."; return; }
-      if (!from.value || !to.value) { err.textContent = "Choose the first and last departure dates."; return; }
-      if (to.value < from.value) { err.textContent = "The last departure is before the first."; return; }
-      if (to.value < isoToday()) { err.textContent = "Those dates are in the past."; return; }
-      const days = WEEKDAYS.filter((d, i) => wdBoxes[i].checked);
+      let dFrom, dTo, n, days;
+      if (mode === "weekly") {
+        if (!from.value || !to.value) { err.textContent = "Choose the first and last departure dates."; return; }
+        if (to.value < from.value) { err.textContent = "The last departure is before the first."; return; }
+        dFrom = from.value; dTo = to.value; n = parseInt(nightsIn.value, 10);
+        days = WEEKDAYS.filter((d, i) => wdBoxes[i].checked);
+      } else {
+        if (!depDate.value || !retDate.value) { err.textContent = "Choose the departure and return dates."; return; }
+        if (retDate.value <= depDate.value) { err.textContent = "The return has to be after the departure."; return; }
+        const f = +flex.value;
+        dFrom = addIsoDays(depDate.value, -f); dTo = addIsoDays(depDate.value, f);
+        n = daysBetween(depDate.value, retDate.value); days = [];
+        if (dFrom < isoToday()) dFrom = isoToday();
+      }
+      if (dTo < isoToday()) { err.textContent = "Those dates are in the past."; return; }
+      if (!(plannedDates() || []).length) { err.textContent = "No departures match these settings."; return; }
       const tval = target.value.replace(/[^\d]/g, "");
       const orig = origin.value.trim().toUpperCase();
       if (!/^[A-Z]{3}$/.test(orig)) { err.textContent = "“From” should be a 3-letter airport code, like GRU."; return; }
-      const n = parseInt(nightsIn.value, 10);
-      if (!(n >= 1 && n <= 60)) { err.textContent = "Nights should be between 1 and 60."; return; }
+      if (!(n >= 1 && n <= 60)) { err.textContent = "The trip should be 1 to 60 nights."; return; }
       const rules = {
         origins: [orig], destinations: [place.iata],
-        depart_from: from.value, depart_to: to.value,
+        depart_from: dFrom, depart_to: dTo,
         ...(days.length && days.length < 7 ? { depart_weekdays: days } : {}),
         ...(after.value !== "" ? { depart_after: `${after.value.padStart(2, "0")}:00` } : {}),
         nights: [n, n],
@@ -889,6 +973,7 @@
     showPlace();
     dlg.showModal();
     if (!editing) setTimeout(() => search.focus(), 50);
+    else if (opts.focus === "when") requestAnimationFrame(() => whenCard.scrollIntoView({ block: "start" }));
   }
 
   async function removeTrip(trip, err) {
