@@ -445,12 +445,18 @@
     out.push(h("section", { class: "card verdict" },
       h("p", { class: "eyebrow" }, "☀️ Best time to go"),
       h("p", { class: "verdict-text" }, w.verdict),
-      h("div", { class: "month-tiles" }, ...[...months].sort((a, b) => a - b).map(m =>
-        h("div", { class: "mtile" },
-          h("span", { class: "mt-name" }, MONTHS[m]),
+      h("div", { class: "month-tiles" }, ...MONTHS.map((name, m) => {
+        const mean = (w.tmin[m] + w.tmax[m]) / 2;
+        const band = mean < 14 ? "cold" : mean < 18 ? "cool" : mean < 22 ? "mild" : mean < 26 ? "warm" : mean < 29 ? "hot" : "scorch";
+        return h("div", { class: `mtile t-${band}${months.has(m) ? " on" : ""}` },
+          h("span", { class: "mt-name" }, name, months.has(m) ? h("span", { class: "mt-trip", "aria-label": "your travel month" }, "✈️") : null),
           h("span", { class: "mt-temp" }, `${deg(w.tmin[m])}–${deg(w.tmax[m])}`),
           h("span", { class: "mt-rain" }, `💧 ${mm(w.rain[m])}`),
-          w.rain_days ? h("span", { class: "mt-days" }, `${Math.round(w.rain_days[m])} rainy days`) : null)))));
+          w.rain_days ? h("span", { class: "mt-days" }, (n => `${n} rainy day${n === 1 ? "" : "s"}`)(Math.round(w.rain_days[m]))) : null);
+      })),
+      h("p", { class: "mt-legend" }, "✈️ your travel months · colour = how warm: ",
+        ...["cold", "cool", "mild", "warm", "hot", "scorch"].map(b => h("span", { class: `sw t-${b}` })),
+        " cool → hot")));
 
     const items = (vals, lo) => MONTHS.map((name, i) => ({
       key: i, name, v: vals[i], lo: lo ? lo[i] : null,
