@@ -274,7 +274,8 @@
              trip.adults > 1 ? null : change)),
       h("div", { class: "actions" },
         h("a", { class: "btn primary", href: best.google_url, target: "_blank", rel: "noopener" }, "Google Flights"),
-        h("a", { class: "btn", href: best.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner")),
+        h("a", { class: "btn", href: best.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner"),
+        best.btg_url ? h("a", { class: "btn", href: best.btg_url, target: "_blank", rel: "noopener" }, "BTG") : null),
     ].filter(Boolean));
     out.push(summary);
 
@@ -379,7 +380,8 @@
         chartBox,
         h("div", { class: "actions", style: "margin-top:10px" },
           h("a", { class: "btn small primary", href: c.google_url, target: "_blank", rel: "noopener" }, "Google Flights"),
-          h("a", { class: "btn small", href: c.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner"))));
+          h("a", { class: "btn small", href: c.skyscanner_url, target: "_blank", rel: "noopener" }, "Skyscanner"),
+          c.btg_url ? h("a", { class: "btn small", href: c.btg_url, target: "_blank", rel: "noopener" }, "BTG") : null)));
       const pts = hist.length
         ? hist.map(r => ({ t: new Date(r.checked_at), v: r.price, label: `${when(new Date(r.checked_at))} · ${(r.airlines || "").replace(/ \/ /g, " / ")}` }))
         : [{ t: new Date(c.checked_at), v: c.price, label: when(new Date(c.checked_at)) }];
