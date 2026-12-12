@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cannes-2027-05@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Cannes Film Festival — dates TBA (May 2027)
+LOCATION:Palais des Festivals\, Cannes
+DESCRIPTION:The most glamorous film festival in the world: the Palme d'Or\
+ , red-carpet premieres and the Croisette full of stars. Midnight Screenin
+ gs often show the year's best horror.\n\nExpected dates\, based on the us
+ ual timing — check the official site.\n\nUsually: Mid-May\n\nhttps://ww
+ w.festival-cannes.com
+URL:https://www.festival-cannes.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Cannes Film Festival this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

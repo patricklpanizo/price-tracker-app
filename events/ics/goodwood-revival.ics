@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:goodwood-revival-2027-09-17@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Goodwood Revival
+LOCATION:Goodwood Motor Circuit\, Chichester
+DESCRIPTION:Historic racing at full speed on a circuit frozen in 1948–19
+ 66\, where everyone dresses in period clothes. Wheel-to-wheel races with 
+ Jaguars\, Ferraris\, Aston Martins and Cobras worth millions.\n\nDates co
+ nfirmed by the organisers.\n\nUsually: Mid-September\n\nhttps://www.goodw
+ ood.com/motorsport/goodwood-revival/
+URL:https://www.goodwood.com/motorsport/goodwood-revival/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Goodwood Revival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Goodwood Revival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:le-mans-classic-2028-07@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:Le Mans Classic — dates TBA (July 2028)
+LOCATION:Circuit des 24 Heures\, Le Mans
+DESCRIPTION:Historic racing around the clock on the full 13.6 km Le Mans c
+ ircuit\, with grids from every era of the 24 Hours — from 1923 to the 1
+ 980s Group C cars.\n\nExpected dates\, based on the usual timing — chec
+ k the official site.\n\nUsually: Early July\, every two years\n\nhttps://
+ www.lemansclassic.com
+URL:https://www.lemansclassic.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Le Mans Classic this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bifff-2027-04@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:BIFFF — Brussels International Fantastic Film Festival — dates
+  TBA (April 2027)
+LOCATION:Palais 10\, Brussels Expo\, Brussels
+DESCRIPTION:A cult horror and fantasy festival with the rowdiest audience 
+ in Europe\, plus the famous Body Painting contest and the Vampire Ball.\n
+ \nExpected dates\, based on the usual timing — check the official site.
+ \n\nUsually: April\n\nhttps://www.bifff.net
+URL:https://www.bifff.net
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:BIFFF — Brussels International Fantastic Film Festival this 
+ month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:salao-sp-2027-10-30@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271108
+SUMMARY:Salão do Automóvel de São Paulo
+LOCATION:Distrito Anhembi\, São Paulo\, SP
+DESCRIPTION:Brazil's big motor show\, back in 2025 after seven years with 
+ record crowds. Launches from Toyota\, Hyundai\, Stellantis\, Renault\, BY
+ D-era Chinese brands and more.\n\nDates confirmed by the organisers.\n\nU
+ sually: Late October / November\n\nhttps://www.salaodoautomovel.com.br
+URL:https://www.salaodoautomovel.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Salão do Automóvel de São Paulo in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Salão do Automóvel de São Paulo tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

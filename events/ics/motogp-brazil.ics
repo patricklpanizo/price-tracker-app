@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:motogp-brazil-2027-04-02@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:MotoGP Grand Prix of Brazil
+LOCATION:Autódromo Internacional Ayrton Senna\, Goiânia\, GO
+DESCRIPTION:The MotoGP world championship returned to Brazil in 2026 after
+  more than 20 years\, at a renovated Goiânia circuit — Marc Márquez\,
+  Bagnaia and the factory teams racing in Brazil.\n\nDates confirmed by th
+ e organisers.\n\nProvisional 2027 calendar (round 3)\n\nUsually: March / 
+ April\n\nhttps://www.motogp.com
+URL:https://www.motogp.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:MotoGP Grand Prix of Brazil in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:MotoGP Grand Prix of Brazil tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

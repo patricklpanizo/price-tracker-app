@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:puro-sabor-2027-01@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Puro Sabor Festival — dates TBA (January 2027)
+LOCATION:Nicaraguan cigar factories\, Estelí & Granada
+DESCRIPTION:Nicaragua's premier cigar festival: a week in Estelí's tobacc
+ o country with Padrón\, Oliva\, Joya de Nicaragua and others — fields\
+ , rolling galleries and evening parties.\n\nExpected dates\, based on the
+  usual timing — check the official site.\n\nUsually: January\n\nhttps:/
+ /www.purosabor.com.ni
+URL:https://www.purosabor.com.ni
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Puro Sabor Festival this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hhn-2027-09@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Halloween Horror Nights — dates TBA (September 2027)
+LOCATION:Universal Studios Florida\, Orlando\, Florida
+DESCRIPTION:The world's premier Halloween event: haunted houses based on h
+ orror movies (Halloween\, The Exorcist\, Stranger Things…)\, scare zone
+ s full of actors and live shows.\n\nExpected dates\, based on the usual t
+ iming — check the official site.\n\nSelect nights\, September – early
+  November\n\nUsually: Select nights\, September – early November\n\nhtt
+ ps://www.universalorlando.com/web/en/us/things-to-do/events/halloween-hor
+ ror-nights
+URL:https://www.universalorlando.com/web/en/us/things-to-do/events/hallowe
+ en-horror-nights
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Halloween Horror Nights this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

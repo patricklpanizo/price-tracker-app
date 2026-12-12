@@ -1,0 +1,1647 @@
+{
+ "about": "Curated list of major events. next.status: confirmed = announced by the organisers; expected = based on the usual timing (dates not announced yet); uncertain = the event's future is unclear. A start of YYYY-MM means only the month is known.",
+ "checked": "2026-12-12",
+ "events": [
+  {
+   "id": "pebble-beach",
+   "name": "Pebble Beach Concours d'Elegance",
+   "cats": [
+    "classic"
+   ],
+   "br": false,
+   "city": "Pebble Beach, California",
+   "cc": "US",
+   "venue": "18th fairway, The Lodge at Pebble Beach",
+   "lat": 36.567,
+   "lon": -121.948,
+   "since": 1950,
+   "every": "year",
+   "next": {
+    "start": "2027-08-15",
+    "end": "2027-08-15",
+    "status": "confirmed"
+   },
+   "usual": "Sunday of Monterey Car Week, mid-August",
+   "desc": "The most prestigious car show in the world: around 200 of the rarest classic cars compete for Best of Show on the lawn by the Pacific. It closes Monterey Car Week, with auctions, tours and rallies all week long.",
+   "highlights": [
+    "Best of Show, the top prize in classic cars",
+    "Monterey Car Week auctions (RM Sotheby's, Gooding, Bonhams)",
+    "Tour d'Elegance along the coast, Thursday before"
+   ],
+   "url": "https://www.pebblebeachconcours.net",
+   "wiki": "en:Pebble Beach Concours d'Elegance"
+  },
+  {
+   "id": "goodwood-revival",
+   "name": "Goodwood Revival",
+   "cats": [
+    "classic"
+   ],
+   "br": false,
+   "city": "Chichester",
+   "cc": "GB",
+   "venue": "Goodwood Motor Circuit",
+   "lat": 50.859,
+   "lon": -0.759,
+   "since": 1998,
+   "every": "year",
+   "next": {
+    "start": "2027-09-17",
+    "end": "2027-09-19",
+    "status": "confirmed"
+   },
+   "usual": "Mid-September",
+   "desc": "Historic racing at full speed on a circuit frozen in 1948–1966, where everyone dresses in period clothes. Wheel-to-wheel races with Jaguars, Ferraris, Aston Martins and Cobras worth millions.",
+   "highlights": [
+    "Period dress code for visitors",
+    "Real races, not parades",
+    "2027 celebrates the Isle of Man TT"
+   ],
+   "url": "https://www.goodwood.com/motorsport/goodwood-revival/",
+   "wiki": "en:Goodwood Revival"
+  },
+  {
+   "id": "villa-deste",
+   "name": "Concorso d'Eleganza Villa d'Este",
+   "cats": [
+    "classic"
+   ],
+   "br": false,
+   "city": "Cernobbio, Lake Como",
+   "cc": "IT",
+   "venue": "Villa d'Este & Villa Erba",
+   "lat": 45.842,
+   "lon": 9.079,
+   "since": 1929,
+   "every": "year",
+   "next": {
+    "start": "2027-05-21",
+    "end": "2027-05-23",
+    "status": "expected"
+   },
+   "usual": "Late May",
+   "desc": "The oldest and most elegant concours in Europe, organised by BMW Group Classic on the shores of Lake Como. About 50 hand-picked cars, plus a concept-car class where brands unveil design studies.",
+   "highlights": [
+    "Coppa d'Oro by public vote",
+    "Public day at Villa Erba",
+    "Concept cars & prototypes"
+   ],
+   "url": "https://www.concorsodeleganzavilladeste.com",
+   "wiki": "en:Concorso d'Eleganza Villa d'Este"
+  },
+  {
+   "id": "retromobile",
+   "name": "Rétromobile",
+   "cats": [
+    "classic"
+   ],
+   "br": false,
+   "city": "Paris",
+   "cc": "FR",
+   "venue": "Paris Expo Porte de Versailles",
+   "lat": 48.832,
+   "lon": 2.287,
+   "since": 1976,
+   "every": "year",
+   "next": {
+    "start": "2027-02-03",
+    "end": "2027-02-07",
+    "status": "confirmed"
+   },
+   "usual": "Early February",
+   "desc": "Europe's great classic-car fair: manufacturers' heritage stands, hundreds of dealers and the famous Artcurial auction. The place to see — and buy — collector cars in winter.",
+   "highlights": [
+    "Artcurial auction",
+    "Cars for sale under €25,000 hall",
+    "Manufacturer heritage displays"
+   ],
+   "url": "https://www.retromobile.fr",
+   "wiki": "en:Rétromobile"
+  },
+  {
+   "id": "amelia",
+   "name": "The Amelia (Amelia Island Concours)",
+   "cats": [
+    "classic"
+   ],
+   "br": false,
+   "city": "Amelia Island, Florida",
+   "cc": "US",
+   "venue": "Golf Club of Amelia Island",
+   "lat": 30.584,
+   "lon": -81.443,
+   "since": 1996,
+   "every": "year",
+   "next": {
+    "start": "2027-03-04",
+    "end": "2027-03-07",
+    "status": "expected"
+   },
+   "usual": "Early March",
+   "desc": "One of America's top concours, now run by Hagerty, with a weekend of auctions (Broad Arrow, Gooding, Bonhams) and a Sunday show on the golf course.",
+   "highlights": [
+    "Sunday concours on the fairways",
+    "Big collector-car auctions",
+    "Cars & Coffee Saturday"
+   ],
+   "url": "https://www.theamelia.com",
+   "wiki": "en:Amelia Island Concours d'Elegance",
+   "commons": "\"Amelia Island Concours\""
+  },
+  {
+   "id": "mille-miglia",
+   "name": "1000 Miglia",
+   "cats": [
+    "classic"
+   ],
+   "br": false,
+   "city": "Brescia – Rome – Brescia",
+   "cc": "IT",
+   "venue": "Starts and ends on Viale Venezia, Brescia",
+   "lat": 45.541,
+   "lon": 10.219,
+   "since": 1927,
+   "every": "year",
+   "next": {
+    "start": "2027-06",
+    "status": "expected"
+   },
+   "usual": "Mid-June, over 5 days",
+   "desc": "\"The most beautiful race in the world\": the legendary road race (1927–1957) lives on as a regularity rally for cars built up to 1957, crossing Italy through medieval towns cheered by crowds.",
+   "highlights": [
+    "400+ pre-1957 cars",
+    "Night arrival in Rome",
+    "Free to watch along the route"
+   ],
+   "url": "https://www.1000miglia.it",
+   "wiki": "en:Mille Miglia",
+   "commons": "\"Mille Miglia\""
+  },
+  {
+   "id": "le-mans-classic",
+   "name": "Le Mans Classic",
+   "cats": [
+    "classic"
+   ],
+   "br": false,
+   "city": "Le Mans",
+   "cc": "FR",
+   "venue": "Circuit des 24 Heures",
+   "lat": 47.95,
+   "lon": 0.207,
+   "since": 2002,
+   "every": "2 years",
+   "next": {
+    "start": "2028-07",
+    "status": "expected"
+   },
+   "usual": "Early July, every two years",
+   "desc": "Historic racing around the clock on the full 13.6 km Le Mans circuit, with grids from every era of the 24 Hours — from 1923 to the 1980s Group C cars.",
+   "highlights": [
+    "Day-and-night historic races",
+    "Huge car-club parks",
+    "Next edition 2028"
+   ],
+   "url": "https://www.lemansclassic.com",
+   "wiki": "en:Le Mans Classic"
+  },
+  {
+   "id": "ebaa",
+   "name": "Encontro Brasileiro de Autos Antigos",
+   "cats": [
+    "classic"
+   ],
+   "br": true,
+   "city": "Águas de Lindóia, SP",
+   "cc": "BR",
+   "venue": "Praça Adhemar de Barros",
+   "lat": -22.476,
+   "lon": -46.633,
+   "since": 2016,
+   "every": "year",
+   "next": {
+    "start": "2027-05-27",
+    "end": "2027-05-30",
+    "status": "expected",
+    "note": "Usually over the Corpus Christi holiday"
+   },
+   "usual": "Corpus Christi long weekend (late May / June)",
+   "desc": "The biggest classic-car gathering in Latin America: thousands of antique cars fill the town's park, with pre-war rarities, muscle cars, Brazilian classics and a growing historic-motorcycle area. Free for visitors on foot.",
+   "highlights": [
+    "500,000+ visitors",
+    "Free entry for pedestrians",
+    "Historic motorcycles area"
+   ],
+   "url": "https://www.encontroaguasdelindoia.com.br",
+   "wiki": "pt:Águas de Lindóia",
+   "commons": "\"autos antigos\" Lindóia"
+  },
+  {
+   "id": "festival-of-speed",
+   "name": "Goodwood Festival of Speed",
+   "cats": [
+    "new",
+    "classic"
+   ],
+   "br": false,
+   "city": "Chichester",
+   "cc": "GB",
+   "venue": "Goodwood House",
+   "lat": 50.866,
+   "lon": -0.751,
+   "since": 1993,
+   "every": "year",
+   "next": {
+    "start": "2027-07-15",
+    "end": "2027-07-18",
+    "status": "confirmed"
+   },
+   "usual": "Mid-July",
+   "desc": "The world's greatest motoring garden party: brand-new hypercars make their debut next to F1 cars, rally legends and pre-war racers, all attacking the famous 1.16-mile hill climb.",
+   "highlights": [
+    "World debuts of new cars",
+    "Hill climb shootout",
+    "Supercar Paddock"
+   ],
+   "url": "https://www.goodwood.com/motorsport/festival-of-speed/",
+   "wiki": "en:Goodwood Festival of Speed"
+  },
+  {
+   "id": "salao-sp",
+   "name": "Salão do Automóvel de São Paulo",
+   "cats": [
+    "new"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Distrito Anhembi",
+   "lat": -23.515,
+   "lon": -46.636,
+   "since": 1960,
+   "every": "2 years",
+   "next": {
+    "start": "2027-10-30",
+    "end": "2027-11-07",
+    "status": "confirmed"
+   },
+   "usual": "Late October / November",
+   "desc": "Brazil's big motor show, back in 2025 after seven years with record crowds. Launches from Toyota, Hyundai, Stellantis, Renault, BYD-era Chinese brands and more.",
+   "highlights": [
+    "32nd edition",
+    "Test-drive areas",
+    "National launches"
+   ],
+   "url": "https://www.salaodoautomovel.com.br",
+   "wiki": "pt:Salão do Automóvel",
+   "commons": "\"Salão do Automóvel\" São Paulo"
+  },
+  {
+   "id": "iaa",
+   "name": "IAA Mobility",
+   "cats": [
+    "new"
+   ],
+   "br": false,
+   "city": "Munich",
+   "cc": "DE",
+   "venue": "Messe München + Open Space in the city centre",
+   "lat": 48.137,
+   "lon": 11.575,
+   "since": 1897,
+   "every": "2 years",
+   "next": {
+    "start": "2027-09-07",
+    "end": "2027-09-12",
+    "status": "confirmed"
+   },
+   "usual": "September, odd years",
+   "desc": "Germany's motor show (the former Frankfurt IAA): the German brands' biggest stage for world premieres, with free open-air brand pavilions spread across central Munich.",
+   "highlights": [
+    "World premieres from BMW, Mercedes, VW, Porsche",
+    "Free Open Space downtown",
+    "Test rides"
+   ],
+   "url": "https://www.iaa-mobility.com",
+   "wiki": "en:International Motor Show Germany",
+   "commons": "\"IAA Mobility\""
+  },
+  {
+   "id": "japan-mobility",
+   "name": "Japan Mobility Show",
+   "cats": [
+    "new"
+   ],
+   "br": false,
+   "city": "Tokyo",
+   "cc": "JP",
+   "venue": "Tokyo Big Sight",
+   "lat": 35.63,
+   "lon": 139.794,
+   "since": 1954,
+   "every": "2 years",
+   "next": {
+    "start": "2027-10-28",
+    "end": "2027-11-07",
+    "status": "expected"
+   },
+   "usual": "Late October – early November, odd years",
+   "desc": "The former Tokyo Motor Show: wild concept cars and the Japanese brands' latest — Toyota, Lexus, Honda, Nissan, Mazda, Subaru — plus motorcycles from Yamaha, Kawasaki and Suzuki.",
+   "highlights": [
+    "Japanese concept cars",
+    "Lexus & Toyota halls",
+    "Motorcycles too"
+   ],
+   "url": "https://www.japan-mobility-show.com/en/",
+   "wiki": "en:Tokyo Motor Show",
+   "commons": "\"Japan Mobility Show\""
+  },
+  {
+   "id": "ny-auto-show",
+   "name": "New York International Auto Show",
+   "cats": [
+    "new"
+   ],
+   "br": false,
+   "city": "New York",
+   "cc": "US",
+   "venue": "Javits Center",
+   "lat": 40.757,
+   "lon": -74.002,
+   "since": 1900,
+   "every": "year",
+   "next": {
+    "start": "2027-04",
+    "status": "expected"
+   },
+   "usual": "Late March / April",
+   "desc": "The oldest and largest auto show in North America, with world and US premieres and the World Car of the Year awards.",
+   "highlights": [
+    "World Car of the Year awards",
+    "1,000+ vehicles",
+    "Test tracks indoors"
+   ],
+   "url": "https://www.autoshowny.com",
+   "wiki": "en:New York International Auto Show"
+  },
+  {
+   "id": "auto-shanghai",
+   "name": "Auto Shanghai",
+   "cats": [
+    "new"
+   ],
+   "br": false,
+   "city": "Shanghai",
+   "cc": "CN",
+   "venue": "National Exhibition and Convention Center",
+   "lat": 31.19,
+   "lon": 121.3,
+   "since": 1985,
+   "every": "2 years",
+   "next": {
+    "start": "2027-04",
+    "status": "expected"
+   },
+   "usual": "April, odd years (Beijing in even years)",
+   "desc": "Now the world's most important motor show: Chinese brands (BYD, Xiaomi, Nio, Zeekr…) and global makers show their newest electric cars, many of which later reach Brazil.",
+   "highlights": [
+    "Hundreds of premieres",
+    "Cutting-edge EVs",
+    "Cars coming to Brazil next"
+   ],
+   "url": "https://www.autoshanghai.org",
+   "wiki": "en:Auto Shanghai"
+  },
+  {
+   "id": "detroit",
+   "name": "Detroit Auto Show",
+   "cats": [
+    "new"
+   ],
+   "br": false,
+   "city": "Detroit",
+   "cc": "US",
+   "venue": "Huntington Place",
+   "lat": 42.329,
+   "lon": -83.049,
+   "since": 1907,
+   "every": "year",
+   "next": {
+    "start": "2027-01",
+    "status": "expected"
+   },
+   "usual": "January",
+   "desc": "The Motor City's show, home turf of Ford, GM and Stellantis — trucks, muscle cars and American launches, back in its traditional January slot.",
+   "highlights": [
+    "Detroit Three home show",
+    "Indoor test tracks",
+    "Charity Preview gala"
+   ],
+   "url": "https://naias.com",
+   "wiki": "en:North American International Auto Show"
+  },
+  {
+   "id": "paris-motor-show",
+   "name": "Mondial de l'Auto (Paris Motor Show)",
+   "cats": [
+    "new"
+   ],
+   "br": false,
+   "city": "Paris",
+   "cc": "FR",
+   "venue": "Paris Expo Porte de Versailles",
+   "lat": 48.832,
+   "lon": 2.287,
+   "since": 1898,
+   "every": "2 years",
+   "next": {
+    "start": "2028-10",
+    "status": "expected"
+   },
+   "usual": "October, even years",
+   "desc": "The world's oldest motor show, a stage for European brands — Renault, Peugeot, Citroën, Alpine — and increasingly for Chinese newcomers.",
+   "highlights": [
+    "Oldest motor show (1898)",
+    "French brands' premieres",
+    "Next edition 2028"
+   ],
+   "url": "https://www.mondial-auto.com",
+   "wiki": "en:Paris Motor Show",
+   "commons": "\"Mondial de l'Automobile\""
+  },
+  {
+   "id": "eicma",
+   "name": "EICMA",
+   "cats": [
+    "moto"
+   ],
+   "br": false,
+   "city": "Milan",
+   "cc": "IT",
+   "venue": "Fiera Milano, Rho",
+   "lat": 45.52,
+   "lon": 9.08,
+   "since": 1914,
+   "every": "year",
+   "next": {
+    "start": "2027-11",
+    "status": "expected"
+   },
+   "usual": "Early November",
+   "desc": "The world's most important motorcycle show: Ducati, BMW, KTM, Honda, Yamaha, Triumph and others unveil next year's bikes, and the public votes for the most beautiful bike of the show.",
+   "highlights": [
+    "Next year's bikes unveiled",
+    "Most Beautiful Bike award",
+    "Motolive outdoor arena"
+   ],
+   "url": "https://www.eicma.it",
+   "wiki": "en:EICMA"
+  },
+  {
+   "id": "iom-tt",
+   "name": "Isle of Man TT",
+   "cats": [
+    "moto"
+   ],
+   "br": false,
+   "city": "Douglas, Isle of Man",
+   "cc": "IM",
+   "venue": "Snaefell Mountain Course",
+   "lat": 54.15,
+   "lon": -4.48,
+   "since": 1907,
+   "every": "year",
+   "next": {
+    "start": "2027-05-31",
+    "end": "2027-06-12",
+    "status": "confirmed"
+   },
+   "usual": "Late May – early June",
+   "desc": "The most famous and dangerous road race on earth: 60 km of public roads closed for riders averaging over 135 mph. Two weeks of practice and races with a unique festival atmosphere.",
+   "highlights": [
+    "100th Senior TT in 2027",
+    "Watch from the roadside",
+    "Mad Sunday lap"
+   ],
+   "url": "https://www.iomttraces.com",
+   "wiki": "en:Isle of Man TT"
+  },
+  {
+   "id": "sturgis",
+   "name": "Sturgis Motorcycle Rally",
+   "cats": [
+    "moto"
+   ],
+   "br": false,
+   "city": "Sturgis, South Dakota",
+   "cc": "US",
+   "venue": "Downtown Sturgis & the Black Hills",
+   "lat": 44.41,
+   "lon": -103.51,
+   "since": 1938,
+   "every": "year",
+   "next": {
+    "start": "2027-08-06",
+    "end": "2027-08-15",
+    "status": "confirmed"
+   },
+   "usual": "First half of August",
+   "desc": "The biggest motorcycle rally in the world: hundreds of thousands of riders, mostly Harley-Davidson and custom bikes, take over the Black Hills for ten days of rides, concerts and shows.",
+   "highlights": [
+    "Rides to Mount Rushmore",
+    "Buffalo Chip concerts",
+    "Main Street bike show"
+   ],
+   "url": "https://www.sturgismotorcyclerally.com",
+   "wiki": "en:Sturgis Motorcycle Rally"
+  },
+  {
+   "id": "daytona-bike-week",
+   "name": "Daytona Bike Week",
+   "cats": [
+    "moto"
+   ],
+   "br": false,
+   "city": "Daytona Beach, Florida",
+   "cc": "US",
+   "venue": "Main Street & Daytona International Speedway",
+   "lat": 29.21,
+   "lon": -81.02,
+   "since": 1937,
+   "every": "year",
+   "next": {
+    "start": "2027-03-05",
+    "end": "2027-03-14",
+    "status": "confirmed"
+   },
+   "usual": "Early–mid March",
+   "desc": "Ten days of motorcycles on Florida's beach: the Daytona 200 race, Supercross at the Speedway, custom bike shows and half a million riders.",
+   "highlights": [
+    "86th edition",
+    "Daytona 200 race",
+    "Daytona Supercross"
+   ],
+   "url": "https://www.daytonabeach.com/bike-week/",
+   "wiki": "en:Daytona Beach Bike Week"
+  },
+  {
+   "id": "wheels-and-waves",
+   "name": "Wheels and Waves",
+   "cats": [
+    "moto"
+   ],
+   "br": false,
+   "city": "Biarritz",
+   "cc": "FR",
+   "venue": "Biarritz & the Basque coast",
+   "lat": 43.48,
+   "lon": -1.56,
+   "since": 2012,
+   "every": "year",
+   "next": {
+    "start": "2027-06",
+    "status": "expected"
+   },
+   "usual": "Mid-June",
+   "desc": "The coolest custom-motorcycle festival: café racers, surf, art and music on the Basque coast, with the Punks Peak hill climb and El Rollo flat-track race.",
+   "highlights": [
+    "Punks Peak hill climb",
+    "Custom bike culture",
+    "Surf & art"
+   ],
+   "url": "https://www.wheels-and-waves.com",
+   "wiki": "en:Wheels and Waves"
+  },
+  {
+   "id": "dgr",
+   "name": "The Distinguished Gentleman's Ride",
+   "cats": [
+    "moto"
+   ],
+   "br": true,
+   "worldwide": true,
+   "city": "Worldwide — including São Paulo, Rio & other Brazilian cities",
+   "cc": "BR",
+   "venue": "Rides in 900+ cities",
+   "lat": -23.55,
+   "lon": -46.633,
+   "since": 2012,
+   "every": "year",
+   "next": {
+    "start": "2027-05-16",
+    "end": "2027-05-16",
+    "status": "expected",
+    "note": "Usually the third Sunday of May"
+   },
+   "usual": "Third Sunday of May",
+   "desc": "Riders on classic and vintage-styled motorcycles dress dapper — tweed, bow ties, moustaches — and ride through their city to raise money for men's health. Born in Sydney, now in 100+ countries.",
+   "highlights": [
+    "Dapper dress code",
+    "Classic & café-racer bikes",
+    "Rides in Brazil too"
+   ],
+   "url": "https://www.gentlemansride.com",
+   "wiki": "en:Distinguished Gentleman's Ride",
+   "commons": "\"Distinguished Gentleman's Ride\""
+  },
+  {
+   "id": "motogp-brazil",
+   "name": "MotoGP Grand Prix of Brazil",
+   "cats": [
+    "moto"
+   ],
+   "br": true,
+   "city": "Goiânia, GO",
+   "cc": "BR",
+   "venue": "Autódromo Internacional Ayrton Senna",
+   "lat": -16.719,
+   "lon": -49.193,
+   "since": 1987,
+   "every": "year",
+   "next": {
+    "start": "2027-04-02",
+    "end": "2027-04-04",
+    "status": "confirmed",
+    "note": "Provisional 2027 calendar (round 3)"
+   },
+   "usual": "March / April",
+   "desc": "The MotoGP world championship returned to Brazil in 2026 after more than 20 years, at a renovated Goiânia circuit — Marc Márquez, Bagnaia and the factory teams racing in Brazil.",
+   "highlights": [
+    "MotoGP, Moto2 & Moto3",
+    "Round 3 of the 2027 season",
+    "First lot of tickets on sale"
+   ],
+   "url": "https://www.motogp.com",
+   "wiki": "en:Brazilian motorcycle Grand Prix",
+   "commons": "MotoGP Goiânia"
+  },
+  {
+   "id": "barretos-motorcycles",
+   "name": "Barretos Motorcycles",
+   "cats": [
+    "moto"
+   ],
+   "br": true,
+   "city": "Barretos, SP",
+   "cc": "BR",
+   "venue": "Parque do Peão",
+   "lat": -20.556,
+   "lon": -48.568,
+   "since": 2005,
+   "every": "year",
+   "next": {
+    "start": "2027-05",
+    "status": "expected",
+    "note": "Usually late April / early May"
+   },
+   "usual": "Late April / early May",
+   "desc": "One of Brazil's largest motorcycle gatherings: tens of thousands of riders at the famous Parque do Peão for rock concerts, stunt shows and a huge camping area.",
+   "highlights": [
+    "Rock concerts",
+    "Stunt & acrobatics shows",
+    "Biker camping"
+   ],
+   "url": "https://www.independentes.com.br/motorcycles",
+   "wiki": "pt:Parque do Peão"
+  },
+  {
+   "id": "feis-ile",
+   "name": "Fèis Ìle — Islay Whisky Festival",
+   "cats": [
+    "whisky"
+   ],
+   "br": false,
+   "city": "Isle of Islay",
+   "cc": "GB",
+   "venue": "Islay's distilleries (Laphroaig, Lagavulin, Ardbeg, Bowmore…)",
+   "lat": 55.75,
+   "lon": -6.2,
+   "since": 1986,
+   "every": "year",
+   "next": {
+    "start": "2027-05-21",
+    "end": "2027-05-30",
+    "status": "expected"
+   },
+   "usual": "Last week of May",
+   "desc": "Peated-whisky heaven: each Islay distillery hosts its own open day, with festival-only bottlings, warehouse tastings straight from the cask, music and ceilidhs.",
+   "highlights": [
+    "Festival-exclusive bottlings",
+    "One distillery day each",
+    "Warehouse cask tastings"
+   ],
+   "url": "https://www.islayfestival.com",
+   "wiki": "en:Fèis Ìle",
+   "commons": "\"Feis Ile\" OR \"Fèis Ìle\""
+  },
+  {
+   "id": "spirit-of-speyside",
+   "name": "Spirit of Speyside Whisky Festival",
+   "cats": [
+    "whisky"
+   ],
+   "br": false,
+   "city": "Speyside (Dufftown, Aberlour…)",
+   "cc": "GB",
+   "venue": "50+ distilleries in Speyside",
+   "lat": 57.45,
+   "lon": -3.13,
+   "since": 1999,
+   "every": "year",
+   "next": {
+    "start": "2027-04-28",
+    "end": "2027-05-03",
+    "status": "confirmed"
+   },
+   "usual": "Late April – early May",
+   "desc": "Hundreds of events across the heartland of Scotch — home of Macallan, Glenfiddich, Glenlivet and Balvenie — with tastings, dinners and behind-the-scenes distillery tours.",
+   "highlights": [
+    "Rare distillery access",
+    "Whisky dinners",
+    "Speyside Whisky Awards"
+   ],
+   "url": "https://www.spiritofspeyside.com",
+   "wiki": "en:Speyside single malts",
+   "commons": "\"Spirit of Speyside\""
+  },
+  {
+   "id": "whisky-live-paris",
+   "name": "Whisky Live Paris",
+   "cats": [
+    "whisky"
+   ],
+   "br": false,
+   "city": "Paris",
+   "cc": "FR",
+   "venue": "Grande Halle de la Villette",
+   "lat": 48.89,
+   "lon": 2.392,
+   "since": 2004,
+   "every": "year",
+   "next": {
+    "start": "2027-09",
+    "status": "expected"
+   },
+   "usual": "Late September",
+   "desc": "Europe's biggest whisky show: hundreds of distilleries and independent bottlers from Scotland, Japan, the US and beyond, with masterclasses and rare drams.",
+   "highlights": [
+    "Huge range of tastings",
+    "Masterclasses",
+    "Spirits & cocktails area"
+   ],
+   "url": "https://www.whiskylive.paris",
+   "wiki": "en:Whisky Live"
+  },
+  {
+   "id": "whisky-show-london",
+   "name": "The Whisky Show",
+   "cats": [
+    "whisky"
+   ],
+   "br": false,
+   "city": "London",
+   "cc": "GB",
+   "venue": "Old Billingsgate",
+   "lat": 51.509,
+   "lon": -0.084,
+   "since": 2009,
+   "every": "year",
+   "next": {
+    "start": "2027-10",
+    "status": "expected"
+   },
+   "usual": "Early October",
+   "desc": "The Whisky Exchange's show — known for its \"Dream Dram\" tokens to taste extremely old and rare whiskies, and a quality-over-quantity line-up.",
+   "highlights": [
+    "Dream Drams of rare whisky",
+    "Food included",
+    "Old & rare bottles"
+   ],
+   "url": "https://whiskyshow.com",
+   "wiki": "en:The Whisky Exchange",
+   "commons": "\"Whisky Show\" London"
+  },
+  {
+   "id": "whiskyfest-ny",
+   "name": "WhiskyFest New York",
+   "cats": [
+    "whisky"
+   ],
+   "br": false,
+   "city": "New York",
+   "cc": "US",
+   "venue": "Marriott Marquis, Times Square",
+   "lat": 40.758,
+   "lon": -73.986,
+   "since": 1998,
+   "every": "year",
+   "next": {
+    "start": "2027-10",
+    "status": "expected"
+   },
+   "usual": "October / November",
+   "desc": "Whisky Advocate's flagship tasting, the biggest whisky night in America — bourbon, rye, Scotch and Japanese whisky, plus the Whisky of the Year reveal.",
+   "highlights": [
+    "Whisky of the Year reveal",
+    "Bourbon & rye legends",
+    "Seminars with master distillers"
+   ],
+   "url": "https://whiskyadvocate.com/whiskyfest",
+   "wiki": "en:Whisky Advocate",
+   "commons": "WhiskyFest"
+  },
+  {
+   "id": "prowine-sp",
+   "name": "ProWine São Paulo",
+   "cats": [
+    "wine",
+    "whisky"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Expo Center Norte",
+   "lat": -23.512,
+   "lon": -46.611,
+   "since": 2018,
+   "every": "year",
+   "next": {
+    "start": "2027-10",
+    "status": "expected"
+   },
+   "usual": "Early October",
+   "desc": "The biggest wine and spirits fair in the Americas: 2,000+ producers from 40+ countries. The ProSpirits area covers whisky, gin, cachaça and tequila. Mainly for the trade.",
+   "highlights": [
+    "2,000+ producers",
+    "ProSpirits area (whisky)",
+    "Trade fair — registration needed"
+   ],
+   "url": "https://www.prowine-saopaulo.com",
+   "wiki": "en:ProWein",
+   "commons": "\"ProWine\" São Paulo"
+  },
+  {
+   "id": "festival-habano",
+   "name": "Festival del Habano",
+   "cats": [
+    "cigars"
+   ],
+   "br": false,
+   "city": "Havana",
+   "cc": "CU",
+   "venue": "Palacio de Convenciones & Pabexpo",
+   "lat": 23.11,
+   "lon": -82.42,
+   "since": 1999,
+   "every": "year",
+   "next": {
+    "start": "2027-02",
+    "status": "uncertain",
+    "note": "The 2026 edition was postponed and then cancelled; no 2027 dates announced"
+   },
+   "usual": "Late February / early March",
+   "desc": "The cigar world's biggest event when it runs: new Cohiba, Montecristo and Partagás releases, visits to Vuelta Abajo plantations and factories, and the gala dinner with the famous humidor auction.",
+   "highlights": [
+    "New Habanos launches",
+    "Plantation & factory visits",
+    "Gala humidor auction"
+   ],
+   "url": "https://www.habanos.com",
+   "wiki": "en:Habanos S.A.",
+   "commons": "\"Festival del Habano\""
+  },
+  {
+   "id": "procigar",
+   "name": "ProCigar Festival",
+   "cats": [
+    "cigars"
+   ],
+   "br": false,
+   "city": "Santiago de los Caballeros",
+   "cc": "DO",
+   "venue": "Factories & fields in the Cibao valley, plus La Romana",
+   "lat": 19.45,
+   "lon": -70.7,
+   "since": 2009,
+   "every": "year",
+   "next": {
+    "start": "2027-02-16",
+    "end": "2027-02-19",
+    "status": "confirmed"
+   },
+   "usual": "February",
+   "desc": "Dominican cigar makers — Arturo Fuente, Davidoff, La Flor Dominicana, Quesada and more — open their factories and tobacco fields for a week of tours, dinners and the White Party.",
+   "highlights": [
+    "19th edition",
+    "Factory & field tours",
+    "Arturo Fuente's Chateau de la Fuente"
+   ],
+   "url": "https://www.procigar.org",
+   "wiki": "en:Dominican Republic cigar"
+  },
+  {
+   "id": "puro-sabor",
+   "name": "Puro Sabor Festival",
+   "cats": [
+    "cigars"
+   ],
+   "br": false,
+   "city": "Estelí & Granada",
+   "cc": "NI",
+   "venue": "Nicaraguan cigar factories",
+   "lat": 13.09,
+   "lon": -86.35,
+   "since": 2012,
+   "every": "year",
+   "next": {
+    "start": "2027-01",
+    "status": "expected"
+   },
+   "usual": "January",
+   "desc": "Nicaragua's premier cigar festival: a week in Estelí's tobacco country with Padrón, Oliva, Joya de Nicaragua and others — fields, rolling galleries and evening parties.",
+   "highlights": [
+    "Estelí factory tours",
+    "Tobacco fields at harvest",
+    "Gala nights"
+   ],
+   "url": "https://www.purosabor.com.ni",
+   "wiki": "en:Estelí"
+  },
+  {
+   "id": "big-smoke",
+   "name": "Cigar Aficionado's Big Smoke",
+   "cats": [
+    "cigars"
+   ],
+   "br": false,
+   "city": "Las Vegas",
+   "cc": "US",
+   "venue": "Wynn Las Vegas",
+   "lat": 36.127,
+   "lon": -115.166,
+   "since": 1993,
+   "every": "year",
+   "next": {
+    "start": "2027-11",
+    "status": "expected"
+   },
+   "usual": "November",
+   "desc": "The biggest public cigar party in the US: evening smokers with the top brands and seminars from legendary cigar makers, organised by Cigar Aficionado magazine.",
+   "highlights": [
+    "Dozens of brands in one night",
+    "Seminars with cigar makers",
+    "Cigars, spirits & food"
+   ],
+   "url": "https://www.cigaraficionado.com/bigsmoke",
+   "wiki": "en:Cigar Aficionado",
+   "commons": "\"Big Smoke\" cigar"
+  },
+  {
+   "id": "vinitaly",
+   "name": "Vinitaly",
+   "cats": [
+    "wine"
+   ],
+   "br": false,
+   "city": "Verona",
+   "cc": "IT",
+   "venue": "Veronafiere",
+   "lat": 45.42,
+   "lon": 10.997,
+   "since": 1967,
+   "every": "year",
+   "next": {
+    "start": "2027-04-11",
+    "end": "2027-04-14",
+    "status": "confirmed"
+   },
+   "usual": "April",
+   "desc": "The world's biggest Italian wine fair: 4,000 wineries from Barolo to Brunello and Amarone, plus Vinitaly and the City with tastings all over Verona's historic centre.",
+   "highlights": [
+    "4,000 Italian wineries",
+    "Vinitaly and the City (public)",
+    "Rare vertical tastings"
+   ],
+   "url": "https://www.vinitaly.com",
+   "wiki": "en:Vinitaly"
+  },
+  {
+   "id": "prowein",
+   "name": "ProWein",
+   "cats": [
+    "wine"
+   ],
+   "br": false,
+   "city": "Düsseldorf",
+   "cc": "DE",
+   "venue": "Messe Düsseldorf",
+   "lat": 51.264,
+   "lon": 6.74,
+   "since": 1994,
+   "every": "year",
+   "next": {
+    "start": "2027-03-07",
+    "end": "2027-03-09",
+    "status": "confirmed"
+   },
+   "usual": "March",
+   "desc": "The world's leading international wine and spirits trade fair — producers from every wine country under one roof. Trade visitors only.",
+   "highlights": [
+    "Every wine region in one place",
+    "Spirits & craft drinks",
+    "Trade only"
+   ],
+   "url": "https://www.prowein.com",
+   "wiki": "en:ProWein"
+  },
+  {
+   "id": "wine-paris",
+   "name": "Wine Paris & Vinexpo Paris",
+   "cats": [
+    "wine"
+   ],
+   "br": false,
+   "city": "Paris",
+   "cc": "FR",
+   "venue": "Paris Expo Porte de Versailles",
+   "lat": 48.832,
+   "lon": 2.287,
+   "since": 1981,
+   "every": "year",
+   "next": {
+    "start": "2027-02-15",
+    "end": "2027-02-17",
+    "status": "confirmed"
+   },
+   "usual": "February",
+   "desc": "Vinexpo (born in Bordeaux in 1981) and Wine Paris together form one of the world's largest wine and spirits fairs, with France's great appellations front and centre.",
+   "highlights": [
+    "French appellations",
+    "Be Spirits hall",
+    "Trade fair"
+   ],
+   "url": "https://wineparis.com",
+   "wiki": "en:Vinexpo",
+   "commons": "Vinexpo"
+  },
+  {
+   "id": "hospices-de-beaune",
+   "name": "Hospices de Beaune Wine Auction",
+   "cats": [
+    "wine"
+   ],
+   "br": false,
+   "city": "Beaune, Burgundy",
+   "cc": "FR",
+   "venue": "Les Halles de Beaune",
+   "lat": 47.022,
+   "lon": 4.838,
+   "since": 1859,
+   "every": "year",
+   "next": {
+    "start": "2027-11-21",
+    "end": "2027-11-21",
+    "status": "expected",
+    "note": "Always the third Sunday of November"
+   },
+   "usual": "Third Sunday of November",
+   "desc": "The world's most famous charity wine auction, run by Christie's for Burgundy's historic hospital. The whole town celebrates the Trois Glorieuses weekend with tastings in the streets.",
+   "highlights": [
+    "Since 1859",
+    "Trois Glorieuses weekend",
+    "Street tastings in Beaune"
+   ],
+   "url": "https://hospices-de-beaune.com",
+   "wiki": "en:Hospices de Beaune",
+   "commons": "\"Hospices de Beaune\" vente"
+  },
+  {
+   "id": "wine-south-america",
+   "name": "Wine South America",
+   "cats": [
+    "wine"
+   ],
+   "br": true,
+   "city": "Bento Gonçalves, RS",
+   "cc": "BR",
+   "venue": "Fundaparque",
+   "lat": -29.171,
+   "lon": -51.519,
+   "since": 2018,
+   "every": "year",
+   "next": {
+    "start": "2027-05-04",
+    "end": "2027-05-06",
+    "status": "confirmed"
+   },
+   "usual": "May",
+   "desc": "International wine fair in Brazil's wine capital, organised with Vinitaly's team: Brazilian wineries from the Serra Gaúcha and beyond plus producers from 20 countries.",
+   "highlights": [
+    "Brazil's wine capital",
+    "Vinitaly partnership",
+    "Masterclasses for sommeliers"
+   ],
+   "url": "https://www.winesa.com.br",
+   "wiki": "en:Bento Gonçalves",
+   "commons": "\"Wine South America\""
+  },
+  {
+   "id": "festa-da-uva",
+   "name": "Festa Nacional da Uva",
+   "cats": [
+    "wine"
+   ],
+   "br": true,
+   "city": "Caxias do Sul, RS",
+   "cc": "BR",
+   "venue": "Parque de Exposições da Festa da Uva",
+   "lat": -29.168,
+   "lon": -51.179,
+   "since": 1931,
+   "every": "2 years",
+   "next": {
+    "start": "2028-02",
+    "status": "expected",
+    "note": "Held in even years, around the grape harvest (Feb–Mar)"
+   },
+   "usual": "February – March, even years",
+   "desc": "Brazil's traditional harvest festival celebrating the Italian immigrants of the Serra Gaúcha: parades of allegorical floats, the festival queen, grapes, wine and Italian food.",
+   "highlights": [
+    "Harvest parades",
+    "Wine & grape tastings",
+    "Next edition 2028"
+   ],
+   "url": "https://www.festadauva.com.br",
+   "wiki": "pt:Festa Nacional da Uva",
+   "commons": "\"Festa da Uva\" Caxias"
+  },
+  {
+   "id": "sitges",
+   "name": "Sitges Film Festival",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": false,
+   "city": "Sitges (Barcelona)",
+   "cc": "ES",
+   "venue": "Auditori Melià & cinemas in town",
+   "lat": 41.235,
+   "lon": 1.81,
+   "since": 1968,
+   "every": "year",
+   "next": {
+    "start": "2027-10",
+    "status": "expected"
+   },
+   "usual": "Early – mid October",
+   "desc": "The world's No. 1 fantastic and horror film festival: premieres, legendary guests and the Zombie Walk, in a seaside town near Barcelona.",
+   "highlights": [
+    "Top horror premieres",
+    "Sitges Zombie Walk",
+    "Midnight X-Treme sessions"
+   ],
+   "url": "https://sitgesfilmfestival.com",
+   "wiki": "en:Sitges Film Festival"
+  },
+  {
+   "id": "fantasia",
+   "name": "Fantasia International Film Festival",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": false,
+   "city": "Montreal",
+   "cc": "CA",
+   "venue": "Concordia University cinemas",
+   "lat": 45.497,
+   "lon": -73.578,
+   "since": 1996,
+   "every": "year",
+   "next": {
+    "start": "2027-07",
+    "status": "expected"
+   },
+   "usual": "Mid-July – early August",
+   "desc": "North America's largest genre festival — three weeks of horror, sci-fi, action and Asian cult cinema with some of the loudest, most passionate audiences anywhere.",
+   "highlights": [
+    "3 weeks of genre films",
+    "Asian cult cinema",
+    "Legendary crowds"
+   ],
+   "url": "https://fantasiafestival.com",
+   "wiki": "en:Fantasia International Film Festival"
+  },
+  {
+   "id": "fantastic-fest",
+   "name": "Fantastic Fest",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": false,
+   "city": "Austin, Texas",
+   "cc": "US",
+   "venue": "Alamo Drafthouse South Lamar",
+   "lat": 30.256,
+   "lon": -97.763,
+   "since": 2005,
+   "every": "year",
+   "next": {
+    "start": "2027-09",
+    "status": "expected"
+   },
+   "usual": "Late September",
+   "desc": "The biggest genre film festival in the US, famous for secret screenings, horror premieres and its wild Fantastic Feud and Fantastic Debates.",
+   "highlights": [
+    "Secret screenings",
+    "US horror premieres",
+    "Alamo Drafthouse vibe"
+   ],
+   "url": "https://fantasticfest.com",
+   "wiki": "en:Fantastic Fest"
+  },
+  {
+   "id": "frightfest",
+   "name": "FrightFest",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": false,
+   "city": "London",
+   "cc": "GB",
+   "venue": "Cineworld Leicester Square",
+   "lat": 51.511,
+   "lon": -0.13,
+   "since": 2000,
+   "every": "year",
+   "next": {
+    "start": "2027-08-26",
+    "end": "2027-08-30",
+    "status": "expected",
+    "note": "Usually the August bank holiday weekend"
+   },
+   "usual": "August bank-holiday weekend",
+   "desc": "The UK's biggest horror festival: five days of non-stop horror premieres in Leicester Square, with directors and stars in attendance.",
+   "highlights": [
+    "UK & world horror premieres",
+    "Five days non-stop",
+    "Guests on stage"
+   ],
+   "url": "https://www.frightfest.co.uk",
+   "wiki": "en:FrightFest (film festival)"
+  },
+  {
+   "id": "bifff",
+   "name": "BIFFF — Brussels International Fantastic Film Festival",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": false,
+   "city": "Brussels",
+   "cc": "BE",
+   "venue": "Palais 10, Brussels Expo",
+   "lat": 50.9,
+   "lon": 4.34,
+   "since": 1983,
+   "every": "year",
+   "next": {
+    "start": "2027-04",
+    "status": "expected"
+   },
+   "usual": "April",
+   "desc": "A cult horror and fantasy festival with the rowdiest audience in Europe, plus the famous Body Painting contest and the Vampire Ball.",
+   "highlights": [
+    "Vampire Ball",
+    "Body Painting contest",
+    "Cult audience"
+   ],
+   "url": "https://www.bifff.net",
+   "wiki": "en:Brussels International Fantastic Film Festival",
+   "commons": "\"Brussels International Fantastic Film Festival\""
+  },
+  {
+   "id": "fantasporto",
+   "name": "Fantasporto",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": false,
+   "city": "Porto",
+   "cc": "PT",
+   "venue": "Batalha Centro de Cinema",
+   "lat": 41.146,
+   "lon": -8.607,
+   "since": 1981,
+   "every": "year",
+   "next": {
+    "start": "2027-02-26",
+    "end": "2027-03-07",
+    "status": "expected"
+   },
+   "usual": "Late February – early March",
+   "desc": "Portugal's international fantastic film festival, one of Europe's oldest horror and fantasy showcases, in the heart of Porto.",
+   "highlights": [
+    "Horror & fantasy competition",
+    "Orient Express section",
+    "Porto in winter"
+   ],
+   "url": "https://www.fantasporto.com",
+   "wiki": "en:Fantasporto"
+  },
+  {
+   "id": "hhn",
+   "name": "Halloween Horror Nights",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": false,
+   "city": "Orlando, Florida",
+   "cc": "US",
+   "venue": "Universal Studios Florida",
+   "lat": 28.475,
+   "lon": -81.468,
+   "since": 1991,
+   "every": "year",
+   "next": {
+    "start": "2027-09",
+    "status": "expected",
+    "note": "Select nights, September – early November"
+   },
+   "usual": "Select nights, September – early November",
+   "desc": "The world's premier Halloween event: haunted houses based on horror movies (Halloween, The Exorcist, Stranger Things…), scare zones full of actors and live shows.",
+   "highlights": [
+    "Movie-based haunted houses",
+    "Scare zones",
+    "Also in Hollywood"
+   ],
+   "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/halloween-horror-nights",
+   "wiki": "en:Halloween Horror Nights",
+   "commons": "\"Halloween Horror Nights\""
+  },
+  {
+   "id": "fantaspoa",
+   "name": "Fantaspoa",
+   "cats": [
+    "movies"
+   ],
+   "horror": true,
+   "br": true,
+   "city": "Porto Alegre, RS",
+   "cc": "BR",
+   "venue": "Cinemateca Capitólio and other cinemas",
+   "lat": -30.032,
+   "lon": -51.23,
+   "since": 2005,
+   "every": "year",
+   "next": {
+    "start": "2027-04-07",
+    "end": "2027-04-25",
+    "status": "expected"
+   },
+   "usual": "April",
+   "desc": "Latin America's biggest fantastic film festival: 200+ horror, fantasy and sci-fi films, most never shown in Brazil before, with world premieres and the Madrugadão all-night marathon.",
+   "highlights": [
+    "200+ genre films",
+    "World premieres",
+    "Madrugadão all-nighter"
+   ],
+   "url": "https://www.fantaspoa.com",
+   "wiki": "en:Fantaspoa"
+  },
+  {
+   "id": "cannes",
+   "name": "Cannes Film Festival",
+   "cats": [
+    "movies"
+   ],
+   "br": false,
+   "city": "Cannes",
+   "cc": "FR",
+   "venue": "Palais des Festivals",
+   "lat": 43.551,
+   "lon": 7.017,
+   "since": 1946,
+   "every": "year",
+   "next": {
+    "start": "2027-05",
+    "status": "expected"
+   },
+   "usual": "Mid-May",
+   "desc": "The most glamorous film festival in the world: the Palme d'Or, red-carpet premieres and the Croisette full of stars. Midnight Screenings often show the year's best horror.",
+   "highlights": [
+    "Palme d'Or",
+    "Red carpet",
+    "Midnight Screenings (genre)"
+   ],
+   "url": "https://www.festival-cannes.com",
+   "wiki": "en:Cannes Film Festival"
+  },
+  {
+   "id": "venice",
+   "name": "Venice Film Festival",
+   "cats": [
+    "movies"
+   ],
+   "br": false,
+   "city": "Venice (Lido)",
+   "cc": "IT",
+   "venue": "Palazzo del Cinema, Lido",
+   "lat": 45.405,
+   "lon": 12.367,
+   "since": 1932,
+   "every": "year",
+   "next": {
+    "start": "2027-08",
+    "status": "expected",
+    "note": "Late August – early September"
+   },
+   "usual": "Late August – early September",
+   "desc": "The oldest film festival in the world, where many Oscar winners premiere. The Golden Lion is awarded on the Lido.",
+   "highlights": [
+    "Golden Lion",
+    "Oscar-season launchpad",
+    "Since 1932"
+   ],
+   "url": "https://www.labiennale.org/en/cinema",
+   "wiki": "en:Venice Film Festival"
+  },
+  {
+   "id": "berlinale",
+   "name": "Berlinale",
+   "cats": [
+    "movies"
+   ],
+   "br": false,
+   "city": "Berlin",
+   "cc": "DE",
+   "venue": "Berlinale Palast, Potsdamer Platz",
+   "lat": 52.51,
+   "lon": 13.373,
+   "since": 1951,
+   "every": "year",
+   "next": {
+    "start": "2027-02",
+    "status": "expected"
+   },
+   "usual": "Mid-February",
+   "desc": "Berlin's international film festival, the largest public film festival in the world by tickets sold. The Golden Bear is its top prize.",
+   "highlights": [
+    "Golden Bear",
+    "Biggest public audience",
+    "Tickets for everyone"
+   ],
+   "url": "https://www.berlinale.de",
+   "wiki": "en:Berlin International Film Festival"
+  },
+  {
+   "id": "oscars",
+   "name": "The Oscars (99th Academy Awards)",
+   "cats": [
+    "movies"
+   ],
+   "br": false,
+   "city": "Los Angeles",
+   "cc": "US",
+   "venue": "Dolby Theatre, Hollywood",
+   "lat": 34.102,
+   "lon": -118.34,
+   "since": 1929,
+   "every": "year",
+   "next": {
+    "start": "2027-03-14",
+    "end": "2027-03-14",
+    "status": "confirmed"
+   },
+   "usual": "March",
+   "desc": "Hollywood's biggest night. Nominations are announced on 21 January 2027; the ceremony airs live on 14 March.",
+   "highlights": [
+    "Nominations 21 Jan 2027",
+    "Live from Hollywood",
+    "Moves to YouTube in 2029"
+   ],
+   "url": "https://www.oscars.org",
+   "wiki": "en:Academy Awards",
+   "commons": "\"Academy Awards\" red carpet"
+  },
+  {
+   "id": "gramado",
+   "name": "Festival de Cinema de Gramado",
+   "cats": [
+    "movies"
+   ],
+   "br": true,
+   "city": "Gramado, RS",
+   "cc": "BR",
+   "venue": "Palácio dos Festivais",
+   "lat": -29.379,
+   "lon": -50.876,
+   "since": 1973,
+   "every": "year",
+   "next": {
+    "start": "2027-08",
+    "status": "expected"
+   },
+   "usual": "August",
+   "desc": "Brazil's most traditional film festival, with the Kikito trophy, red carpet on Rua Coberta and Brazilian and Latin American premieres in the mountains of the Serra Gaúcha.",
+   "highlights": [
+    "Kikito awards",
+    "Red carpet in Gramado",
+    "Brazilian premieres"
+   ],
+   "url": "https://www.festivaldegramado.net",
+   "wiki": "pt:Festival de Cinema de Gramado"
+  },
+  {
+   "id": "mostra-sp",
+   "name": "Mostra Internacional de Cinema de São Paulo",
+   "cats": [
+    "movies"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Cinemas across the city",
+   "lat": -23.561,
+   "lon": -46.656,
+   "since": 1977,
+   "every": "year",
+   "next": {
+    "start": "2027-10",
+    "status": "expected"
+   },
+   "usual": "Mid-October – early November",
+   "desc": "Two weeks and 300+ films from around the world in São Paulo's cinemas, including the big international festival titles and genre films months before release.",
+   "highlights": [
+    "300+ films",
+    "Festival favourites early",
+    "Free open-air screenings"
+   ],
+   "url": "https://mostra.org",
+   "wiki": "pt:Mostra Internacional de Cinema de São Paulo"
+  },
+  {
+   "id": "festival-do-rio",
+   "name": "Festival do Rio",
+   "cats": [
+    "movies"
+   ],
+   "br": true,
+   "city": "Rio de Janeiro, RJ",
+   "cc": "BR",
+   "venue": "Cinemas across Rio",
+   "lat": -22.906,
+   "lon": -43.173,
+   "since": 1999,
+   "every": "year",
+   "next": {
+    "start": "2027-10",
+    "status": "expected"
+   },
+   "usual": "October",
+   "desc": "Rio's international film festival, one of the largest in Latin America, with the Première Brasil competition and a Midnight Movies section for horror fans.",
+   "highlights": [
+    "Première Brasil",
+    "Midnight Movies (horror)",
+    "Hundreds of films"
+   ],
+   "url": "https://www.festivaldorio.com.br",
+   "wiki": "pt:Festival do Rio",
+   "commons": "\"Festival do Rio\""
+  },
+  {
+   "id": "ccxp",
+   "name": "CCXP São Paulo",
+   "cats": [
+    "movies"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "São Paulo Expo",
+   "lat": -23.651,
+   "lon": -46.618,
+   "since": 2014,
+   "every": "year",
+   "next": {
+    "start": "2027-12",
+    "status": "expected"
+   },
+   "usual": "Early December",
+   "desc": "One of the biggest pop-culture conventions in the world: Hollywood studios bring stars and exclusive trailers, including the year's big horror releases.",
+   "highlights": [
+    "Hollywood panels & stars",
+    "Exclusive trailers",
+    "Huge exhibition halls"
+   ],
+   "url": "https://www.ccxp.com.br",
+   "wiki": "en:Comic Con Experience",
+   "commons": "CCXP São Paulo"
+  }
+ ]
+}

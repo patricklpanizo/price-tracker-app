@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:detroit-2027-01@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Detroit Auto Show — dates TBA (January 2027)
+LOCATION:Huntington Place\, Detroit
+DESCRIPTION:The Motor City's show\, home turf of Ford\, GM and Stellantis 
+ — trucks\, muscle cars and American launches\, back in its traditional 
+ January slot.\n\nExpected dates\, based on the usual timing — check the
+  official site.\n\nUsually: January\n\nhttps://naias.com
+URL:https://naias.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Detroit Auto Show this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

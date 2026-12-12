@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whisky-show-london-2027-10@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:The Whisky Show — dates TBA (October 2027)
+LOCATION:Old Billingsgate\, London
+DESCRIPTION:The Whisky Exchange's show — known for its "Dream Dram" toke
+ ns to taste extremely old and rare whiskies\, and a quality-over-quantity
+  line-up.\n\nExpected dates\, based on the usual timing — check the off
+ icial site.\n\nUsually: Early October\n\nhttps://whiskyshow.com
+URL:https://whiskyshow.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:The Whisky Show this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

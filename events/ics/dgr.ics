@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dgr-2027-05-16@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:The Distinguished Gentleman's Ride (expected dates)
+LOCATION:Rides in 900+ cities\, Worldwide — including São Paulo\, Rio &
+  other Brazilian cities
+DESCRIPTION:Riders on classic and vintage-styled motorcycles dress dapper 
+ — tweed\, bow ties\, moustaches — and ride through their city to rais
+ e money for men's health. Born in Sydney\, now in 100+ countries.\n\nExpe
+ cted dates\, based on the usual timing — check the official site.\n\nUs
+ ually the third Sunday of May\n\nUsually: Third Sunday of May\n\nhttps://
+ www.gentlemansride.com
+URL:https://www.gentlemansride.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:The Distinguished Gentleman's Ride in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:The Distinguished Gentleman's Ride tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

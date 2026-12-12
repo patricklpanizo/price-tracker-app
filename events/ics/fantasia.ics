@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fantasia-2027-07@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Fantasia International Film Festival — dates TBA (July 2027)
+LOCATION:Concordia University cinemas\, Montreal
+DESCRIPTION:North America's largest genre festival — three weeks of horr
+ or\, sci-fi\, action and Asian cult cinema with some of the loudest\, mos
+ t passionate audiences anywhere.\n\nExpected dates\, based on the usual t
+ iming — check the official site.\n\nUsually: Mid-July – early August\
+ n\nhttps://fantasiafestival.com
+URL:https://fantasiafestival.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Fantasia International Film Festival this month — check the 
+ dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

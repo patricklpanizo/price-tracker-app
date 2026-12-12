@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vinitaly-2027-04-11@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270415
+SUMMARY:Vinitaly
+LOCATION:Veronafiere\, Verona
+DESCRIPTION:The world's biggest Italian wine fair: 4\,000 wineries from Ba
+ rolo to Brunello and Amarone\, plus Vinitaly and the City with tastings a
+ ll over Verona's historic centre.\n\nDates confirmed by the organisers.\n
+ \nUsually: April\n\nhttps://www.vinitaly.com
+URL:https://www.vinitaly.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Vinitaly in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Vinitaly tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

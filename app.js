@@ -16,7 +16,9 @@
   };
   const ui = { trip: null, sort: "date", open: new Set(), selectedDepart: null,
                view: localStorage.getItem("ft.view") || "flights", showOther: false,
-               mode: localStorage.getItem("ft.mode") || "flights", ntnbRange: localStorage.getItem("ft.ntnb") || "1Y" };
+               mode: localStorage.getItem("ft.mode") || "flights", ntnbRange: localStorage.getItem("ft.ntnb") || "1Y",
+               wevCat: localStorage.getItem("ft.wevCat") || "all",
+               wevWhere: JSON.parse(localStorage.getItem("ft.wevWhere") || '{"br":true,"abroad":true}'), wevPin: null };
   // colour theme per destination (see style.css); unknown cities take the next one in turn
   const THEMES = { SYD: "sky", BKK: "sunset", HKG: "neon" };
   const THEME_ORDER = ["sky", "sunset", "neon", "jungle", "berry", "gold", "ocean", "rose"];
@@ -247,6 +249,7 @@
   function render(offlineNote) {
     renderModes();
     if (ui.mode === "debentures") { renderDebentures(offlineNote); return; }
+    if (ui.mode === "events") { renderWorldEvents(); return; }
     $("title").textContent = document.title = "Flights";
     const dash = data.dashboard;
     const updated = new Date(dash.updated_at);
@@ -705,7 +708,7 @@
 
   /* ── debentures ─────────────────────────────────────────── */
   function renderModes() {
-    const modes = [["flights", "✈️", "Flights"], ["debentures", "📈", "Debentures"]];
+    const modes = [["flights", "✈️", "Flights"], ["debentures", "📈", "Debentures"], ["events", "🌍", "Events"]];
     $("modes").hidden = false;
     $("modes").replaceChildren(...modes.map(([key, icon, label]) => h("button", {
       "aria-pressed": String(ui.mode === key),
@@ -899,6 +902,278 @@
   const titleCase = s => !s ? "" : s === s.toUpperCase()
     ? s.toLowerCase().replace(/(^|[\s/(-])(\p{L})/gu, (m, a, c) => a + c.toUpperCase()).replace(/\b(S\.?a\.?|S\/a)$/i, "S.A.")
     : s;
+
+  /* ── world events (events/data.json, same site; no GitHub key needed) ── */
+  // fixed order = validated categorical palette order (blue, orange, aqua, yellow, magenta, green, violet)
+  const WCATS = [
+    { key: "new", icon: "🚗", label: "New cars", color: "#257de0", grad: "linear-gradient(135deg, #1c7ed6 0%, #5f3dc4 100%)" },
+    { key: "classic", icon: "🏎️", label: "Classic cars", color: "#f47230", grad: "linear-gradient(135deg, #f76707 0%, #e03131 100%)" },
+    { key: "moto", icon: "🏍️", label: "Motorcycles", color: "#00b894", grad: "linear-gradient(135deg, #0ca678 0%, #1971c2 100%)" },
+    { key: "whisky", icon: "🥃", label: "Whisky", color: "#f2a600", grad: "linear-gradient(135deg, #fab005 0%, #d9480f 100%)" },
+    { key: "wine", icon: "🍷", label: "Wine", color: "#ee7fac", grad: "linear-gradient(135deg, #e64980 0%, #862e9c 100%)" },
+    { key: "cigars", icon: "🚬", label: "Cigars", color: "#008a17", grad: "linear-gradient(135deg, #2f9e44 0%, #7c4a1e 100%)" },
+    { key: "movies", icon: "🎬", label: "Movies", color: "#6a4ce2", grad: "linear-gradient(135deg, #7048e8 0%, #c2255c 100%)" },
+  ];
+  const wcat = k => WCATS.find(c => c.key === k) || WCATS[0];
+  let wev = null, wevLand = null, wevLoading = false, wevError = null;
+  try { wev = JSON.parse(localStorage.getItem("ft.wev")); } catch { wev = null; }
+
+  async function loadWorldEvents() {
+    if (wevLoading) return;
+    wevLoading = true;
+    try {
+      const [d, land] = await Promise.all([
+        fetch("events/data.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+        wevLand ? wevLand : fetch("events/land-path.txt").then(r => r.ok ? r.text() : null).catch(() => null),
+      ]);
+      wev = d; wevLand = land; wevError = null;
+      try { localStorage.setItem("ft.wev", JSON.stringify(d)); } catch { /* quota */ }
+    } catch (e) {
+      wevError = wev ? null : "Couldn't load the events list. Check your connection and tap refresh.";
+    } finally {
+      wevLoading = false;
+      if (ui.mode === "events") render();
+    }
+  }
+
+  function wevSpan(ev) {
+    const n = ev.next, monthOnly = n.start.length === 7;
+    const first = parseDay(monthOnly ? n.start + "-01" : n.start);
+    const last = monthOnly ? new Date(first.getFullYear(), first.getMonth() + 1, 0) : parseDay(n.end || n.start);
+    return { first, last, monthOnly };
+  }
+  function wevWhen(ev) {
+    const { first, last, monthOnly } = wevSpan(ev);
+    if (monthOnly) return first.toLocaleDateString("en-GB", { month: "long", year: "numeric" }) + " · dates TBA";
+    const d = x => x.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+    if (+first === +last) return d(first) + " " + first.getFullYear();
+    return `${d(first)} – ${d(last)} ${last.getFullYear()}`;
+  }
+  function wevCountdown(ev) {
+    const { first, last, monthOnly } = wevSpan(ev);
+    const today = parseDay(isoToday());
+    if (last < today) return null;
+    if (first <= today) return "Happening now";
+    const days = Math.round((first - today) / 864e5);
+    if (monthOnly) { const m = (first.getFullYear() - today.getFullYear()) * 12 + first.getMonth() - today.getMonth(); return m <= 0 ? "This month" : m === 1 ? "Next month" : `In ${m} months`; }
+    return days === 1 ? "Tomorrow" : days < 60 ? `In ${days} days` : `In ${Math.round(days / 30.4)} months`;
+  }
+  function wevGoogle(ev) {
+    const { first, last } = wevSpan(ev);
+    const end = new Date(last.getFullYear(), last.getMonth(), last.getDate() + 1);
+    const f = x => iso(x).replace(/-/g, "");
+    const q = new URLSearchParams({ action: "TEMPLATE", text: ev.name + (ev.next.status === "confirmed" ? "" : " (expected dates)"),
+      dates: `${f(first)}/${f(end)}`, details: `${ev.desc}\n\n${ev.url || ""}`, location: [ev.venue, ev.city].filter(Boolean).join(", ") });
+    return "https://calendar.google.com/calendar/render?" + q;
+  }
+
+  function wevFiltered() {
+    const w = ui.wevWhere;
+    return wev.events.filter(e => (ui.wevCat === "all" || e.cats.includes(ui.wevCat)) &&
+      ((e.br && w.br) || ((!e.br || e.worldwide) && w.abroad)));
+  }
+
+  function renderWorldEvents() {
+    $("title").textContent = document.title = "Events";
+    $("trip-tabs").hidden = true;
+    clearTimeout(refreshTimer);
+    document.body.className = "theme-party";
+    setBanner([]);
+    chartJobs = [];
+    if (!wev || !wevLand) loadWorldEvents();
+    if (!wev) {
+      $("updated").textContent = "";
+      if (wevError) renderMessage("Events", wevError);
+      else $("content").replaceChildren(h("div", { class: "card" }, h("p", { class: "muted" }, "Loading events…")));
+      return;
+    }
+    $("updated").textContent = `${wev.events.length} major events · checked ${shortDay(parseDay(wev.checked))}`;
+    const list = wevFiltered().map(e => ({ e, s: wevSpan(e) }));
+    const today = parseDay(isoToday());
+    const upcoming = list.filter(x => x.s.last >= today).sort((a, b) => a.s.first - b.s.first || a.s.monthOnly - b.s.monthOnly);
+    const past = list.filter(x => x.s.last < today);
+
+    const out = [wevHero(upcoming), wevFilters(), wevMap(upcoming.map(x => x.e))];
+    if (!upcoming.length && !past.length) {
+      out.push(h("div", { class: "card wev-empty" }, h("p", { class: "wev-empty-icon" }, wcat(ui.wevCat).icon),
+        h("p", null, ui.wevCat === "cigars" && ui.wevWhere.br && !ui.wevWhere.abroad
+          ? "No major cigar festival in Brazil yet — Bahia's Recôncavo makes fine cigars, but its events are small. Switch on Abroad to see Havana, the Dominican Republic and Nicaragua."
+          : "No major events match these filters.")));
+    }
+    let month = "";
+    for (const { e, s } of upcoming) {
+      const key = s.first.getFullYear() * 12 + s.first.getMonth();
+      if (key !== month) {
+        month = key;
+        out.push(h("h2", { class: "wev-month" }, s.first.toLocaleDateString("en-GB", { month: "long" }),
+          h("span", null, " " + s.first.getFullYear())));
+      }
+      out.push(wevCard(e));
+    }
+    if (past.length) {
+      out.push(h("h2", { class: "wev-month" }, "Next dates not out yet"));
+      out.push(...past.map(x => wevCard(x.e, true)));
+    }
+    out.push(h("p", { class: "footer-note" },
+      "A hand-picked list of the most important events in each area, checked " + brDate(wev.checked) + ". " +
+      "“Expected” dates follow each event's usual timing — confirm on the official site before booking. " +
+      "Photos from Wikimedia Commons, credited on each photo."));
+    $("content").replaceChildren(...out);
+    wevWireCarousels();
+  }
+
+  function wevHero(upcoming) {
+    const next = upcoming.find(x => x.e.next.status !== "uncertain");
+    const cats = WCATS.map(c => h("span", { class: "wev-hero-ico", style: `background:${c.grad}` }, c.icon));
+    return h("section", { class: "wev-hero" },
+      h("div", { class: "wev-hero-icons", "aria-hidden": "true" }, ...cats),
+      h("p", { class: "cb-kicker" }, "Your interests, worldwide"),
+      h("h2", { class: "wev-hero-title" }, "The big events"),
+      h("p", { class: "wev-hero-sub" }, `${wev.events.length} of the most important events in cars, motorcycles, whisky, wine, cigars and movies — ` +
+        `${wev.events.filter(e => e.br).length} in Brazil.`),
+      next ? h("button", { class: "wev-next", onclick: () => wevScrollTo(next.e.id) },
+        h("span", null, "Next up"), h("strong", null, `${wcat(next.e.cats[0]).icon} ${next.e.name}`),
+        h("span", null, `${wevCountdown(next.e)} · ${flagOf(next.e.cc)} ${next.e.city}`)) : null);
+  }
+
+  function wevFilters() {
+    const setCat = k => { ui.wevCat = k; localStorage.setItem("ft.wevCat", k); ui.wevPin = null; render(); };
+    const toggleWhere = k => {
+      const w = { ...ui.wevWhere, [k]: !ui.wevWhere[k] };
+      if (!w.br && !w.abroad) w[k === "br" ? "abroad" : "br"] = true;  // never both off
+      ui.wevWhere = w; localStorage.setItem("ft.wevWhere", JSON.stringify(w)); ui.wevPin = null; render();
+    };
+    const count = k => wev.events.filter(e => k === "all" || e.cats.includes(k)).length;
+    return h("section", { class: "wev-filters" },
+      h("div", { class: "wev-cats", role: "group", "aria-label": "Topic" },
+        h("button", { class: "wev-cat", "aria-pressed": String(ui.wevCat === "all"), style: "--cg: linear-gradient(135deg,#f76707,#d6336c,#7048e8,#1c7ed6)", onclick: () => setCat("all") },
+          h("span", { class: "wev-cat-ico" }, "✨"), "All", h("small", null, count("all"))),
+        ...WCATS.map(c => h("button", { class: "wev-cat", "aria-pressed": String(ui.wevCat === c.key), style: `--cg:${c.grad};--cc:${c.color}`, onclick: () => setCat(c.key) },
+          h("span", { class: "wev-cat-ico" }, c.icon), c.label, h("small", null, count(c.key))))),
+      h("div", { class: "wev-where", role: "group", "aria-label": "Where" },
+        h("button", { "aria-pressed": String(ui.wevWhere.br), onclick: () => toggleWhere("br") },
+          h("span", { class: "wev-check", "aria-hidden": "true" }, ui.wevWhere.br ? "✓" : ""), "🇧🇷 In Brazil"),
+        h("button", { "aria-pressed": String(ui.wevWhere.abroad), onclick: () => toggleWhere("abroad") },
+          h("span", { class: "wev-check", "aria-hidden": "true" }, ui.wevWhere.abroad ? "✓" : ""), "🌍 Abroad")));
+  }
+
+  /* world map: equirectangular land outline (Natural Earth, public domain), one dot per event */
+  function wevMap(events) {
+    if (!wevLand) return null;
+    const NS = "http://www.w3.org/2000/svg";
+    const s = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.append(n); return n; };
+    const brOnly = ui.wevWhere.br && !ui.wevWhere.abroad;
+    const vb = brOnly ? [100, 74, 56, 50] : [0, 0, 360, 142];
+    const k = vb[2] / 360;
+    const svg = s("svg", { viewBox: vb.join(" "), class: "wev-svg", role: "img", "aria-label": `Map of ${events.length} events` });
+    const defs = s("defs", {}, svg);
+    const lg = s("linearGradient", { id: "landg", x1: 0, y1: 0, x2: 1, y2: 1 }, defs);
+    s("stop", { offset: "0", "stop-color": "#c5f6fa" }, lg); s("stop", { offset: "1", "stop-color": "#e5dbff" }, lg);
+    s("path", { d: wevLand, class: "wev-land" }, svg);
+    const tip = h("div", { class: "wev-pin-tip", hidden: true });
+    // dots, a little apart when events share a city
+    const seen = new Map();
+    const pinned = [];
+    for (const e of events) {
+      let x = e.lon + 180, y = 84 - e.lat;
+      const key = `${Math.round(x / (3 * k))},${Math.round(y / (3 * k))}`;
+      const n = seen.get(key) || 0; seen.set(key, n + 1);
+      if (n) { const a = n * 2.4; x += Math.cos(a) * 2.6 * k; y += Math.sin(a) * 2.6 * k; }
+      const c = wcat(e.cats[0]);
+      const g = s("g", { class: "wev-pin", tabindex: 0, role: "button", "aria-label": `${e.name}, ${wevWhen(e)}` }, svg);
+      s("circle", { cx: x, cy: y, r: 7 * k, class: "wev-pin-hit" }, g);
+      s("circle", { cx: x, cy: y, r: 4.2 * k, fill: c.color, class: "wev-pin-glow" }, g);
+      s("circle", { cx: x, cy: y, r: 2.6 * k, fill: c.color, class: "wev-pin-dot", "stroke-width": 0.8 * k }, g);
+      const show = () => {
+        for (const p of pinned) p.classList.remove("on");
+        g.classList.add("on"); ui.wevPin = e.id;
+        tip.hidden = false;
+        tip.replaceChildren(h("span", { class: "wev-pin-ico", style: `background:${c.grad}` }, c.icon),
+          h("div", null, h("strong", null, e.name), h("span", null, `${wevWhen(e)} · ${flagOf(e.cc)} ${e.city}`)),
+          h("button", { class: "btn small", onclick: () => wevScrollTo(e.id) }, "Show"));
+      };
+      g.addEventListener("click", show);
+      g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); show(); } });
+      pinned.push(g);
+      if (ui.wevPin === e.id) requestAnimationFrame(show);
+    }
+    const present = WCATS.filter(c => events.some(e => e.cats[0] === c.key));
+    return h("section", { class: "card wev-map" },
+      h("div", { class: "list-head" }, h("h2", null, brOnly ? "🗺️ Brazil" : "🗺️ Around the world"),
+        h("span", { class: "muted small" }, `${events.length} upcoming · tap a dot`)),
+      h("div", { class: "wev-svg-wrap" }, svg),
+      tip,
+      present.length > 1 ? h("div", { class: "wev-legend" }, ...present.map(c =>
+        h("span", null, h("i", { style: `background:${c.color}` }), c.label))) : null);
+  }
+
+  function wevScrollTo(id) {
+    const el = document.getElementById("wev-" + id);
+    if (!el) return;
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash");
+  }
+
+  function wevCard(e, past) {
+    const c = wcat(e.cats[0]);
+    const cd = past ? null : wevCountdown(e);
+    const status = e.next.status;
+    const photos = e.photos || [];
+    const media = h("div", { class: "wev-media", style: `--cg:${c.grad}` });
+    if (photos.length) {
+      const strip = h("div", { class: "wev-strip" }, ...photos.map((p, i) => h("figure", { "data-i": i },
+        h("img", { src: p.src, alt: `${e.name} — photo ${i + 1}`, loading: "lazy", decoding: "async", referrerpolicy: "no-referrer",
+          onerror: ev => ev.target.closest("figure").classList.add("broken") }))));
+      media.append(strip);
+      if (photos.length > 1) media.append(h("div", { class: "wev-dots", "aria-hidden": "true" }, ...photos.map((p, i) => h("i", { class: i ? "" : "on" }))));
+    } else {
+      media.classList.add("art");
+      media.append(h("div", { class: "wev-art", "aria-hidden": "true" }, h("span", null, c.icon), h("i"), h("i"), h("i")));
+    }
+    media.append(
+      h("div", { class: "wev-badges" }, ...e.cats.map(k => h("span", { class: "wev-badge", style: `background:${wcat(k).grad}` }, `${wcat(k).icon} ${wcat(k).label}`)),
+        e.horror ? h("span", { class: "wev-badge horror" }, "🩸 Horror") : null),
+      cd ? h("span", { class: "wev-count" + (cd === "Happening now" ? " live" : "") }, cd) : null,
+      h("div", { class: "wev-place" }, `${flagOf(e.cc)} ${e.city}`));
+    const credit = photos.length ? h("p", { class: "wev-credit" }) : null;
+    const setCredit = i => { const p = photos[i]; if (credit && p) credit.replaceChildren("📷 ", h("a", { href: p.page, target: "_blank", rel: "noopener" }, `${p.credit} · ${p.license}`), " · Wikimedia Commons"); };
+    setCredit(0);
+    media._setCredit = setCredit;
+    const statusTag = status === "confirmed" ? h("span", { class: "wev-status ok" }, "✓ Confirmed")
+      : status === "uncertain" ? h("span", { class: "wev-status warn" }, "⚠️ Uncertain") : h("span", { class: "wev-status" }, "Expected");
+    return h("article", { class: "wev-card", id: "wev-" + e.id, style: `--cg:${c.grad};--cc:${c.color}` },
+      media, credit,
+      h("div", { class: "wev-body" },
+        h("h3", null, e.name),
+        h("div", { class: "wev-facts" },
+          h("div", { class: "wev-fact" }, h("span", { class: "k" }, "📅 When"),
+            h("span", null, past ? `Usually ${e.usual.charAt(0).toLowerCase() + e.usual.slice(1)}` : wevWhen(e), " ", past ? null : statusTag)),
+          h("div", { class: "wev-fact" }, h("span", { class: "k" }, "📍 Where"), h("span", null, [e.venue, e.city].filter(Boolean).join(" · "))),
+          h("div", { class: "wev-fact" }, h("span", { class: "k" }, "🏛️ Since"),
+            h("span", null, `${e.since} · ${e.every === "year" ? "every year" : "every " + e.every}` +
+              (e.since ? ` · ${new Date().getFullYear() - e.since} years running` : ""))),
+          e.next.note ? h("p", { class: "wev-note" }, e.next.note) : null),
+        h("p", { class: "wev-desc" }, e.desc),
+        e.highlights && e.highlights.length ? h("ul", { class: "wev-hl" }, ...e.highlights.map(t => h("li", null, t))) : null,
+        h("div", { class: "wev-actions" },
+          past ? null : h("a", { class: "btn primary", href: e.ics, "aria-label": `Add ${e.name} to your calendar` }, "📅 Add to Calendar"),
+          past ? null : h("a", { class: "btn", href: wevGoogle(e), target: "_blank", rel: "noopener" }, "Google Cal"),
+          e.url ? h("a", { class: "btn", href: e.url, target: "_blank", rel: "noopener" }, "🌐 Website") : null)));
+  }
+
+  function wevWireCarousels() {
+    for (const media of document.querySelectorAll(".wev-media")) {
+      const strip = media.querySelector(".wev-strip");
+      if (!strip) continue;
+      const dots = [...media.querySelectorAll(".wev-dots i")];
+      let cur = 0;
+      strip.addEventListener("scroll", () => {
+        const i = Math.round(strip.scrollLeft / strip.clientWidth);
+        if (i !== cur) { cur = i; dots.forEach((d, j) => d.classList.toggle("on", j === i)); media._setCredit && media._setCredit(i); }
+      }, { passive: true });
+    }
+  }
+
 
   function drawCharts() { for (const job of chartJobs) job(); }
 
@@ -1228,7 +1503,7 @@
   });
 
   /* ── start ──────────────────────────────────────────────── */
-  $("refresh").onclick = () => load();
+  $("refresh").onclick = () => { if (ui.mode === "events") loadWorldEvents(); load(); };
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible" && store.token && Date.now() - lastFetch > 5 * 60e3) load();
   });

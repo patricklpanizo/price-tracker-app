@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sturgis-2027-08-06@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270816
+SUMMARY:Sturgis Motorcycle Rally
+LOCATION:Downtown Sturgis & the Black Hills\, Sturgis\, South Dakota
+DESCRIPTION:The biggest motorcycle rally in the world: hundreds of thousan
+ ds of riders\, mostly Harley-Davidson and custom bikes\, take over the Bl
+ ack Hills for ten days of rides\, concerts and shows.\n\nDates confirmed 
+ by the organisers.\n\nUsually: First half of August\n\nhttps://www.sturgi
+ smotorcyclerally.com
+URL:https://www.sturgismotorcyclerally.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Sturgis Motorcycle Rally in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Sturgis Motorcycle Rally tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

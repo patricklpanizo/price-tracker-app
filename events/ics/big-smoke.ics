@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:big-smoke-2027-11@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Cigar Aficionado's Big Smoke — dates TBA (November 2027)
+LOCATION:Wynn Las Vegas\, Las Vegas
+DESCRIPTION:The biggest public cigar party in the US: evening smokers with
+  the top brands and seminars from legendary cigar makers\, organised by C
+ igar Aficionado magazine.\n\nExpected dates\, based on the usual timing 
+ — check the official site.\n\nUsually: November\n\nhttps://www.cigarafi
+ cionado.com/bigsmoke
+URL:https://www.cigaraficionado.com/bigsmoke
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Cigar Aficionado's Big Smoke this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

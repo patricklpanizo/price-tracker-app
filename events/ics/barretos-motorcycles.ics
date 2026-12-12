@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:barretos-motorcycles-2027-05@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Barretos Motorcycles — dates TBA (May 2027)
+LOCATION:Parque do Peão\, Barretos\, SP
+DESCRIPTION:One of Brazil's largest motorcycle gatherings: tens of thousan
+ ds of riders at the famous Parque do Peão for rock concerts\, stunt show
+ s and a huge camping area.\n\nExpected dates\, based on the usual timing 
+ — check the official site.\n\nUsually late April / early May\n\nUsually
+ : Late April / early May\n\nhttps://www.independentes.com.br/motorcycles
+URL:https://www.independentes.com.br/motorcycles
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Barretos Motorcycles this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

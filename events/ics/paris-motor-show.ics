@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paris-motor-show-2028-10@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:Mondial de l'Auto (Paris Motor Show) — dates TBA (October 2028)
+LOCATION:Paris Expo Porte de Versailles\, Paris
+DESCRIPTION:The world's oldest motor show\, a stage for European brands 
+ — Renault\, Peugeot\, Citroën\, Alpine — and increasingly for Chines
+ e newcomers.\n\nExpected dates\, based on the usual timing — check the 
+ official site.\n\nUsually: October\, even years\n\nhttps://www.mondial-au
+ to.com
+URL:https://www.mondial-auto.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Mondial de l'Auto (Paris Motor Show) this month — check the 
+ dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

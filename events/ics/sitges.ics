@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sitges-2027-10@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Sitges Film Festival — dates TBA (October 2027)
+LOCATION:Auditori Melià & cinemas in town\, Sitges (Barcelona)
+DESCRIPTION:The world's No. 1 fantastic and horror film festival: premiere
+ s\, legendary guests and the Zombie Walk\, in a seaside town near Barcelo
+ na.\n\nExpected dates\, based on the usual timing — check the official 
+ site.\n\nUsually: Early – mid October\n\nhttps://sitgesfilmfestival.com
+URL:https://sitgesfilmfestival.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Sitges Film Festival this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hospices-de-beaune-2027-11-21@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Hospices de Beaune Wine Auction (expected dates)
+LOCATION:Les Halles de Beaune\, Beaune\, Burgundy
+DESCRIPTION:The world's most famous charity wine auction\, run by Christie
+ 's for Burgundy's historic hospital. The whole town celebrates the Trois 
+ Glorieuses weekend with tastings in the streets.\n\nExpected dates\, base
+ d on the usual timing — check the official site.\n\nAlways the third Su
+ nday of November\n\nUsually: Third Sunday of November\n\nhttps://hospices
+ -de-beaune.com
+URL:https://hospices-de-beaune.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Hospices de Beaune Wine Auction in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Hospices de Beaune Wine Auction tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

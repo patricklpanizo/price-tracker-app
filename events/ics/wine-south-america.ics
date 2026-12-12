@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wine-south-america-2027-05-04@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:Wine South America
+LOCATION:Fundaparque\, Bento Gonçalves\, RS
+DESCRIPTION:International wine fair in Brazil's wine capital\, organised w
+ ith Vinitaly's team: Brazilian wineries from the Serra Gaúcha and beyond
+  plus producers from 20 countries.\n\nDates confirmed by the organisers.\
+ n\nUsually: May\n\nhttps://www.winesa.com.br
+URL:https://www.winesa.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Wine South America in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Wine South America tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

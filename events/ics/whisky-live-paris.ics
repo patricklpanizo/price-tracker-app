@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whisky-live-paris-2027-09@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Whisky Live Paris — dates TBA (September 2027)
+LOCATION:Grande Halle de la Villette\, Paris
+DESCRIPTION:Europe's biggest whisky show: hundreds of distilleries and ind
+ ependent bottlers from Scotland\, Japan\, the US and beyond\, with master
+ classes and rare drams.\n\nExpected dates\, based on the usual timing —
+  check the official site.\n\nUsually: Late September\n\nhttps://www.whisk
+ ylive.paris
+URL:https://www.whiskylive.paris
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Whisky Live Paris this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

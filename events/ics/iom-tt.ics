@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iom-tt-2027-05-31@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270613
+SUMMARY:Isle of Man TT
+LOCATION:Snaefell Mountain Course\, Douglas\, Isle of Man
+DESCRIPTION:The most famous and dangerous road race on earth: 60 km of pub
+ lic roads closed for riders averaging over 135 mph. Two weeks of practice
+  and races with a unique festival atmosphere.\n\nDates confirmed by the o
+ rganisers.\n\nUsually: Late May – early June\n\nhttps://www.iomttraces.
+ com
+URL:https://www.iomttraces.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Isle of Man TT in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Isle of Man TT tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

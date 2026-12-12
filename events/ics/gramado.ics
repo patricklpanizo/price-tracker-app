@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gramado-2027-08@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festival de Cinema de Gramado — dates TBA (August 2027)
+LOCATION:Palácio dos Festivais\, Gramado\, RS
+DESCRIPTION:Brazil's most traditional film festival\, with the Kikito trop
+ hy\, red carpet on Rua Coberta and Brazilian and Latin American premieres
+  in the mountains of the Serra Gaúcha.\n\nExpected dates\, based on the 
+ usual timing — check the official site.\n\nUsually: August\n\nhttps://w
+ ww.festivaldegramado.net
+URL:https://www.festivaldegramado.net
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Festival de Cinema de Gramado this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

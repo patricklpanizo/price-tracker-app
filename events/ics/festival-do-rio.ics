@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:festival-do-rio-2027-10@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Festival do Rio — dates TBA (October 2027)
+LOCATION:Cinemas across Rio\, Rio de Janeiro\, RJ
+DESCRIPTION:Rio's international film festival\, one of the largest in Lati
+ n America\, with the Première Brasil competition and a Midnight Movies s
+ ection for horror fans.\n\nExpected dates\, based on the usual timing —
+  check the official site.\n\nUsually: October\n\nhttps://www.festivaldori
+ o.com.br
+URL:https://www.festivaldorio.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Festival do Rio this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

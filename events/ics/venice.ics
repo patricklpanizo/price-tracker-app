@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:venice-2027-08@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Venice Film Festival — dates TBA (August 2027)
+LOCATION:Palazzo del Cinema\, Lido\, Venice (Lido)
+DESCRIPTION:The oldest film festival in the world\, where many Oscar winne
+ rs premiere. The Golden Lion is awarded on the Lido.\n\nExpected dates\, 
+ based on the usual timing — check the official site.\n\nLate August –
+  early September\n\nUsually: Late August – early September\n\nhttps://w
+ ww.labiennale.org/en/cinema
+URL:https://www.labiennale.org/en/cinema
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Venice Film Festival this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:feis-ile-2027-05-21@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270531
+SUMMARY:Fèis Ìle — Islay Whisky Festival (expected dates)
+LOCATION:Islay's distilleries (Laphroaig\, Lagavulin\, Ardbeg\, Bowmore…
+ )\, Isle of Islay
+DESCRIPTION:Peated-whisky heaven: each Islay distillery hosts its own open
+  day\, with festival-only bottlings\, warehouse tastings straight from th
+ e cask\, music and ceilidhs.\n\nExpected dates\, based on the usual timin
+ g — check the official site.\n\nUsually: Last week of May\n\nhttps://ww
+ w.islayfestival.com
+URL:https://www.islayfestival.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Fèis Ìle — Islay Whisky Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Fèis Ìle — Islay Whisky Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

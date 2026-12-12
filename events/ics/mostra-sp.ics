@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mostra-sp-2027-10@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Mostra Internacional de Cinema de São Paulo — dates TBA (Octobe
+ r 2027)
+LOCATION:Cinemas across the city\, São Paulo\, SP
+DESCRIPTION:Two weeks and 300+ films from around the world in São Paulo's
+  cinemas\, including the big international festival titles and genre film
+ s months before release.\n\nExpected dates\, based on the usual timing 
+ — check the official site.\n\nUsually: Mid-October – early November\n
+ \nhttps://mostra.org
+URL:https://mostra.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Mostra Internacional de Cinema de São Paulo this month — ch
+ eck the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

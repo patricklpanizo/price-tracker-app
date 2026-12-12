@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:berlinale-2027-02@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Berlinale — dates TBA (February 2027)
+LOCATION:Berlinale Palast\, Potsdamer Platz\, Berlin
+DESCRIPTION:Berlin's international film festival\, the largest public film
+  festival in the world by tickets sold. The Golden Bear is its top prize.
+ \n\nExpected dates\, based on the usual timing — check the official sit
+ e.\n\nUsually: Mid-February\n\nhttps://www.berlinale.de
+URL:https://www.berlinale.de
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Berlinale this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

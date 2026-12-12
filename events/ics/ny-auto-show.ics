@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ny-auto-show-2027-04@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:New York International Auto Show — dates TBA (April 2027)
+LOCATION:Javits Center\, New York
+DESCRIPTION:The oldest and largest auto show in North America\, with world
+  and US premieres and the World Car of the Year awards.\n\nExpected dates
+ \, based on the usual timing — check the official site.\n\nUsually: Lat
+ e March / April\n\nhttps://www.autoshowny.com
+URL:https://www.autoshowny.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:New York International Auto Show this month — check the date
+ s
+END:VALARM
+END:VEVENT
+END:VCALENDAR

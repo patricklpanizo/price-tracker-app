@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:frightfest-2027-08-26@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270831
+SUMMARY:FrightFest (expected dates)
+LOCATION:Cineworld Leicester Square\, London
+DESCRIPTION:The UK's biggest horror festival: five days of non-stop horror
+  premieres in Leicester Square\, with directors and stars in attendance.\
+ n\nExpected dates\, based on the usual timing — check the official site
+ .\n\nUsually the August bank holiday weekend\n\nUsually: August bank-holi
+ day weekend\n\nhttps://www.frightfest.co.uk
+URL:https://www.frightfest.co.uk
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:FrightFest in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:FrightFest tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

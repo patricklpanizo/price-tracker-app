@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wheels-and-waves-2027-06@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Wheels and Waves — dates TBA (June 2027)
+LOCATION:Biarritz & the Basque coast\, Biarritz
+DESCRIPTION:The coolest custom-motorcycle festival: café racers\, surf\, 
+ art and music on the Basque coast\, with the Punks Peak hill climb and El
+  Rollo flat-track race.\n\nExpected dates\, based on the usual timing —
+  check the official site.\n\nUsually: Mid-June\n\nhttps://www.wheels-and-
+ waves.com
+URL:https://www.wheels-and-waves.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Wheels and Waves this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

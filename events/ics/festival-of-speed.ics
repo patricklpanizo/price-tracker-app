@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:festival-of-speed-2027-07-15@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:Goodwood Festival of Speed
+LOCATION:Goodwood House\, Chichester
+DESCRIPTION:The world's greatest motoring garden party: brand-new hypercar
+ s make their debut next to F1 cars\, rally legends and pre-war racers\, a
+ ll attacking the famous 1.16-mile hill climb.\n\nDates confirmed by the o
+ rganisers.\n\nUsually: Mid-July\n\nhttps://www.goodwood.com/motorsport/fe
+ stival-of-speed/
+URL:https://www.goodwood.com/motorsport/festival-of-speed/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Goodwood Festival of Speed in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Goodwood Festival of Speed tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

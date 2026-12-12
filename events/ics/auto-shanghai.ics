@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:auto-shanghai-2027-04@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Auto Shanghai — dates TBA (April 2027)
+LOCATION:National Exhibition and Convention Center\, Shanghai
+DESCRIPTION:Now the world's most important motor show: Chinese brands (BYD
+ \, Xiaomi\, Nio\, Zeekr…) and global makers show their newest electric 
+ cars\, many of which later reach Brazil.\n\nExpected dates\, based on the
+  usual timing — check the official site.\n\nUsually: April\, odd years 
+ (Beijing in even years)\n\nhttps://www.autoshanghai.org
+URL:https://www.autoshanghai.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Auto Shanghai this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

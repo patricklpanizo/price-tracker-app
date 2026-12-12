@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:procigar-2027-02-16@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270220
+SUMMARY:ProCigar Festival
+LOCATION:Factories & fields in the Cibao valley\, plus La Romana\, Santiag
+ o de los Caballeros
+DESCRIPTION:Dominican cigar makers — Arturo Fuente\, Davidoff\, La Flor 
+ Dominicana\, Quesada and more — open their factories and tobacco fields
+  for a week of tours\, dinners and the White Party.\n\nDates confirmed by
+  the organisers.\n\nUsually: February\n\nhttps://www.procigar.org
+URL:https://www.procigar.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:ProCigar Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:ProCigar Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

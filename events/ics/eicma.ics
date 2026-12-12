@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eicma-2027-11@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:EICMA — dates TBA (November 2027)
+LOCATION:Fiera Milano\, Rho\, Milan
+DESCRIPTION:The world's most important motorcycle show: Ducati\, BMW\, KTM
+ \, Honda\, Yamaha\, Triumph and others unveil next year's bikes\, and the
+  public votes for the most beautiful bike of the show.\n\nExpected dates\
+ , based on the usual timing — check the official site.\n\nUsually: Earl
+ y November\n\nhttps://www.eicma.it
+URL:https://www.eicma.it
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:EICMA this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

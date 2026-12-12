@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:iaa-2027-09-07@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:IAA Mobility
+LOCATION:Messe München + Open Space in the city centre\, Munich
+DESCRIPTION:Germany's motor show (the former Frankfurt IAA): the German br
+ ands' biggest stage for world premieres\, with free open-air brand pavili
+ ons spread across central Munich.\n\nDates confirmed by the organisers.\n
+ \nUsually: September\, odd years\n\nhttps://www.iaa-mobility.com
+URL:https://www.iaa-mobility.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:IAA Mobility in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:IAA Mobility tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fantasporto-2027-02-26@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270308
+SUMMARY:Fantasporto (expected dates)
+LOCATION:Batalha Centro de Cinema\, Porto
+DESCRIPTION:Portugal's international fantastic film festival\, one of Euro
+ pe's oldest horror and fantasy showcases\, in the heart of Porto.\n\nExpe
+ cted dates\, based on the usual timing — check the official site.\n\nUs
+ ually: Late February – early March\n\nhttps://www.fantasporto.com
+URL:https://www.fantasporto.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Fantasporto in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Fantasporto tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

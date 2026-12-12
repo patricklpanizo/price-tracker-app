@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ccxp-2027-12@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:CCXP São Paulo — dates TBA (December 2027)
+LOCATION:São Paulo Expo\, São Paulo\, SP
+DESCRIPTION:One of the biggest pop-culture conventions in the world: Holly
+ wood studios bring stars and exclusive trailers\, including the year's bi
+ g horror releases.\n\nExpected dates\, based on the usual timing — chec
+ k the official site.\n\nUsually: Early December\n\nhttps://www.ccxp.com.b
+ r
+URL:https://www.ccxp.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:CCXP São Paulo this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amelia-2027-03-04@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:The Amelia (Amelia Island Concours) (expected dates)
+LOCATION:Golf Club of Amelia Island\, Amelia Island\, Florida
+DESCRIPTION:One of America's top concours\, now run by Hagerty\, with a we
+ ekend of auctions (Broad Arrow\, Gooding\, Bonhams) and a Sunday show on 
+ the golf course.\n\nExpected dates\, based on the usual timing — check 
+ the official site.\n\nUsually: Early March\n\nhttps://www.theamelia.com
+URL:https://www.theamelia.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:The Amelia (Amelia Island Concours) in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:The Amelia (Amelia Island Concours) tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

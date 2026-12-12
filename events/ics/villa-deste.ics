@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:villa-deste-2027-05-21@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:Concorso d'Eleganza Villa d'Este (expected dates)
+LOCATION:Villa d'Este & Villa Erba\, Cernobbio\, Lake Como
+DESCRIPTION:The oldest and most elegant concours in Europe\, organised by 
+ BMW Group Classic on the shores of Lake Como. About 50 hand-picked cars\,
+  plus a concept-car class where brands unveil design studies.\n\nExpected
+  dates\, based on the usual timing — check the official site.\n\nUsuall
+ y: Late May\n\nhttps://www.concorsodeleganzavilladeste.com
+URL:https://www.concorsodeleganzavilladeste.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Concorso d'Eleganza Villa d'Este in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Concorso d'Eleganza Villa d'Este tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

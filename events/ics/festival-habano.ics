@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:festival-habano-2027-02@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Festival del Habano — dates TBA (February 2027)
+LOCATION:Palacio de Convenciones & Pabexpo\, Havana
+DESCRIPTION:The cigar world's biggest event when it runs: new Cohiba\, Mon
+ tecristo and Partagás releases\, visits to Vuelta Abajo plantations and 
+ factories\, and the gala dinner with the famous humidor auction.\n\nThis 
+ edition is uncertain.\n\nThe 2026 edition was postponed and then cancelle
+ d\; no 2027 dates announced\n\nUsually: Late February / early March\n\nht
+ tps://www.habanos.com
+URL:https://www.habanos.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Festival del Habano this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

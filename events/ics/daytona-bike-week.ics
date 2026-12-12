@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:daytona-bike-week-2027-03-05@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270315
+SUMMARY:Daytona Bike Week
+LOCATION:Main Street & Daytona International Speedway\, Daytona Beach\, Fl
+ orida
+DESCRIPTION:Ten days of motorcycles on Florida's beach: the Daytona 200 ra
+ ce\, Supercross at the Speedway\, custom bike shows and half a million ri
+ ders.\n\nDates confirmed by the organisers.\n\nUsually: Early–mid March
+ \n\nhttps://www.daytonabeach.com/bike-week/
+URL:https://www.daytonabeach.com/bike-week/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Daytona Bike Week in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Daytona Bike Week tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

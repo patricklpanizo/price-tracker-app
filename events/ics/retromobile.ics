@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:retromobile-2027-02-03@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:Rétromobile
+LOCATION:Paris Expo Porte de Versailles\, Paris
+DESCRIPTION:Europe's great classic-car fair: manufacturers' heritage stand
+ s\, hundreds of dealers and the famous Artcurial auction. The place to se
+ e — and buy — collector cars in winter.\n\nDates confirmed by the org
+ anisers.\n\nUsually: Early February\n\nhttps://www.retromobile.fr
+URL:https://www.retromobile.fr
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Rétromobile in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Rétromobile tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

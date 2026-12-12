@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oscars-2027-03-14@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:The Oscars (99th Academy Awards)
+LOCATION:Dolby Theatre\, Hollywood\, Los Angeles
+DESCRIPTION:Hollywood's biggest night. Nominations are announced on 21 Jan
+ uary 2027\; the ceremony airs live on 14 March.\n\nDates confirmed by the
+  organisers.\n\nUsually: March\n\nhttps://www.oscars.org
+URL:https://www.oscars.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:The Oscars (99th Academy Awards) in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:The Oscars (99th Academy Awards) tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

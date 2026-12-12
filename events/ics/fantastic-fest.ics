@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fantastic-fest-2027-09@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Fantastic Fest — dates TBA (September 2027)
+LOCATION:Alamo Drafthouse South Lamar\, Austin\, Texas
+DESCRIPTION:The biggest genre film festival in the US\, famous for secret 
+ screenings\, horror premieres and its wild Fantastic Feud and Fantastic D
+ ebates.\n\nExpected dates\, based on the usual timing — check the offic
+ ial site.\n\nUsually: Late September\n\nhttps://fantasticfest.com
+URL:https://fantasticfest.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Fantastic Fest this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

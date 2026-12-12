@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pebble-beach-2027-08-15@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Pebble Beach Concours d'Elegance
+LOCATION:18th fairway\, The Lodge at Pebble Beach\, Pebble Beach\, Califor
+ nia
+DESCRIPTION:The most prestigious car show in the world: around 200 of the 
+ rarest classic cars compete for Best of Show on the lawn by the Pacific. 
+ It closes Monterey Car Week\, with auctions\, tours and rallies all week 
+ long.\n\nDates confirmed by the organisers.\n\nUsually: Sunday of Montere
+ y Car Week\, mid-August\n\nhttps://www.pebblebeachconcours.net
+URL:https://www.pebblebeachconcours.net
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Pebble Beach Concours d'Elegance in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Pebble Beach Concours d'Elegance tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

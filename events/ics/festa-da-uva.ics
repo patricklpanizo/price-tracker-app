@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:festa-da-uva-2028-02@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:Festa Nacional da Uva — dates TBA (February 2028)
+LOCATION:Parque de Exposições da Festa da Uva\, Caxias do Sul\, RS
+DESCRIPTION:Brazil's traditional harvest festival celebrating the Italian 
+ immigrants of the Serra Gaúcha: parades of allegorical floats\, the fest
+ ival queen\, grapes\, wine and Italian food.\n\nExpected dates\, based on
+  the usual timing — check the official site.\n\nHeld in even years\, ar
+ ound the grape harvest (Feb–Mar)\n\nUsually: February – March\, even 
+ years\n\nhttps://www.festadauva.com.br
+URL:https://www.festadauva.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Festa Nacional da Uva this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

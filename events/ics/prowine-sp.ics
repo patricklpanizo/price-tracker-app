@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prowine-sp-2027-10@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:ProWine São Paulo — dates TBA (October 2027)
+LOCATION:Expo Center Norte\, São Paulo\, SP
+DESCRIPTION:The biggest wine and spirits fair in the Americas: 2\,000+ pro
+ ducers from 40+ countries. The ProSpirits area covers whisky\, gin\, cach
+ aça and tequila. Mainly for the trade.\n\nExpected dates\, based on the 
+ usual timing — check the official site.\n\nUsually: Early October\n\nht
+ tps://www.prowine-saopaulo.com
+URL:https://www.prowine-saopaulo.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:ProWine São Paulo this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

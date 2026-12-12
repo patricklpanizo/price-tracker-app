@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wine-paris-2027-02-15@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:Wine Paris & Vinexpo Paris
+LOCATION:Paris Expo Porte de Versailles\, Paris
+DESCRIPTION:Vinexpo (born in Bordeaux in 1981) and Wine Paris together for
+ m one of the world's largest wine and spirits fairs\, with France's great
+  appellations front and centre.\n\nDates confirmed by the organisers.\n\n
+ Usually: February\n\nhttps://wineparis.com
+URL:https://wineparis.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Wine Paris & Vinexpo Paris in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Wine Paris & Vinexpo Paris tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

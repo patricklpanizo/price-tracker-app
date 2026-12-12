@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prowein-2027-03-07@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:ProWein
+LOCATION:Messe Düsseldorf\, Düsseldorf
+DESCRIPTION:The world's leading international wine and spirits trade fair 
+ — producers from every wine country under one roof. Trade visitors only
+ .\n\nDates confirmed by the organisers.\n\nUsually: March\n\nhttps://www.
+ prowein.com
+URL:https://www.prowein.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:ProWein in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:ProWein tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

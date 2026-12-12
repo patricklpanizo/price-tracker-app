@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:whiskyfest-ny-2027-10@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:WhiskyFest New York — dates TBA (October 2027)
+LOCATION:Marriott Marquis\, Times Square\, New York
+DESCRIPTION:Whisky Advocate's flagship tasting\, the biggest whisky night 
+ in America — bourbon\, rye\, Scotch and Japanese whisky\, plus the Whis
+ ky of the Year reveal.\n\nExpected dates\, based on the usual timing — 
+ check the official site.\n\nUsually: October / November\n\nhttps://whisky
+ advocate.com/whiskyfest
+URL:https://whiskyadvocate.com/whiskyfest
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:WhiskyFest New York this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

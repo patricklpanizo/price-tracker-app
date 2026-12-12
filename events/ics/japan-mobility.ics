@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:japan-mobility-2027-10-28@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271108
+SUMMARY:Japan Mobility Show (expected dates)
+LOCATION:Tokyo Big Sight\, Tokyo
+DESCRIPTION:The former Tokyo Motor Show: wild concept cars and the Japanes
+ e brands' latest — Toyota\, Lexus\, Honda\, Nissan\, Mazda\, Subaru —
+  plus motorcycles from Yamaha\, Kawasaki and Suzuki.\n\nExpected dates\, 
+ based on the usual timing — check the official site.\n\nUsually: Late O
+ ctober – early November\, odd years\n\nhttps://www.japan-mobility-show.
+ com/en/
+URL:https://www.japan-mobility-show.com/en/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Japan Mobility Show in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Japan Mobility Show tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

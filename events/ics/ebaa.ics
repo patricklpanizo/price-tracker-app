@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebaa-2027-05-27@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Encontro Brasileiro de Autos Antigos (expected dates)
+LOCATION:Praça Adhemar de Barros\, Águas de Lindóia\, SP
+DESCRIPTION:The biggest classic-car gathering in Latin America: thousands 
+ of antique cars fill the town's park\, with pre-war rarities\, muscle car
+ s\, Brazilian classics and a growing historic-motorcycle area. Free for v
+ isitors on foot.\n\nExpected dates\, based on the usual timing — check 
+ the official site.\n\nUsually over the Corpus Christi holiday\n\nUsually:
+  Corpus Christi long weekend (late May / June)\n\nhttps://www.encontroagu
+ asdelindoia.com.br
+URL:https://www.encontroaguasdelindoia.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Encontro Brasileiro de Autos Antigos in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Encontro Brasileiro de Autos Antigos tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

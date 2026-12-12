@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spirit-of-speyside-2027-04-28@events.tracker-app
+DTSTAMP:20261212T163719Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270504
+SUMMARY:Spirit of Speyside Whisky Festival
+LOCATION:50+ distilleries in Speyside\, Speyside (Dufftown\, Aberlour…)
+DESCRIPTION:Hundreds of events across the heartland of Scotch — home of 
+ Macallan\, Glenfiddich\, Glenlivet and Balvenie — with tastings\, dinne
+ rs and behind-the-scenes distillery tours.\n\nDates confirmed by the orga
+ nisers.\n\nUsually: Late April – early May\n\nhttps://www.spiritofspeys
+ ide.com
+URL:https://www.spiritofspeyside.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Spirit of Speyside Whisky Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Spirit of Speyside Whisky Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
