@@ -1329,7 +1329,7 @@
    ],
    "url": "https://www.sturgismotorcyclerally.com",
    "wiki": "en:Sturgis Motorcycle Rally",
-   "photo_skip": "Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_[278]",
+   "photo_skip": "Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Main_Street_Sturgis_South_Dakota_Bike_Week.jpg/1280px-Main_Street_Sturgis_South_Dakota_Bike_Week.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1340,36 +1340,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Main_Street_Sturgis_South_Dakota_Bike_Week.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_5.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 554,
-     "credit": "DJJeremyD(Spokane)",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_5.jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 2597,
      "credit": "DJJeremyD(Spokane)",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_4.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 2597,
-     "credit": "DJJeremyD(Spokane)",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_4.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_6.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 2597,
-     "credit": "DJJeremyD(Spokane)",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_6.jpg"
     }
    ],
    "ics": "events/ics/sturgis.ics"
@@ -1478,7 +1454,7 @@
     "\"Wheels & Waves\" Biarritz",
     "Biarritz \"Côte des Basques\""
    ],
-   "photo_skip": "Viking|Menu|DPLA",
+   "photo_skip": "Viking|Menu|DPLA|Album|LCCN",
    "photo_caption": "Biarritz, home of the festival",
    "photos": [
     {
@@ -1504,22 +1480,6 @@
      "credit": "Rundvald",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Biarritz-Sauveteurs-byRundvald.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Spanish_coast%2C_Biarritz%2C_Pyrenees%2C_France-LCCN2001698619.jpg/1280px-The_Spanish_coast%2C_Biarritz%2C_Pyrenees%2C_France-LCCN2001698619.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 908,
-     "credit": "Photochrom Print Collection",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Spanish_coast,_Biarritz,_Pyrenees,_France-LCCN2001698619.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Album_%22Photograhies_de_travaux_de_consolidation_et_de_reboisement%22%2C_vue_90.jpg/1280px-Album_%22Photograhies_de_travaux_de_consolidation_et_de_reboisement%22%2C_vue_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 581,
-     "credit": "Eugène de Gayffier, chef du service du reboisement à l'administration centrale d",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Album_%22Photograhies_de_travaux_de_consolidation_et_de_reboisement%22,_vue_90.jpg"
     }
    ],
    "ics": "events/ics/wheels-and-waves.ics"
@@ -2050,6 +2010,7 @@
     "Vuelta Abajo tobacco"
    ],
    "photo_caption": "Havana cigars and the factories the festival visits",
+   "photo_skip": "inhabitants|Narragansett",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Partagas.jpg/1280px-Partagas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2068,28 +2029,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rolling_cigars,_Vi%C3%B1ales,_Cuba_(13967131698).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/The_world%27s_inhabitants%3B_or%2C_Mankind%2C_animals%2C_and_plants%3B_being_a_popular_account_of_the_races_and_nations_of_mankind%2C_past_and_present%2C_and_the_animals_and_plants_inhabiting_the_great_continents_and_%2814598335028%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1812,
-     "credit": "Internet Archive Book Images",
-     "license": "No restrictions",
-     "page": "https://commons.wikimedia.org/wiki/File:The_world%27s_inhabitants;_or,_Mankind,_animals,_and_plants;_being_a_popular_account_of_the_races_and_nations_of_mankind,_past_and_present,_and_the_animals_and_plants_inhabiting_the_great_continents_and_(14598335028).jpg"
-    },
-    {
      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Vuelta_Abajo_-Cultivo_del_tabaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 786,
      "credit": "Libreria La Moderna Poesia, Havana (publisher)",
      "license": "Public domain",
      "page": "https://commons.wikimedia.org/wiki/File:Vuelta_Abajo_-Cultivo_del_tabaco.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Narragansett_Park._Manufactured_of_the_finest_selection_of_Vuelta_Abajo_tobacco_by_Reynolds_%26_Salisbury%2C_...%2C_Providence%2C_R.I._-_Lith._of_F._Heppenheimer%2C_N.Y._LCCN94502421.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1494,
-     "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Narragansett_Park._Manufactured_of_the_finest_selection_of_Vuelta_Abajo_tobacco_by_Reynolds_%26_Salisbury,_...,_Providence,_R.I._-_Lith._of_F._Heppenheimer,_N.Y._LCCN94502421.jpg"
     }
    ],
    "ics": "events/ics/festival-habano.ics"

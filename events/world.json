@@ -554,7 +554,7 @@
    ],
    "url": "https://www.sturgismotorcyclerally.com",
    "wiki": "en:Sturgis Motorcycle Rally",
-   "photo_skip": "Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_[278]"
+   "photo_skip": "Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_"
   },
   {
    "id": "daytona-bike-week",
@@ -617,7 +617,7 @@
     "\"Wheels & Waves\" Biarritz",
     "Biarritz \"Côte des Basques\""
    ],
-   "photo_skip": "Viking|Menu|DPLA",
+   "photo_skip": "Viking|Menu|DPLA|Album|LCCN",
    "photo_caption": "Biarritz, home of the festival"
   },
   {
@@ -937,7 +937,8 @@
     "Havana cigar rolling",
     "Vuelta Abajo tobacco"
    ],
-   "photo_caption": "Havana cigars and the factories the festival visits"
+   "photo_caption": "Havana cigars and the factories the festival visits",
+   "photo_skip": "inhabitants|Narragansett"
   },
   {
    "id": "procigar",
