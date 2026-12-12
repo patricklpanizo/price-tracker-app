@@ -19,7 +19,7 @@
 <body>
   <header class="topbar">
     <div>
-      <h1>Flights</h1>
+      <h1 id="title">Flights</h1>
       <p id="updated" class="muted" aria-live="polite"></p>
     </div>
     <div class="topbar-actions">
@@ -33,6 +33,7 @@
   </header>
 
   <main id="app">
+    <nav id="modes" class="modes" aria-label="Tracker" hidden></nav>
     <div id="banner" class="banner" hidden></div>
     <nav id="trip-tabs" class="tabs" hidden></nav>
     <div id="content"></div>

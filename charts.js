@@ -61,7 +61,8 @@
   /**
    * Line chart.
    * opts: { points: [{t: Date, v: number, label: string}], target: number|null,
-   *         format: v => string, height, ariaLabel }
+   *         format: v => string, height, ariaLabel,
+   *         targetText (label of the reference line), tickFormat, area (default true) }
    */
   function lineChart(container, opts) {
     container.replaceChildren();
@@ -86,7 +87,7 @@
     const x = t => pts.length === 1 ? m.left + pw / 2 : m.left + ((t.getTime() - t0) / span) * pw;
 
     // grid + y ticks
-    const fmtTick = tickFmt(hi);
+    const fmtTick = opts.tickFormat || tickFmt(hi);
     for (const tv of ticks) {
       el("line", { x1: m.left, x2: W - m.right, y1: y(tv), y2: y(tv), class: "gridline" }, svg);
       text(svg, m.left - 6, y(tv) + 4, fmtTick(tv), "tick", "end");
@@ -94,11 +95,11 @@
     // x ticks: up to 4 evenly spaced dates
     const xTicks = pts.length === 1 ? [pts[0].t] :
       [0, 1 / 3, 2 / 3, 1].map(f => new Date(t0 + span * f));
-    const short = span < 2 * 86400e3;
+    const short = span < 2 * 86400e3, long = span > 330 * 86400e3;
     xTicks.forEach((t, i) => {
       const label = short && pts.length > 1
         ? t.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })
-        : t.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+        : t.toLocaleDateString("en-GB", long ? { month: "short", year: "numeric" } : { day: "numeric", month: "short" });
       const anchor = pts.length === 1 ? "middle" : i === 0 ? "start" : i === xTicks.length - 1 ? "end" : "middle";
       text(svg, x(t), H - 6, label, "tick", anchor);
     });
@@ -106,12 +107,13 @@
     // target reference line (under the data line)
     if (opts.target != null) {
       el("line", { x1: m.left, x2: W - m.right, y1: y(opts.target), y2: y(opts.target), class: "target" }, svg);
-      text(svg, m.left + 4, y(opts.target) - 5, "Target " + opts.format(opts.target), "target-label");
+      text(svg, m.left + 4, y(opts.target) - 5, opts.targetText || "Target " + opts.format(opts.target), "target-label");
     }
 
     if (pts.length > 1) {
       const d = pts.map((p, i) => (i ? "L" : "M") + x(p.t).toFixed(1) + "," + y(p.v).toFixed(1)).join("");
-      el("path", { d: d + `L${x(pts[pts.length - 1].t)},${m.top + ph}L${x(pts[0].t)},${m.top + ph}Z`, class: "area" }, svg);
+      if (opts.area !== false)
+        el("path", { d: d + `L${x(pts[pts.length - 1].t)},${m.top + ph}L${x(pts[0].t)},${m.top + ph}Z`, class: "area" }, svg);
       el("path", { d, class: "line" }, svg);
     }
     // end dot + end label

@@ -15,7 +15,8 @@
     set cache(v) { try { localStorage.setItem("ft.cache", JSON.stringify(v)); } catch { /* quota */ } },
   };
   const ui = { trip: null, sort: "date", open: new Set(), selectedDepart: null,
-               view: localStorage.getItem("ft.view") || "flights", showOther: false };
+               view: localStorage.getItem("ft.view") || "flights", showOther: false,
+               mode: localStorage.getItem("ft.mode") || "flights", ntnbRange: localStorage.getItem("ft.ntnb") || "1Y" };
   // colour theme per destination (see style.css); unknown cities take the next one in turn
   const THEMES = { SYD: "sky", BKK: "sunset", HKG: "neon" };
   const THEME_ORDER = ["sky", "sunset", "neon", "jungle", "berry", "gold", "ocean", "rose"];
@@ -170,7 +171,10 @@
       let tripsFile = null;  // the destinations list the app edits (trips.json)
       try { tripsFile = JSON.parse(await api("/contents/trips.json")); }
       catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      data = { dashboard: dash, prices, btgPrices, content, tripsFile, fetchedAt: Date.now() };
+      let debentures = null;  // positions + NTN-B 2040 (data/debentures.json, written each business evening)
+      try { debentures = JSON.parse(await api("/contents/data/debentures.json")); }
+      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
+      data = { dashboard: dash, prices, btgPrices, content, tripsFile, debentures, fetchedAt: Date.now() };
       store.cache = data;
       lastFetch = Date.now();
       render();
@@ -241,6 +245,9 @@
 
   let refreshTimer = null;
   function render(offlineNote) {
+    renderModes();
+    if (ui.mode === "debentures") { renderDebentures(offlineNote); return; }
+    $("title").textContent = document.title = "Flights";
     const dash = data.dashboard;
     const updated = new Date(dash.updated_at);
     $("updated").textContent = `Prices checked ${ago(updated)}`;
@@ -695,6 +702,198 @@
     }
     return li;
   }
+
+  /* ── debentures ─────────────────────────────────────────── */
+  function renderModes() {
+    const modes = [["flights", "✈️", "Flights"], ["debentures", "📈", "Debentures"]];
+    $("modes").hidden = false;
+    $("modes").replaceChildren(...modes.map(([key, icon, label]) => h("button", {
+      "aria-pressed": String(ui.mode === key),
+      onclick: () => { ui.mode = key; localStorage.setItem("ft.mode", key); render(); window.scrollTo({ top: 0 }); },
+    }, h("span", { "aria-hidden": "true" }, icon), label)));
+  }
+
+  const brl2Fmt = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: 2 });
+  const sbrl = v => (v > 0.5 ? "+" : v < -0.5 ? "−" : "") + brl(Math.abs(v));
+  const num = (v, d = 2) => v.toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const spct = v => (v > 0.005 ? "+" : v < -0.005 ? "−" : "") + num(Math.abs(v)) + "%";
+  const pnlClass = v => v > 0.5 ? "pnl gain" : v < -0.5 ? "pnl loss" : "pnl";
+  const rateText = (index, r) => r == null ? "—" : /IPCA|IGP/.test(index || "") ? `${index.replace("+", "")} + ${num(r)}%`
+    : index === "Pre" ? `${num(r)}% a.a.` : /DI/.test(index || "") ? `${index} ${num(r)}%` : `${num(r)}%`;
+  const brDate = s => parseDay(s).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+
+  function renderDebentures(offlineNote) {
+    $("title").textContent = document.title = "Debentures";
+    $("trip-tabs").hidden = true;
+    clearTimeout(refreshTimer);
+    document.body.className = "theme-invest";
+    setBanner(offlineNote ? [offlineNote] : []);
+    chartJobs = [];
+    const d = data.debentures;
+    if (!d || !d.bonds) {
+      $("updated").textContent = "";
+      renderMessage("No debenture data yet",
+        "Prices are read from ANBIMA every business evening at 21:40. To get them now, run “Debentures – daily prices” in the repository's Actions tab.");
+      return;
+    }
+    $("updated").textContent = d.date ? `ANBIMA prices of ${dayLabel(d.date)}` : "No ANBIMA prices yet";
+    const bonds = [...d.bonds].sort((a, b) => (b.priced - a.priced));
+    $("content").replaceChildren(debSummary(d), debBars(bonds), ntnbCard(d.ntnb2040), debHistory(d),
+      h("h2", { class: "section-title" }, "Your bonds"), ...bonds.map(bondCard),
+      h("p", { class: "footer-note" }, "Market prices are ANBIMA's indicative prices (the reference for marking to market), not actual trades. " +
+        "“At your rate” is the value on your purchase-rate curve, matched to your broker's balance on the day you noted it."));
+    drawCharts();
+  }
+
+  function debSummary(d) {
+    const t = d.totals;
+    const unpriced = d.bonds.filter(b => !b.priced);
+    const pct = t.curve ? (t.vs_curve / t.curve) * 100 : null;
+    return h("section", { class: "card summary" },
+      h("p", { class: "hero-label" }, "Market value vs your purchase rates"),
+      h("p", { class: "hero " + pnlClass(t.vs_curve) }, sbrl(t.vs_curve),
+        pct != null ? h("span", { class: "hero-pct" }, ` ${spct(pct)}`) : null),
+      h("p", { class: "hero-detail2" },
+        t.vs_curve < -0.5 ? "Selling today at market prices would give you less than holding at the rates you bought."
+          : t.vs_curve > 0.5 ? "Selling today at market prices would give you more than holding at the rates you bought."
+            : "Market prices match the rates you bought at.",
+        ` ${t.priced} of ${t.count} bonds have a market price.`),
+      h("div", { class: "stats" },
+        stat("Market value", brl(t.market), "if sold today"),
+        stat("At your rates", brl(t.curve), "broker's balance"),
+        h("div", { class: "stat" }, h("div", { class: "label" }, "Result vs invested"),
+          h("div", { class: "value " + pnlClass(t.vs_invested) }, sbrl(t.vs_invested)),
+          h("div", { class: "note" }, `on ${brl(t.invested_priced)}` + (t.vs_invested_partial ? " · payouts not counted" : "")))),
+      unpriced.length ? h("p", { class: "muted small" },
+        `${unpriced.map(b => b.code).join(", ")}: no market price from ANBIMA; your broker shows ${brl(t.unpriced_broker_value)}.`) : null);
+  }
+
+  /* market vs your rate per bond: diverging bars from zero, blue = gain, red = loss, every bar labelled */
+  function debBars(bonds) {
+    const rows = bonds.filter(b => b.vs_curve != null);
+    if (!rows.length) return null;
+    const max = Math.max(...rows.map(b => Math.abs(b.vs_curve)), 1);
+    return h("section", { class: "card" },
+      h("h2", null, "By bond"),
+      h("p", { class: "sub" }, "Market value minus the value at your rate · tap a bond for details"),
+      h("div", { class: "dbars", role: "list" }, ...rows.map(b => {
+        const w = (Math.abs(b.vs_curve) / max) * 50;
+        const pos = b.vs_curve >= 0;
+        return h("button", {
+          class: "dbar", role: "listitem",
+          "aria-label": `${b.code}: ${sbrl(b.vs_curve)} versus your rate`,
+          onclick: () => document.getElementById("bond-" + b.code)?.scrollIntoView({ behavior: "smooth", block: "start" }),
+        },
+          h("span", { class: "dbar-code" }, b.code),
+          h("span", { class: "dbar-track" },
+            h("span", { class: "dbar-zero" }),
+            h("span", { class: "dbar-fill " + (pos ? "pos" : "neg"),
+              style: `width:${Math.max(w, 0.6)}%;${pos ? "left:50%" : `right:50%`}` })),
+          h("span", { class: "dbar-val " + pnlClass(b.vs_curve) }, sbrl(b.vs_curve)));
+      })));
+  }
+
+  function debHistory(d) {
+    const pts = (d.totals.history || []).map(([day, v]) => ({ t: parseDay(day), v, label: dayLabel(day) }));
+    if (pts.length < 2) return null;
+    const box = h("div", { class: "chart signed" });
+    chartJobs.push(() => Charts.lineChart(box, { points: pts, target: 0, targetText: "Break-even", format: sbrl,
+      area: false, height: 170, ariaLabel: "Market value versus your purchase rates over time" }));
+    return h("section", { class: "card" }, h("h2", null, "Market vs your rates over time"),
+      h("p", { class: "sub" }, "All priced bonds together, each business day"), box);
+  }
+
+  function ntnbCard(n) {
+    if (!n || !n.history || !n.history.length) {
+      return h("section", { class: "card" }, h("h2", null, "NTN-B 2040"),
+        h("p", { class: "muted" }, "The rate history appears after the next debentures run."));
+    }
+    const all = n.history.map(([day, v]) => ({ day, t: parseDay(day), v }));
+    const lastT = all[all.length - 1].t;
+    const RANGES = [["1M", 31], ["6M", 183], ["1Y", 366], ["5Y", 1827], ["All", Infinity]];
+    const span = (lastT - all[0].t) / 864e5;
+    const offered = RANGES.filter(([, days], i) => days === Infinity || span > (i ? RANGES[i - 1][1] : 0));
+    if (!offered.find(([k]) => k === ui.ntnbRange)) ui.ntnbRange = offered[offered.length - 1][0];
+    const days = RANGES.find(([k]) => k === ui.ntnbRange)[1];
+    const pts = all.filter(p => (lastT - p.t) / 864e5 <= days)
+      .map(p => ({ t: p.t, v: p.v, label: dayLabel(p.day) + (p.t.getFullYear() !== new Date().getFullYear() ? " " + p.t.getFullYear() : "") }));
+    const before = dd => { const cut = lastT - dd * 864e5; let r = null; for (const p of all) if (p.t <= cut) r = p; return r; };
+    const latest = n.latest || { date: all[all.length - 1].day, rate: all[all.length - 1].v, source: "" };
+    const lineLast = all[all.length - 1].v;
+    const change = dd => { const p = before(dd); return p ? Math.round((lineLast - p.v) * 100) : null; };
+    const bp = v => v == null ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "±") + Math.abs(v) + " bp";
+    const box = h("div");
+    chartJobs.push(() => Charts.lineChart(box, { points: pts, format: v => num(v) + "%", tickFormat: v => num(v, 1) + "%",
+      area: false, height: 190, ariaLabel: `NTN-B 2040 rate, last ${ui.ntnbRange}` }));
+    const seg = h("div", { class: "seg", role: "group", "aria-label": "Period" }, ...offered.map(([k]) => h("button", {
+      "aria-pressed": String(k === ui.ntnbRange),
+      onclick: () => { ui.ntnbRange = k; localStorage.setItem("ft.ntnb", k); render(); },
+    }, k)));
+    const tableRows = pts.slice(-12).reverse();
+    return h("section", { class: "card" },
+      h("h2", null, "NTN-B 2040"),
+      h("p", { class: "sub" }, "Real rate (IPCA +) of the federal inflation-linked bond maturing 15 Aug 2040"),
+      h("div", { class: "stats" },
+        stat("Today", `${num(latest.rate)}%`, `${latest.source || "ANBIMA"} · ${shortDay(parseDay(latest.date))}`),
+        stat("1 month", bp(change(30)), "change"),
+        stat("1 year", bp(change(365)), "change")),
+      h("div", { class: "list-head" }, h("span", { class: "muted small" }, n.history.length > 1 ? `${num(pts[0].v)}% → ${num(lineLast)}%` : ""), seg),
+      box,
+      n.history.length < 2 ? h("p", { class: "empty-chart" }, "The line builds up day by day.") : null,
+      h("details", { class: "table-view" }, h("summary", null, "Show as table"),
+        h("table", null, h("thead", null, h("tr", null, h("th", null, "Date"), h("th", null, "Rate"))),
+          h("tbody", null, ...tableRows.map(p => h("tr", null, h("td", null, brDate(iso(p.t))), h("td", null, num(p.v) + "%")))))),
+      h("p", { class: "muted small source" }, "Line: ", h("a", { href: n.source_url, target: "_blank", rel: "noopener" }, n.source),
+        latest.source === "ANBIMA" ? " · Today: ANBIMA taxa indicativa" : ""));
+  }
+
+  function bondCard(b) {
+    const rows = [];
+    const row = (label, value, note, cls) => rows.push(h("div", { class: "kv" }, h("span", { class: "k" }, label),
+      h("span", { class: "v " + (cls || "") }, value), note ? h("span", { class: "kn" }, note) : null));
+    const firstBuy = b.lots.length ? b.lots.map(l => l.bought).sort()[0] : null;
+    row("Invested", brl(b.invested), firstBuy ? (b.lots.length > 1 ? `${b.lots.length} purchases from ` : "") + brDate(firstBuy) : "");
+    if (b.priced) {
+      if (b.curve != null) row("At your rate", brl(b.curve), "broker's balance");
+      row("Market value", brl(b.market), b.market_prev != null ? `${sbrl(b.market - b.market_prev)} since the day before` : "if sold today");
+      if (b.vs_curve != null) row("Market vs your rate", `${sbrl(b.vs_curve)} (${spct((b.vs_curve / b.curve) * 100)})`, "", pnlClass(b.vs_curve));
+      if (b.vs_invested != null) row("Result vs invested", `${sbrl(b.vs_invested)} (${spct((b.vs_invested / b.invested) * 100)})`,
+        b.vs_invested_partial ? "payouts already received not counted" : b.received ? `incl. ${brl(b.received)} received` : "", pnlClass(b.vs_invested));
+    } else if (b.broker_value != null) {
+      row("Broker's balance", brl(b.broker_value), b.broker_date ? `on ${brDate(b.broker_date)}` : "");
+    }
+    const mkt = b.rate_mkt, mine = b.rate_buy;
+    const rateLine = b.priced && mkt != null ? h("div", { class: "rates" },
+      h("div", null, h("span", { class: "k" }, "Your rate"), h("strong", null, rateText(b.index, mine))),
+      h("span", { class: "arrow", "aria-hidden": "true" }, "→"),
+      h("div", null, h("span", { class: "k" }, "Market today"), h("strong", null, rateText(b.index, mkt))),
+      mine != null ? h("p", { class: "rates-note" }, mkt > mine + 0.005
+        ? "The market asks a higher rate than yours, so the bond is worth less than on your curve."
+        : mkt < mine - 0.005 ? "The market asks a lower rate than yours, so the bond is worth more than on your curve."
+          : "The market rate is the same as yours.") : null) : null;
+    const facts = b.priced ? [
+      `${num(b.quantity, 0)} unit${b.quantity === 1 ? "" : "s"}${b.quantity_estimated ? " (estimated)" : ""}`,
+      b.pu != null ? `PU ${brl2Fmt.format(b.pu)}` : null,
+      b.pct_par != null ? `${num(b.pct_par, 1)}% of par` : null,
+      b.duration_years != null ? `duration ${num(b.duration_years, 1)} yr` : null,
+    ].filter(Boolean).join(" · ") : "";
+    return h("section", { class: "card bond", id: "bond-" + b.code },
+      h("div", { class: "bond-head" },
+        h("div", null, h("h3", null, b.code), h("p", { class: "muted small" }, titleCase(b.issuer))),
+        h("div", { class: "bond-tags" },
+          b.index ? h("span", { class: "tag" }, b.index) : null,
+          b.maturity ? h("span", { class: "tag ghost" }, "until " + b.maturity.slice(-4)) : null,
+          !b.priced ? h("span", { class: "tag warn" }, "no market price") : null)),
+      rateLine,
+      h("div", { class: "kvs" }, ...rows),
+      facts ? h("p", { class: "muted small" }, facts) : null,
+      b.lots.length > 1 ? h("ul", { class: "lots" }, ...b.lots.map(l => h("li", null,
+        `${brDate(l.bought)} · ${rateText(b.index, l.rate)} · ${brl(l.invested)}` + (l.quantity ? ` · ${num(l.quantity, 0)} units` : "")))) : null,
+      ...(b.notes || []).map(t => h("p", { class: "note-line" }, t)));
+  }
+  const titleCase = s => !s ? "" : s === s.toUpperCase()
+    ? s.toLowerCase().replace(/(^|[\s/(-])(\p{L})/gu, (m, a, c) => a + c.toUpperCase()).replace(/\b(S\.?a\.?|S\/a)$/i, "S.A.")
+    : s;
 
   function drawCharts() { for (const job of chartJobs) job(); }
 
