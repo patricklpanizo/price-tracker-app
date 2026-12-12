@@ -763,7 +763,8 @@
         stat("At your rates", brl(t.curve), "broker's balance"),
         h("div", { class: "stat" }, h("div", { class: "label" }, "Result vs invested"),
           h("div", { class: "value " + pnlClass(t.vs_invested) }, sbrl(t.vs_invested)),
-          h("div", { class: "note" }, `on ${brl(t.invested_priced)}` + (t.vs_invested_partial ? " · payouts not counted" : "")))),
+          h("div", { class: "note" }, `on ${brl(t.invested_compared ?? t.invested_priced)}` +
+            ((t.vs_invested_excluded || []).length ? ` · excl. ${t.vs_invested_excluded.join(", ")}` : "")))),
       unpriced.length ? h("p", { class: "muted small" },
         `${unpriced.map(b => b.code).join(", ")}: not valued at market (see below); your broker shows ${brl(t.unpriced_broker_value)}.`) : null);
   }
@@ -857,8 +858,9 @@
       if (b.curve != null) row("At your rate", brl(b.curve), "broker's balance");
       row("Market value", brl(b.market), b.market_prev != null ? `${sbrl(b.market - b.market_prev)} since the day before` : "if sold today");
       if (b.vs_curve != null) row("Market vs your rate", `${sbrl(b.vs_curve)} (${spct((b.vs_curve / b.curve) * 100)})`, "", pnlClass(b.vs_curve));
-      if (b.vs_invested != null) row("Result vs invested", `${sbrl(b.vs_invested)} (${spct((b.vs_invested / b.invested) * 100)})`,
-        b.vs_invested_partial ? "payouts already received not counted" : b.received ? `incl. ${brl(b.received)} received` : "", pnlClass(b.vs_invested));
+      if (b.vs_invested_partial) row("Result vs invested", "—", "needs the coupons/amortizations already paid to you");
+      else if (b.vs_invested != null) row("Result vs invested", `${sbrl(b.vs_invested)} (${spct((b.vs_invested / b.invested) * 100)})`,
+        b.received ? `incl. ${brl(b.received)} received` : "", pnlClass(b.vs_invested));
     } else {
       if (b.broker_value != null) row("Broker's balance", brl(b.broker_value), b.broker_date ? `on ${brDate(b.broker_date)}` : "");
       if (b.pu != null) row("ANBIMA's last price", `PU ${brl2Fmt.format(b.pu)}`,
@@ -891,7 +893,7 @@
       h("div", { class: "kvs" }, ...rows),
       facts ? h("p", { class: "muted small" }, facts) : null,
       b.lots.length > 1 ? h("ul", { class: "lots" }, ...b.lots.map(l => h("li", null,
-        `${brDate(l.bought)} · ${rateText(b.index, l.rate)} · ${brl(l.invested)}` + (l.quantity ? ` · ${num(l.quantity, 0)} units` : "")))) : null,
+        `${brDate(l.bought)} · ${rateText(b.index, l.rate)} · ${brl(l.invested)}` + (l.quantity && !b.quantity_estimated ? ` · ${num(l.quantity, 0)} units` : "")))) : null,
       ...(b.notes || []).map(t => h("p", { class: "note-line" }, t)));
   }
   const titleCase = s => !s ? "" : s === s.toUpperCase()
