@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:53+00:00",
+ "generated_at": "2026-12-12T17:00+00:00",
  "checked": "2026-12-12",
  "about": "Curated list of major events. next.status: confirmed = announced by the organisers; expected = based on the usual timing (dates not announced yet); uncertain = the event's future is unclear. A start of YYYY-MM means only the month is known.",
  "events": [
@@ -49,12 +49,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Concours_d%27Elegance_(20452861680).jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1932-34_Alfa_Romeo_8C_2300_Coup%C3%A9_Aerodinamica_Viotti_at_2004_Pebble_Beach_Tour_d%27Elegance_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/1960_Ferrari_250_GT_SWB_Protoype_EW_Bertone_at_2004_Pebble_Beach_Tour_d%27Elegance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 846,
+     "h": 814,
      "credit": "Craig Howell",
      "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:1932-34_Alfa_Romeo_8C_2300_Coup%C3%A9_Aerodinamica_Viotti_at_2004_Pebble_Beach_Tour_d%27Elegance_01.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:1960_Ferrari_250_GT_SWB_Protoype_EW_Bertone_at_2004_Pebble_Beach_Tour_d%27Elegance.jpg"
     },
     {
      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/1938_Delage_D_8-120_S_Coup%C3%A9_Pourtout_at_2004_Pebble_Beach_Tour_d%27Elegance_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -65,12 +65,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:1938_Delage_D_8-120_S_Coup%C3%A9_Pourtout_at_2004_Pebble_Beach_Tour_d%27Elegance_05.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Choura_Events_helps_build_Pebble_Beach_Concours_d%27Elegance.jpg/1280px-Choura_Events_helps_build_Pebble_Beach_Concours_d%27Elegance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1932-34_Alfa_Romeo_8C_2300_Coup%C3%A9_Aerodinamica_Viotti_at_2004_Pebble_Beach_Tour_d%27Elegance_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 800,
-     "credit": "Vision360media",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Choura_Events_helps_build_Pebble_Beach_Concours_d%27Elegance.jpg"
+     "h": 846,
+     "credit": "Craig Howell",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:1932-34_Alfa_Romeo_8C_2300_Coup%C3%A9_Aerodinamica_Viotti_at_2004_Pebble_Beach_Tour_d%27Elegance_01.jpg"
     }
    ],
    "ics": "events/ics/pebble-beach.ics"
@@ -121,6 +121,14 @@
      "page": "https://commons.wikimedia.org/wiki/File:2015-09-12_Goodwood_Ferrari_375_0374AM.jpg"
     },
     {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2015-09-12_Goodwood_Ferrari_212_0215EL.jpg/1280px-2015-09-12_Goodwood_Ferrari_212_0215EL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 675,
+     "credit": "Ady (flickr user)",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2015-09-12_Goodwood_Ferrari_212_0215EL.jpg"
+    },
+    {
      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodwood_Revival_2012_-_geograph.org.uk_-_3142285.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 800,
@@ -135,14 +143,6 @@
      "credit": "Ady (flickr user)",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/wiki/File:2015-09-12_Goodwood_Ferrari_250_2119GT.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2015-09-12_Goodwood_Ferrari.jpg/1280px-2015-09-12_Goodwood_Ferrari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 675,
-     "credit": "Ady (flickr user)",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2015-09-12_Goodwood_Ferrari.jpg"
     }
    ],
    "ics": "events/ics/goodwood-revival.ics"
@@ -257,22 +257,6 @@
      "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2024_(57)_20240204.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/R%C3%A9tromobile_2024_%2831%29_20240204.jpg/1280px-R%C3%A9tromobile_2024_%2831%29_20240204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1551,
-     "credit": "WikiGenesis",
-     "license": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2024_(31)_20240204.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/R%C3%A9tromobile_2024_%286%29_20240204.jpg/1280px-R%C3%A9tromobile_2024_%286%29_20240204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1001,
-     "credit": "WikiGenesis",
-     "license": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2024_(6)_20240204.jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Exposition_Sebastien_Loeb_50_ans-04.jpg/1280px-Exposition_Sebastien_Loeb_50_ans-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 800,
@@ -281,12 +265,28 @@
      "page": "https://commons.wikimedia.org/wiki/File:Exposition_Sebastien_Loeb_50_ans-04.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/R%C3%A9tromobile_2024_%289%29_20240204.jpg/1280px-R%C3%A9tromobile_2024_%289%29_20240204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Indian_%C3%A0_R%C3%A9tromobile_2024_%281%29.jpg/1280px-Indian_%C3%A0_R%C3%A9tromobile_2024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 901,
-     "credit": "WikiGenesis",
-     "license": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2024_(9)_20240204.jpg"
+     "h": 800,
+     "credit": "Y.Leclercq",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Indian_%C3%A0_R%C3%A9tromobile_2024_(1).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Espace_motos_R%C3%A9tromobile_2024.jpg/1280px-Espace_motos_R%C3%A9tromobile_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Y.Leclercq",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Espace_motos_R%C3%A9tromobile_2024.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Exposition_Sebastien_Loeb_50_ans-02.jpg/1280px-Exposition_Sebastien_Loeb_50_ans-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Y.Leclercq",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Exposition_Sebastien_Loeb_50_ans-02.jpg"
     }
    ],
    "ics": "events/ics/retromobile.ics"
@@ -394,20 +394,20 @@
    "commons": "\"Mille Miglia\"",
    "photos": [
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/1920s_Mille_Miglia_OM_665_Superba.jpg/1280px-1920s_Mille_Miglia_OM_665_Superba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 689,
-     "credit": "Unknown photographer",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:1920s_Mille_Miglia_OM_665_Superba.jpg"
-    },
-    {
      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/1932_or_1931_Mille_Miglia_Muraglione_di_Futa_Fiat_514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 720,
      "credit": "Unknown photographer",
      "license": "Public domain",
      "page": "https://commons.wikimedia.org/wiki/File:1932_or_1931_Mille_Miglia_Muraglione_di_Futa_Fiat_514.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/1920s_Mille_Miglia_OM_665_Superba.jpg/1280px-1920s_Mille_Miglia_OM_665_Superba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 689,
+     "credit": "Unknown photographer",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:1920s_Mille_Miglia_OM_665_Superba.jpg"
     },
     {
      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/MilleMiglia06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -418,20 +418,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:MilleMiglia06.JPG"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/1937-04-04_Mille_Miglia_winner_Alfa_Romeo_8C_2900A_Pintacua_e_Mambelli.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1938-04-03_Mille_Miglia_Stanguellini_750ccm_Baravelli_e_Sola.jpg/1280px-1938-04-03_Mille_Miglia_Stanguellini_750ccm_Baravelli_e_Sola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 759,
+     "h": 792,
      "credit": "Unknown photographer",
      "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:1937-04-04_Mille_Miglia_winner_Alfa_Romeo_8C_2900A_Pintacua_e_Mambelli.png"
+     "page": "https://commons.wikimedia.org/wiki/File:1938-04-03_Mille_Miglia_Stanguellini_750ccm_Baravelli_e_Sola.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/1953-04-26_Mille_Miglia_Ferrari_340_sn0280AM_Marzotto_Crosara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/1989-04-30_Mille_Miglia_Ferrari_250_0432M.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 918,
-     "credit": "Unknown photographer",
+     "h": 759,
+     "credit": "Unknown authorUnknown author",
      "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:1953-04-26_Mille_Miglia_Ferrari_340_sn0280AM_Marzotto_Crosara.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:1989-04-30_Mille_Miglia_Ferrari_250_0432M.jpg"
     }
    ],
    "ics": "events/ics/mille-miglia.ics"
@@ -473,20 +473,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Jaguar_XJ13_Le_Mans_classic_2016.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/1925_Lorraine_Dietrich_B3_6_Sport_%2845959440345%29.jpg/1280px-1925_Lorraine_Dietrich_B3_6_Sport_%2845959440345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 798,
-     "credit": "David Merrett from Daventry, England",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:1925_Lorraine_Dietrich_B3_6_Sport_(45959440345).jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/DSC04002-Le_Mans_Classic_2018.jpg/1280px-DSC04002-Le_Mans_Classic_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 800,
      "credit": "Y.Leclercq",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:DSC04002-Le_Mans_Classic_2018.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/1925_Lorraine_Dietrich_B3_6_Sport_%2845959440345%29.jpg/1280px-1925_Lorraine_Dietrich_B3_6_Sport_%2845959440345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 798,
+     "credit": "David Merrett from Daventry, England",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:1925_Lorraine_Dietrich_B3_6_Sport_(45959440345).jpg"
     },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/DSC03810-Le_Mans_Classic_2018.jpg/1280px-DSC03810-Le_Mans_Classic_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -497,12 +497,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:DSC03810-Le_Mans_Classic_2018.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DSC03439-Le_Mans_Classic_2018-Club_R5.jpg/1280px-DSC03439-Le_Mans_Classic_2018-Club_R5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/1935_Riley_TT_Sprite_%2846945637592%29.jpg/1280px-1935_Riley_TT_Sprite_%2846945637592%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 800,
-     "credit": "Y.Leclercq",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:DSC03439-Le_Mans_Classic_2018-Club_R5.jpg"
+     "h": 938,
+     "credit": "David Merrett from Daventry, England",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:1935_Riley_TT_Sprite_(46945637592).jpg"
     }
    ],
    "ics": "events/ics/le-mans-classic.ics"
@@ -636,20 +636,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed,_2011_(94306).jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Goodwood_Festival_of_Speed%2C_2011_%2867474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Goodwood_Festival_of_Speed%2C_2011_%2891976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 900,
      "credit": "Lee Vilenski",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed,_2011_(67474).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed,_2011_(91976).jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Goodwood_Festival_of_Speed%2C_2011_%2813127%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Goodwood_Festival_of_Speed%2C_2011_%2823153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 900,
      "credit": "Lee Vilenski",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed,_2011_(13127).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Goodwood_Festival_of_Speed,_2011_(23153).jpg"
     }
    ],
    "ics": "events/ics/festival-of-speed.ics"
@@ -839,6 +839,14 @@
      "page": "https://commons.wikimedia.org/wiki/File:Tms2007_01.jpg"
     },
     {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Honda_CR-Z._Tokyo_Motor_Show_2.jpg/1280px-Honda_CR-Z._Tokyo_Motor_Show_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 801,
+     "credit": "Motokoka",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Honda_CR-Z._Tokyo_Motor_Show_2.jpg"
+    },
+    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dublin_Streets_-_Nissan_Pao_%285%29.jpg/1280px-Dublin_Streets_-_Nissan_Pao_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 799,
@@ -855,20 +863,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Toyopet_Super_RHK_1954.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Honda_CR-Z._Tokyo_Motor_Show_2.jpg/1280px-Honda_CR-Z._Tokyo_Motor_Show_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mazda_SKY-D_in_Tokyo_Motor_Show_2009.jpg/1280px-Mazda_SKY-D_in_Tokyo_Motor_Show_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 801,
-     "credit": "Motokoka",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Honda_CR-Z._Tokyo_Motor_Show_2.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/TVR_Tuscan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 900,
-     "credit": "Mytho88",
+     "h": 1200,
+     "credit": "Photo: Qurren (talk), with IXY Digital 10 compact digital camera.",
      "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:TVR_Tuscan_01.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Mazda_SKY-D_in_Tokyo_Motor_Show_2009.jpg"
     }
    ],
    "ics": "events/ics/japan-mobility.ics"
@@ -910,12 +910,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:NY_Auto_Show_2013.JPG"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lexus_LFA_at_the_2014_New_York_International_Auto_Show_%2813962859795%29.jpg/1280px-Lexus_LFA_at_the_2014_New_York_International_Auto_Show_%2813962859795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2025_New_York_International_Auto_Show.jpg/1280px-2025_New_York_International_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 800,
-     "credit": "Joseph Brent",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_at_the_2014_New_York_International_Auto_Show_(13962859795).jpg"
+     "h": 900,
+     "credit": "This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. I",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2025_New_York_International_Auto_Show.jpg"
     },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hyundai_Nexo_front_4.2.18.jpg/1280px-Hyundai_Nexo_front_4.2.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -926,20 +926,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Nexo_front_4.2.18.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2025_New_York_International_Auto_Show.jpg/1280px-2025_New_York_International_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Lexus_LFA_at_the_2014_New_York_International_Auto_Show_%2813962859795%29.jpg/1280px-Lexus_LFA_at_the_2014_New_York_International_Auto_Show_%2813962859795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Joseph Brent",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_at_the_2014_New_York_International_Auto_Show_(13962859795).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/125_Years_of_the_New_York_International_Auto_Show.jpg/1280px-125_Years_of_the_New_York_International_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. I",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2025_New_York_International_Auto_Show.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lego_Chevrolet_Silverado.jpg/1280px-Lego_Chevrolet_Silverado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 900,
-     "credit": "WaddlesJP13",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Lego_Chevrolet_Silverado.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:125_Years_of_the_New_York_International_Auto_Show.jpg"
     }
    ],
    "ics": "events/ics/ny-auto-show.ics"
@@ -1005,12 +1005,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Chery_Ant_Q_002.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Geely_jiaji_002.jpg/1280px-Geely_jiaji_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Citroen_C5X_cropped.jpg/1280px-Citroen_C5X_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 900,
-     "credit": "Jengtingchen",
+     "h": 502,
+     "credit": "Unknown author",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Geely_jiaji_002.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Citroen_C5X_cropped.jpg"
     }
    ],
    "ics": "events/ics/auto-shanghai.ics"
@@ -1060,20 +1060,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_North_American_International_Auto_Show_Detroit_2008_121_N_(2224589329).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/View_from_upper_level_of_Ford_display_--_2018_North_American_International_Auto_Show_%2840540943864%29.jpg/1280px-View_from_upper_level_of_Ford_display_--_2018_North_American_International_Auto_Show_%2840540943864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 800,
-     "credit": "Joe Ross from Lansing, Michigan",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:View_from_upper_level_of_Ford_display_--_2018_North_American_International_Auto_Show_(40540943864).jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Chevrolet_Greenbrier_%288404173638%29.jpg/1280px-Chevrolet_Greenbrier_%288404173638%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "Sarah Larson from Ann Arbor, MI, USA",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Greenbrier_(8404173638).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/View_from_upper_level_of_Ford_display_--_2018_North_American_International_Auto_Show_%2840540943864%29.jpg/1280px-View_from_upper_level_of_Ford_display_--_2018_North_American_International_Auto_Show_%2840540943864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Joe Ross from Lansing, Michigan",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:View_from_upper_level_of_Ford_display_--_2018_North_American_International_Auto_Show_(40540943864).jpg"
     },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Toyota_Tacoma_Back_to_the_Future_Show_Truck_NAIAS_2016.jpg/1280px-Toyota_Tacoma_Back_to_the_Future_Show_Truck_NAIAS_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1148,12 +1148,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A1520).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Porsche%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1749%29.jpg/1280px-Porsche%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1749%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Peugeot%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1704%29.jpg/1280px-Peugeot%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1704%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 800,
      "credit": "Matti Blume",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Porsche,_Paris_Motor_Show_2018,_Paris_(1Y7A1749).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Peugeot,_Paris_Motor_Show_2018,_Paris_(1Y7A1704).jpg"
     }
    ],
    "ics": "events/ics/paris-motor-show.ics"
@@ -1211,20 +1211,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:EICMA.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/CFMoto_Master_of_Speed_-_EICMA_2024.jpg/1280px-CFMoto_Master_of_Speed_-_EICMA_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ducati_Multistrada_V4_Pikes_Peak.jpg/1280px-Ducati_Multistrada_V4_Pikes_Peak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 900,
-     "credit": "Saggittarius A",
+     "h": 848,
+     "credit": "802xr",
      "license": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:CFMoto_Master_of_Speed_-_EICMA_2024.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Ducati_Multistrada_V4_Pikes_Peak.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/EICMA_2013_512_Kymco_Moto_3.jpg/1280px-EICMA_2013_512_Kymco_Moto_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Aermacchi_Harley-Davidson_Sprint_H_250.jpg/1280px-Aermacchi_Harley-Davidson_Sprint_H_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 900,
-     "credit": "Klaus Nahr",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:EICMA_2013_512_Kymco_Moto_3.jpg"
+     "h": 722,
+     "credit": "802xr",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Aermacchi_Harley-Davidson_Sprint_H_250.jpg"
     }
    ],
    "ics": "events/ics/eicma.ics"
@@ -1340,12 +1340,36 @@
      "page": "https://commons.wikimedia.org/wiki/File:Main_Street_Sturgis_South_Dakota_Bike_Week.jpg"
     },
     {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_5.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 554,
+     "credit": "DJJeremyD(Spokane)",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_5.jpg"
+    },
+    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 2597,
      "credit": "DJJeremyD(Spokane)",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_4.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 2597,
+     "credit": "DJJeremyD(Spokane)",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_4.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_6.jpg/1280px-Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis%2C_SD_2022_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 2597,
+     "credit": "DJJeremyD(Spokane)",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_6.jpg"
     }
    ],
    "ics": "events/ics/sturgis.ics"
@@ -1412,12 +1436,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:DBBW-0442.JPG"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/DBBW-0441.JPG/1280px-DBBW-0441.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/DBBW-0428.JPG/1280px-DBBW-0428.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "Gamweb",
      "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:DBBW-0441.JPG"
+     "page": "https://commons.wikimedia.org/wiki/File:DBBW-0428.JPG"
     }
    ],
    "ics": "events/ics/daytona-bike-week.ics"
@@ -1456,7 +1480,48 @@
    ],
    "photo_skip": "Viking|Menu|DPLA",
    "photo_caption": "Biarritz, home of the festival",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Biarritz-Blvd-Prince-de-Galles-byRundvald.jpg/1280px-Biarritz-Blvd-Prince-de-Galles-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Rundvald",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Biarritz-Blvd-Prince-de-Galles-byRundvald.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Biarritz-Plage-de-la-Cote-des-Basques-Sauveteurs-byRundvald.jpg/1280px-Biarritz-Plage-de-la-Cote-des-Basques-Sauveteurs-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Rundvald",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Biarritz-Plage-de-la-Cote-des-Basques-Sauveteurs-byRundvald.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Biarritz-Sauveteurs-byRundvald.jpg/1280px-Biarritz-Sauveteurs-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Rundvald",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Biarritz-Sauveteurs-byRundvald.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_Spanish_coast%2C_Biarritz%2C_Pyrenees%2C_France-LCCN2001698619.jpg/1280px-The_Spanish_coast%2C_Biarritz%2C_Pyrenees%2C_France-LCCN2001698619.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 908,
+     "credit": "Photochrom Print Collection",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Spanish_coast,_Biarritz,_Pyrenees,_France-LCCN2001698619.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Album_%22Photograhies_de_travaux_de_consolidation_et_de_reboisement%22%2C_vue_90.jpg/1280px-Album_%22Photograhies_de_travaux_de_consolidation_et_de_reboisement%22%2C_vue_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 581,
+     "credit": "Eugène de Gayffier, chef du service du reboisement à l'administration centrale d",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Album_%22Photograhies_de_travaux_de_consolidation_et_de_reboisement%22,_vue_90.jpg"
+    }
+   ],
    "ics": "events/ics/wheels-and-waves.ics"
   },
   {
@@ -1500,14 +1565,6 @@
      "page": "https://commons.wikimedia.org/wiki/File:The_Distinguished_Gentleman%27s_Ride_motocycles_(Unsplash).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2024_Distinguished_Gentleman%27s_Ride%2C_Hull_Marina_May24_07.jpg/1280px-2024_Distinguished_Gentleman%27s_Ride%2C_Hull_Marina_May24_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 800,
-     "credit": "Hullian111",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2024_Distinguished_Gentleman%27s_Ride,_Hull_Marina_May24_07.jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2024_Distinguished_Gentleman%27s_Ride%2C_Hull_Marina_May24_02.jpg/1280px-2024_Distinguished_Gentleman%27s_Ride%2C_Hull_Marina_May24_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 800,
@@ -1530,6 +1587,14 @@
      "credit": "Hullian111",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:2024_Distinguished_Gentleman%27s_Ride,_Hull_Marina_May24_11.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2024_Distinguished_Gentleman%27s_Ride%2C_Hull_Marina_May24_07.jpg/1280px-2024_Distinguished_Gentleman%27s_Ride%2C_Hull_Marina_May24_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Hullian111",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2024_Distinguished_Gentleman%27s_Ride,_Hull_Marina_May24_07.jpg"
     }
    ],
    "ics": "events/ics/dgr.ics"
@@ -1683,7 +1748,48 @@
     "Ardbeg distillery"
    ],
    "photo_caption": "Islay distilleries, each hosting an open day",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ardbeg_Distillery_4.jpg/1280px-Ardbeg_Distillery_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Ayack",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ardbeg_Distillery_4.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ardbeg_whiskybrennerei_islay_schottland_16.06.2007.JPG/1280px-Ardbeg_whiskybrennerei_islay_schottland_16.06.2007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Rappilio",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ardbeg_whiskybrennerei_islay_schottland_16.06.2007.JPG"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ardbeg_Distillery_-_geograph.org.uk_-_1774928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 900,
+     "credit": "Mary and Angus Hogg",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ardbeg_Distillery_-_geograph.org.uk_-_1774928.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ardbeg_Distillery%2C_Islay_-_geograph.org.uk_-_550803.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 900,
+     "credit": "Ross",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ardbeg_Distillery,_Islay_-_geograph.org.uk_-_550803.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Ardbeg_Distillery_-_geograph.org.uk_-_682650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 900,
+     "credit": "Pari Passu",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ardbeg_Distillery_-_geograph.org.uk_-_682650.jpg"
+    }
+   ],
    "ics": "events/ics/feis-ile.ics"
   },
   {
@@ -1723,20 +1829,44 @@
    "photo_caption": "Speyside distilleries that open their doors for the festival",
    "photos": [
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Spirit_of_Speyside_at_Dufftown_-_geograph.org.uk_-_6144035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Tamdhu_Ambar_Speyside_Single_Malt_Whisky%2C_aged_14_years.jpg/1280px-Tamdhu_Ambar_Speyside_Single_Malt_Whisky%2C_aged_14_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 901,
-     "credit": "John Lucas",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_Speyside_at_Dufftown_-_geograph.org.uk_-_6144035.jpg"
+     "h": 1145,
+     "credit": "Amitbalani",
+     "license": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tamdhu_Ambar_Speyside_Single_Malt_Whisky,_aged_14_years.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Spirit_of_Speyside_Dufftown_2013.jpeg/1280px-Spirit_of_Speyside_Dufftown_2013.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Malt_Whisky_Trail.jpg/1280px-Malt_Whisky_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1600,
-     "credit": "Nthep",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_Speyside_Dufftown_2013.jpeg"
+     "h": 798,
+     "credit": "Peterdhere",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Malt_Whisky_Trail.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Glen_Spey_Distillery_-_geograph.org.uk_-_885814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 900,
+     "credit": "Colin Smith",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Glen_Spey_Distillery_-_geograph.org.uk_-_885814.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Fotoreise-Whiskyreise-Schottland.jpg/1280px-Fotoreise-Whiskyreise-Schottland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "SebCon",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Fotoreise-Whiskyreise-Schottland.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Allt-a-Bhainne_Distillery.jpg/1280px-Allt-a-Bhainne_Distillery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Ingo Wölbern",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Allt-a-Bhainne_Distillery.jpg"
     }
    ],
    "ics": "events/ics/spirit-of-speyside.ics"
@@ -1771,7 +1901,24 @@
    "commons": [
     "\"Whisky Live\""
    ],
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Richard_Paterson_auf_der_Messe_%22Whisky_Live%22_in_Verviers_%28Belgien%29_am_17._M%C3%A4rz_2006_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1360,
+     "credit": "El Bubi",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Richard_Paterson_auf_der_Messe_%22Whisky_Live%22_in_Verviers_(Belgien)_am_17._M%C3%A4rz_2006_(cropped).JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Richard_Paterson_auf_der_Messe_%22Whisky_Live%22_in_Verviers_%28Belgien%29_am_17._M%C3%A4rz_2006.JPG/1280px-Richard_Paterson_auf_der_Messe_%22Whisky_Live%22_in_Verviers_%28Belgien%29_am_17._M%C3%A4rz_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "El Bubi",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Richard_Paterson_auf_der_Messe_%22Whisky_Live%22_in_Verviers_(Belgien)_am_17._M%C3%A4rz_2006.JPG"
+    }
+   ],
    "ics": "events/ics/whisky-live-paris.ics"
   },
   {
@@ -1903,7 +2050,48 @@
     "Vuelta Abajo tobacco"
    ],
    "photo_caption": "Havana cigars and the factories the festival visits",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Partagas.jpg/1280px-Partagas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Meutia Chaerani / Indradi Soemardjan http://www.indrani.net",
+     "license": "CC BY 2.5",
+     "page": "https://commons.wikimedia.org/wiki/File:Partagas.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Rolling_cigars%2C_Vi%C3%B1ales%2C_Cuba_%2813967131698%29.jpg/1280px-Rolling_cigars%2C_Vi%C3%B1ales%2C_Cuba_%2813967131698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Bryan Ledgard",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Rolling_cigars,_Vi%C3%B1ales,_Cuba_(13967131698).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/The_world%27s_inhabitants%3B_or%2C_Mankind%2C_animals%2C_and_plants%3B_being_a_popular_account_of_the_races_and_nations_of_mankind%2C_past_and_present%2C_and_the_animals_and_plants_inhabiting_the_great_continents_and_%2814598335028%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1812,
+     "credit": "Internet Archive Book Images",
+     "license": "No restrictions",
+     "page": "https://commons.wikimedia.org/wiki/File:The_world%27s_inhabitants;_or,_Mankind,_animals,_and_plants;_being_a_popular_account_of_the_races_and_nations_of_mankind,_past_and_present,_and_the_animals_and_plants_inhabiting_the_great_continents_and_(14598335028).jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Vuelta_Abajo_-Cultivo_del_tabaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 786,
+     "credit": "Libreria La Moderna Poesia, Havana (publisher)",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Vuelta_Abajo_-Cultivo_del_tabaco.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Narragansett_Park._Manufactured_of_the_finest_selection_of_Vuelta_Abajo_tobacco_by_Reynolds_%26_Salisbury%2C_...%2C_Providence%2C_R.I._-_Lith._of_F._Heppenheimer%2C_N.Y._LCCN94502421.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1494,
+     "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Narragansett_Park._Manufactured_of_the_finest_selection_of_Vuelta_Abajo_tobacco_by_Reynolds_%26_Salisbury,_...,_Providence,_R.I._-_Lith._of_F._Heppenheimer,_N.Y._LCCN94502421.jpg"
+    }
+   ],
    "ics": "events/ics/festival-habano.ics"
   },
   {
@@ -1940,7 +2128,48 @@
     "Santiago de los Caballeros tobacco"
    ],
    "photo_caption": "Dominican cigar country, where the festival tours the factories",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic.jpg/1280px-Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 798,
+     "credit": "Mstyslav Chernov",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Handmade_cigar_production,_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo,_La_Romana,_Dominican_Republic.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic_%288%29.jpg/1280px-Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 798,
+     "credit": "Mstyslav Chernov",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Handmade_cigar_production,_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo,_La_Romana,_Dominican_Republic_(8).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Handmade_cigar_production%2C_process._Shopfloor_of_Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic.jpg/1280px-Handmade_cigar_production%2C_process._Shopfloor_of_Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 799,
+     "credit": "Mstyslav Chernov",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Handmade_cigar_production,_process._Shopfloor_of_Tabacalera_de_Garcia_Factory._Casa_de_Campo,_La_Romana,_Dominican_Republic.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic_%285%29.jpg/1280px-Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 798,
+     "credit": "Mstyslav Chernov",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Handmade_cigar_production,_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo,_La_Romana,_Dominican_Republic_(5).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic_%289%29.jpg/1280px-Handmade_cigar_production%2C_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo%2C_La_Romana%2C_Dominican_Republic_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 798,
+     "credit": "Mstyslav Chernov",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Handmade_cigar_production,_process._Tabacalera_de_Garcia_Factory._Casa_de_Campo,_La_Romana,_Dominican_Republic_(9).jpg"
+    }
+   ],
    "ics": "events/ics/procigar.ics"
   },
   {
@@ -2107,12 +2336,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vinitaly_2011_(5611693640).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Vinitaly_2011_%285611641786%29.jpg/1280px-Vinitaly_2011_%285611641786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Stands_de_Vinitaly_2011.jpg/1280px-Stands_de_Vinitaly_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1800,
-     "credit": "Bruno Cordioli from Milano, Italy",
+     "h": 900,
+     "credit": "TuscanyEvents",
      "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Vinitaly_2011_(5611641786).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Stands_de_Vinitaly_2011.jpg"
     }
    ],
    "ics": "events/ics/vinitaly.ics"
@@ -2228,20 +2457,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Panneau_Vinexpo_Bordeaux_2007.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Visiteurs_Vinexpo_Bordeaux_2007.jpg/1280px-Visiteurs_Vinexpo_Bordeaux_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 800,
-     "credit": "VinoFamily",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Visiteurs_Vinexpo_Bordeaux_2007.jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Entr%C3%A9e_Vinexpo_Bordeaux_2007.jpg/1280px-Entr%C3%A9e_Vinexpo_Bordeaux_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 800,
      "credit": "VinoFamily",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_Vinexpo_Bordeaux_2007.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Visiteurs_Vinexpo_Bordeaux_2007.jpg/1280px-Visiteurs_Vinexpo_Bordeaux_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "VinoFamily",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Visiteurs_Vinexpo_Bordeaux_2007.jpg"
     },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Foule_au_Vinexpo_Bordeaux_2007.jpg/1280px-Foule_au_Vinexpo_Bordeaux_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2252,12 +2481,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Foule_au_Vinexpo_Bordeaux_2007.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Stands_au_Vinexpo_Bordeaux_2007.jpg/1280px-Stands_au_Vinexpo_Bordeaux_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Conf%C3%A9rence_au_Vinexpo_Bordeaux_2007.jpg/1280px-Conf%C3%A9rence_au_Vinexpo_Bordeaux_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 875,
+     "h": 800,
      "credit": "VinoFamily",
      "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Stands_au_Vinexpo_Bordeaux_2007.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_au_Vinexpo_Bordeaux_2007.jpg"
     }
    ],
    "ics": "events/ics/wine-paris.ics"
@@ -2310,20 +2539,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vente_Hospices_Beaune_2013_29.JPG"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vente_Hospices_Beaune_2013_27.JPG/1280px-Vente_Hospices_Beaune_2013_27.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Vente_Hospices_Beaune_2013_33.JPG/1280px-Vente_Hospices_Beaune_2013_33.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "Arnaud 25",
      "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Vente_Hospices_Beaune_2013_27.JPG"
+     "page": "https://commons.wikimedia.org/wiki/File:Vente_Hospices_Beaune_2013_33.JPG"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Vente_Hospices_Beaune_2013_35.JPG/1280px-Vente_Hospices_Beaune_2013_35.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vente_Hospices_Beaune_2013_14.JPG/1280px-Vente_Hospices_Beaune_2013_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "Arnaud 25",
      "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Vente_Hospices_Beaune_2013_35.JPG"
+     "page": "https://commons.wikimedia.org/wiki/File:Vente_Hospices_Beaune_2013_14.JPG"
     },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Vente_Hospices_Beaune_2013_08.JPG/1280px-Vente_Hospices_Beaune_2013_08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2370,7 +2599,48 @@
     "Bento Gonçalves vinícola"
    ],
    "photo_caption": "Vale dos Vinhedos, around the fair’s venue",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Valedosvinhedos1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 937,
+     "credit": "Adelano Lázaro",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Valedosvinhedos1.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Vale_dos_Vinhedos_RS_%287842467506%29.jpg/1280px-Vale_dos_Vinhedos_RS_%287842467506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 795,
+     "credit": "Ana Raquel S. Hernandes from Sao Paulo, Brazil",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vale_dos_Vinhedos_RS_(7842467506).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vale_dos_Vinhedos_RS_%287842445314%29.jpg/1280px-Vale_dos_Vinhedos_RS_%287842445314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1812,
+     "credit": "Ana Raquel S. Hernandes from Sao Paulo, Brazil",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vale_dos_Vinhedos_RS_(7842445314).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vale_dos_Vinhedos_RS_%287842450746%29.jpg/1280px-Vale_dos_Vinhedos_RS_%287842450746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1812,
+     "credit": "Ana Raquel S. Hernandes from Sao Paulo, Brazil",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vale_dos_Vinhedos_RS_(7842450746).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Vale_dos_Vinhedos_RS_%287842475324%29.jpg/1280px-Vale_dos_Vinhedos_RS_%287842475324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 795,
+     "credit": "Ana Raquel S. Hernandes from Sao Paulo, Brazil",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vale_dos_Vinhedos_RS_(7842475324).jpg"
+    }
+   ],
    "ics": "events/ics/wine-south-america.ics"
   },
   {
@@ -3011,20 +3281,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:70_eme_Festival_du_film_Cannes.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/SeanPenn%28CannesRedCarpet%29-.jpg/1280px-SeanPenn%28CannesRedCarpet%29-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1562,
-     "credit": "Created by Rita Molnár",
-     "license": "CC BY-SA 2.5",
-     "page": "https://commons.wikimedia.org/wiki/File:SeanPenn(CannesRedCarpet)-.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mahlagha_Jaberi_at_the_Cannes_-_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mahlagha_Jaberi_-_Cannes_2023.jpg/1280px-Mahlagha_Jaberi_-_Cannes_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 1500,
      "credit": "Loïc Venance",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Mahlagha_Jaberi_at_the_Cannes_-_2023.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Mahlagha_Jaberi_-_Cannes_2023.jpg"
     },
     {
      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Melicka_Jamshidabadi_Cannes_Festival.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -3033,6 +3295,14 @@
      "credit": "Ashley Andersons",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Melicka_Jamshidabadi_Cannes_Festival.png"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mahlagha_Jaberi_at_the_Cannes_-_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1500,
+     "credit": "Loïc Venance",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Mahlagha_Jaberi_at_the_Cannes_-_2023.jpg"
     },
     {
      "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cannes_68.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -3075,15 +3345,31 @@
    "wiki": "en:Venice Film Festival",
    "photos": [
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mostra_Internazionale_d%E2%80%99Arte_Cinematografica_%28Venezia%29_%284979198162%29.jpg/1280px-Mostra_Internazionale_d%E2%80%99Arte_Cinematografica_%28Venezia%29_%284979198162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Todd_Philips_Venezia_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 800,
-     "credit": "dalbera from Paris, France",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Mostra_Internazionale_d%E2%80%99Arte_Cinematografica_(Venezia)_(4979198162).jpg"
+     "h": 1837,
+     "credit": "Bart ryker",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Todd_Philips_Venezia_2019.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Festival_di_Venezia_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mostra_di_Venezia_al_Palazzo_Ducale_1947.jpg/1280px-Mostra_di_Venezia_al_Palazzo_Ducale_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 848,
+     "credit": "The original uploader was Pakdooik at Italian Wikipedia.",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Mostra_di_Venezia_al_Palazzo_Ducale_1947.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/George_clooney_and_photographers_on_the_red_carpet_in_Venice_Film_Festival_-34.jpg/1280px-George_clooney_and_photographers_on_the_red_carpet_in_Venice_Film_Festival_-34.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "LucaFazPhoto",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:George_clooney_and_photographers_on_the_red_carpet_in_Venice_Film_Festival_-34.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Festival_di_Venezia_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 1600,
      "credit": "Bart ryker",
@@ -3091,28 +3377,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Festival_di_Venezia_2018.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/66%C3%A8me_Festival_de_Venise_%28Mostra%29_Palais_du_Cinema.jpg/1280px-66%C3%A8me_Festival_de_Venise_%28Mostra%29_Palais_du_Cinema.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aldo_Moro%2C_Pier_Paolo_Pasolini_-_Venezia_1964.jpg/1280px-Aldo_Moro%2C_Pier_Paolo_Pasolini_-_Venezia_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 797,
-     "credit": "nicolas genin from Paris, France",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:66%C3%A8me_Festival_de_Venise_(Mostra)_Palais_du_Cinema.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Arsalan_Amiri_in_the_Venice_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 1200,
-     "credit": "Ivana Ziello",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Arsalan_Amiri_in_the_Venice_International_Film_Festival.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Angelo_Bozzolini_alla_Mostra_del_Cinema_di_Venezia_%28cropped%29.jpg/1280px-Angelo_Bozzolini_alla_Mostra_del_Cinema_di_Venezia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1528,
-     "credit": "Gi4n3zza",
-     "license": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Angelo_Bozzolini_alla_Mostra_del_Cinema_di_Venezia_(cropped).jpg"
+     "h": 870,
+     "credit": "Unknown authorUnknown author",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Aldo_Moro,_Pier_Paolo_Pasolini_-_Venezia_1964.jpg"
     }
    ],
    "ics": "events/ics/venice.ics"
@@ -3178,12 +3448,12 @@
      "page": "https://commons.wikimedia.org/wiki/File:Berlinale_2021.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Journalists_during_the_Berlin_Film_Festival_in_2008.jpg/1280px-Journalists_during_the_Berlin_Film_Festival_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Er%C3%B6ffnung_des_Berlinale_Summer_Special_auf_der_Museumsinsel_am_9_Juni_2021_E.jpg/1280px-Er%C3%B6ffnung_des_Berlinale_Summer_Special_auf_der_Museumsinsel_am_9_Juni_2021_E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 805,
-     "credit": "Arnold Fang",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Journalists_during_the_Berlin_Film_Festival_in_2008.jpg"
+     "h": 900,
+     "credit": "IgorCalzone1",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Er%C3%B6ffnung_des_Berlinale_Summer_Special_auf_der_Museumsinsel_am_9_Juni_2021_E.jpg"
     }
    ],
    "ics": "events/ics/berlinale.ics"
@@ -3219,44 +3489,44 @@
    "commons": "\"Academy Awards\" red carpet",
    "photos": [
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Red_carpet_%282086731832%29_%282%29.jpg/1280px-Red_carpet_%282086731832%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Superpower_%282023%29-60523_%28cropped%29.jpg/1280px-Superpower_%282023%29-60523_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 795,
-     "credit": "Alan Light",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Red_carpet_(2086731832)_(2).jpg"
+     "h": 1717,
+     "credit": "Harald Krichel",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Superpower_(2023)-60523_(cropped).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Red_carpet_Arrivals_%282071468109%29.jpg/1280px-Red_carpet_Arrivals_%282071468109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ryan_Coogler_-_Sinners_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 800,
-     "credit": "Alan Light",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Red_carpet_Arrivals_(2071468109).jpg"
+     "h": 1600,
+     "credit": "Kevin Paul",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ryan_Coogler_-_Sinners_2025_(cropped).jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Red_carpet%2C_Oscars_%282072260242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Michael_B_Jordan_-_Sinners_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 1800,
-     "credit": "Alan Light",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Red_carpet,_Oscars_(2072260242).jpg"
+     "h": 1600,
+     "credit": "Kevin Paul",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Michael_B_Jordan_-_Sinners_(cropped).jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Vincent_Price_on_the_red_carpet_at_the_1989_Academy_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Dolby_Theatre_Oscars_Los_Angeles_USA_Mar23_IMG_8321.jpg/1280px-Dolby_Theatre_Oscars_Los_Angeles_USA_Mar23_IMG_8321.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1730,
-     "credit": "Alan Light",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Vincent_Price_on_the_red_carpet_at_the_1989_Academy_Awards.jpg"
+     "h": 543,
+     "credit": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but p",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dolby_Theatre_Oscars_Los_Angeles_USA_Mar23_IMG_8321.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ann_Archer_%28252960395%29_%28red_carpet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/DSC_7227_%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%B8%D0%BD%D0%BE.jpg/1280px-DSC_7227_%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%B8%D0%BD%D0%BE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1287,
-     "credit": "Alan Light",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ann_Archer_(252960395)_(red_carpet).jpg"
+     "h": 801,
+     "credit": "Amm789",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:DSC_7227_%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%B8%D0%BD%D0%BE.jpg"
     }
    ],
    "ics": "events/ics/oscars.ics"
@@ -3385,20 +3655,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:OutdoorNosferatu.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_%2822407893045%29.jpg/1280px-Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_%2822407893045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 800,
-     "credit": "Secretaria Especial da Cultura do Ministério da Cidadania",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_(22407893045).jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_%2822418645961%29.jpg/1280px-Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_%2822418645961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 800,
      "credit": "Secretaria Especial da Cultura do Ministério da Cidadania",
      "license": "CC BY 2.0",
      "page": "https://commons.wikimedia.org/wiki/File:Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_(22418645961).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_%2822221029188%29.jpg/1280px-Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_%2822221029188%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Secretaria Especial da Cultura do Ministério da Cidadania",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Abertura_da_39%C2%AA_Mostra_Internacional_de_Cinema_de_S%C3%A3o_Paulo_(22221029188).jpg"
     }
    ],
    "ics": "events/ics/mostra-sp.ics"
@@ -3505,20 +3775,20 @@
    "commons": "CCXP São Paulo",
    "photos": [
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/P%C3%BAblico_antes_da_abertura_da_CCXP%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%282%29.jpg/1280px-P%C3%BAblico_antes_da_abertura_da_CCXP%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 900,
-     "credit": "Fronteira",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:P%C3%BAblico_antes_da_abertura_da_CCXP,_S%C3%A3o_Paulo,_dezembro_de_2024_(2).jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/P%C3%BAblico_antes_da_abertura_da_CCXP%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%281%29.jpg/1280px-P%C3%BAblico_antes_da_abertura_da_CCXP%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "Fronteira",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:P%C3%BAblico_antes_da_abertura_da_CCXP,_S%C3%A3o_Paulo,_dezembro_de_2024_(1).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/P%C3%BAblico_antes_da_abertura_da_CCXP%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%282%29.jpg/1280px-P%C3%BAblico_antes_da_abertura_da_CCXP%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Fronteira",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:P%C3%BAblico_antes_da_abertura_da_CCXP,_S%C3%A3o_Paulo,_dezembro_de_2024_(2).jpg"
     },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Primeiro_dia_da_CCXP_2024_%28quinta%29%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%2838%29.jpg/1280px-Primeiro_dia_da_CCXP_2024_%28quinta%29%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%2838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3529,20 +3799,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Primeiro_dia_da_CCXP_2024_(quinta),_S%C3%A3o_Paulo,_dezembro_de_2024_(38).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Segundo_dia_da_CCXP_2024%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024.jpg/1280px-Segundo_dia_da_CCXP_2024%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 900,
-     "credit": "Fronteira",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Segundo_dia_da_CCXP_2024,_S%C3%A3o_Paulo,_dezembro_de_2024.jpg"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Edgar_Vivar_na_CCXP_2024%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%287%29.jpg/1280px-Edgar_Vivar_na_CCXP_2024%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "Fronteira",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Edgar_Vivar_na_CCXP_2024,_S%C3%A3o_Paulo,_dezembro_de_2024_(7).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Edgar_Vivar_na_CCXP_2024%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%284%29.jpg/1280px-Edgar_Vivar_na_CCXP_2024%2C_S%C3%A3o_Paulo%2C_dezembro_de_2024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Fronteira",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Edgar_Vivar_na_CCXP_2024,_S%C3%A3o_Paulo,_dezembro_de_2024_(4).jpg"
     }
    ],
    "ics": "events/ics/ccxp.ics"
