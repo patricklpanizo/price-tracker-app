@@ -553,7 +553,8 @@
     "Main Street bike show"
    ],
    "url": "https://www.sturgismotorcyclerally.com",
-   "wiki": "en:Sturgis Motorcycle Rally"
+   "wiki": "en:Sturgis Motorcycle Rally",
+   "photo_skip": "Ice-T_performing_live_at_the_Buffalo_Chip_in_Sturgis,_SD_2022_[278]"
   },
   {
    "id": "daytona-bike-week",
@@ -610,7 +611,14 @@
     "Surf & art"
    ],
    "url": "https://www.wheels-and-waves.com",
-   "wiki": "en:Wheels and Waves"
+   "wiki": "en:Wheels and Waves",
+   "commons": [
+    "\"Wheels and Waves\"",
+    "\"Wheels & Waves\" Biarritz",
+    "Biarritz \"Côte des Basques\""
+   ],
+   "photo_skip": "Viking|Menu|DPLA",
+   "photo_caption": "Biarritz, home of the festival"
   },
   {
    "id": "dgr",
@@ -732,7 +740,13 @@
    ],
    "url": "https://www.islayfestival.com",
    "wiki": "en:Fèis Ìle",
-   "commons": "\"Feis Ile\" OR \"Fèis Ìle\""
+   "commons": [
+    "\"Feis Ile\" OR \"Fèis Ìle\"",
+    "Laphroaig distillery",
+    "Lagavulin distillery",
+    "Ardbeg distillery"
+   ],
+   "photo_caption": "Islay distilleries, each hosting an open day"
   },
   {
    "id": "spirit-of-speyside",
@@ -762,7 +776,13 @@
    ],
    "url": "https://www.spiritofspeyside.com",
    "wiki": "en:Speyside single malts",
-   "commons": "\"Spirit of Speyside\""
+   "commons": [
+    "Speyside whisky distillery",
+    "Glenfiddich distillery",
+    "Dufftown distillery"
+   ],
+   "photo_skip": "Station|Railway|train|geograph.org.uk_-_2571767",
+   "photo_caption": "Speyside distilleries that open their doors for the festival"
   },
   {
    "id": "whisky-live-paris",
@@ -790,7 +810,10 @@
     "Spirits & cocktails area"
    ],
    "url": "https://www.whiskylive.paris",
-   "wiki": "en:Whisky Live"
+   "wiki": "en:Whisky Live",
+   "commons": [
+    "\"Whisky Live\""
+   ]
   },
   {
    "id": "whisky-show-london",
@@ -908,7 +931,13 @@
    ],
    "url": "https://www.habanos.com",
    "wiki": "en:Habanos S.A.",
-   "commons": "\"Festival del Habano\""
+   "commons": [
+    "\"Festival del Habano\"",
+    "Partagás cigar factory Havana",
+    "Havana cigar rolling",
+    "Vuelta Abajo tobacco"
+   ],
+   "photo_caption": "Havana cigars and the factories the festival visits"
   },
   {
    "id": "procigar",
@@ -937,7 +966,13 @@
     "Arturo Fuente's Chateau de la Fuente"
    ],
    "url": "https://www.procigar.org",
-   "wiki": "en:Dominican Republic cigar"
+   "wiki": "en:Dominican Republic cigar",
+   "commons": [
+    "ProCigar",
+    "Dominican cigar factory",
+    "Santiago de los Caballeros tobacco"
+   ],
+   "photo_caption": "Dominican cigar country, where the festival tours the factories"
   },
   {
    "id": "puro-sabor",
@@ -1143,7 +1178,12 @@
    ],
    "url": "https://www.winesa.com.br",
    "wiki": "en:Bento Gonçalves",
-   "commons": "\"Wine South America\""
+   "commons": [
+    "\"Wine South America\"",
+    "\"Vale dos Vinhedos\"",
+    "Bento Gonçalves vinícola"
+   ],
+   "photo_caption": "Vale dos Vinhedos, around the fair’s venue"
   },
   {
    "id": "festa-da-uva",
@@ -1351,7 +1391,8 @@
     "Porto in winter"
    ],
    "url": "https://www.fantasporto.com",
-   "wiki": "en:Fantasporto"
+   "wiki": "en:Fantasporto",
+   "photo_skip": "Judy_Ann|Senate|Portugal_%28|Portugal_\\("
   },
   {
    "id": "hhn",

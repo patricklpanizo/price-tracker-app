@@ -1136,7 +1136,7 @@
       cd ? h("span", { class: "wev-count" + (cd === "Happening now" ? " live" : "") }, cd) : null,
       h("div", { class: "wev-place" }, `${flagOf(e.cc)} ${e.city}`));
     const credit = photos.length ? h("p", { class: "wev-credit" }) : null;
-    const setCredit = i => { const p = photos[i]; if (credit && p) credit.replaceChildren("📷 ", h("a", { href: p.page, target: "_blank", rel: "noopener" }, `${p.credit} · ${p.license}`), " · Wikimedia Commons"); };
+    const setCredit = i => { const p = photos[i]; if (credit && p) credit.replaceChildren("📷 ", ...(e.photo_caption ? [e.photo_caption, " · "] : []), h("a", { href: p.page, target: "_blank", rel: "noopener" }, `${p.credit} · ${p.license}`), " · Wikimedia Commons"); };
     setCredit(0);
     media._setCredit = setCredit;
     const statusTag = status === "confirmed" ? h("span", { class: "wev-status ok" }, "✓ Confirmed")

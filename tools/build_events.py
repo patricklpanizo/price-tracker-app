@@ -105,16 +105,18 @@ def article_photos(wiki: str) -> list[dict]:
 
 def find_photos(ev: dict) -> list[dict]:
     found, seen = [], set()
-    queries = [ev.get("commons") or f'"{ev["name"]}"']
+    c = ev.get("commons") or f'"{ev["name"]}"'
+    queries = c if isinstance(c, list) else [c]
+    skip = re.compile(ev["photo_skip"], re.I) if ev.get("photo_skip") else None
     for getter, arg in [(commons_search, q) for q in queries] + ([(article_photos, ev["wiki"])] if ev.get("wiki") else []):
         try:
             for p in getter(arg):
-                if p["page"] not in seen:
+                if p["page"] not in seen and not (skip and skip.search(p["page"])):
                     seen.add(p["page"])
                     found.append(p)
         except Exception as e:  # keep going; old photos are kept by the caller
             print(f"  {ev['id']}: {getter.__name__} failed: {e}")
-            raise
+            raise  # all-or-nothing, so a throttled run never replaces good photos with fewer
         if len(found) >= MAX_PHOTOS:
             break
     return found[:MAX_PHOTOS]
@@ -192,6 +194,8 @@ def main(fetch_photos: bool = True) -> None:
             assert c in CATEGORY, f"{ev['id']}: unknown category {c}"
         span(ev["next"])  # validates dates
         photos = old.get(ev["id"], [])
+        if ev.get("photo_skip"):
+            photos = [p for p in photos if not re.search(ev["photo_skip"], p["page"], re.I)]
         if fetch_photos:
             try:
                 photos = find_photos(ev) or photos
