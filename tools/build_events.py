@@ -13,6 +13,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
@@ -31,17 +32,30 @@ CATEGORY = {"classic": "Classic cars", "new": "New cars", "moto": "Motorcycles",
 
 # ── Wikimedia ───────────────────────────────────────────────
 
+_last = [0.0]
+PAUSE = 1.5  # seconds between requests: Wikimedia throttles bursts
+
+
 def get(url: str, params: dict) -> dict:
-    q = url + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": "2"})
-    req = urllib.request.Request(q, headers={"User-Agent": UA})
-    for attempt in range(3):
+    q = url + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": "2", "maxlag": 5})
+    req = urllib.request.Request(q, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
+    for attempt in range(6):
+        wait = _last[0] + PAUSE - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _last[0] = time.monotonic()
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
-        except Exception:
-            if attempt == 2:
+        except urllib.error.HTTPError as e:
+            if attempt == 5 or e.code not in (429, 500, 502, 503, 504):
                 raise
-            time.sleep(2 * (attempt + 1))
+            retry = e.headers.get("Retry-After")
+            time.sleep(min(int(retry) if retry and retry.isdigit() else 15 * (attempt + 1), 90))
+        except OSError:
+            if attempt == 5:
+                raise
+            time.sleep(5 * (attempt + 1))
     return {}
 
 
