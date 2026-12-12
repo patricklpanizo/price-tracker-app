@@ -765,7 +765,7 @@
           h("div", { class: "value " + pnlClass(t.vs_invested) }, sbrl(t.vs_invested)),
           h("div", { class: "note" }, `on ${brl(t.invested_priced)}` + (t.vs_invested_partial ? " · payouts not counted" : "")))),
       unpriced.length ? h("p", { class: "muted small" },
-        `${unpriced.map(b => b.code).join(", ")}: no market price from ANBIMA; your broker shows ${brl(t.unpriced_broker_value)}.`) : null);
+        `${unpriced.map(b => b.code).join(", ")}: not valued at market (see below); your broker shows ${brl(t.unpriced_broker_value)}.`) : null);
   }
 
   /* market vs your rate per bond: diverging bars from zero, blue = gain, red = loss, every bar labelled */
@@ -859,8 +859,11 @@
       if (b.vs_curve != null) row("Market vs your rate", `${sbrl(b.vs_curve)} (${spct((b.vs_curve / b.curve) * 100)})`, "", pnlClass(b.vs_curve));
       if (b.vs_invested != null) row("Result vs invested", `${sbrl(b.vs_invested)} (${spct((b.vs_invested / b.invested) * 100)})`,
         b.vs_invested_partial ? "payouts already received not counted" : b.received ? `incl. ${brl(b.received)} received` : "", pnlClass(b.vs_invested));
-    } else if (b.broker_value != null) {
-      row("Broker's balance", brl(b.broker_value), b.broker_date ? `on ${brDate(b.broker_date)}` : "");
+    } else {
+      if (b.broker_value != null) row("Broker's balance", brl(b.broker_value), b.broker_date ? `on ${brDate(b.broker_date)}` : "");
+      if (b.pu != null) row("ANBIMA's last price", `PU ${brl2Fmt.format(b.pu)}`,
+        [b.pct_par != null ? `${num(b.pct_par, 1)}% of par` : null, b.date ? brDate(b.date) : null, b.rate_mkt == null ? "no rate published" : null]
+          .filter(Boolean).join(" · "));
     }
     const mkt = b.rate_mkt, mine = b.rate_buy;
     const rateLine = b.priced && mkt != null ? h("div", { class: "rates" },
@@ -883,7 +886,7 @@
         h("div", { class: "bond-tags" },
           b.index ? h("span", { class: "tag" }, b.index) : null,
           b.maturity ? h("span", { class: "tag ghost" }, "until " + b.maturity.slice(-4)) : null,
-          !b.priced ? h("span", { class: "tag warn" }, "no market price") : null)),
+          !b.priced ? h("span", { class: "tag warn" }, b.pu != null ? "quantity needed" : "no market price") : null)),
       rateLine,
       h("div", { class: "kvs" }, ...rows),
       facts ? h("p", { class: "muted small" }, facts) : null,
