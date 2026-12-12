@@ -481,11 +481,16 @@ dialog input[type="date"], dialog input[type="time"] { -webkit-appearance: none;
 .chip-btn:active { transform: scale(0.96); }
 
 /* ── tracker switch (Flights / Debentures) ───────────────── */
-.modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; margin: 2px 0 12px; border-radius: 999px;
+.modes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 4px; margin: 2px 0 12px; border-radius: 999px;
   background: var(--glass); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
   border: 1px solid var(--border); box-shadow: var(--glass-edge), var(--shadow); }
 .modes button { border: 0; background: transparent; border-radius: 999px; min-height: 38px; cursor: pointer; font-weight: 700;
-  font-size: 14px; color: var(--ink-2); display: flex; align-items: center; justify-content: center; gap: 6px; }
+  font-size: 13px; color: var(--ink-2); display: flex; align-items: center; justify-content: center; gap: 5px; padding: 0 4px; white-space: nowrap; }
+@media (max-width: 400px) {
+  .modes { border-radius: 20px; }
+  .modes button { flex-direction: column; gap: 0; min-height: 46px; border-radius: 16px; font-size: 11.5px; }
+  .modes button span { font-size: 17px; line-height: 1.1; }
+}
 .modes button[aria-pressed="true"] { background: var(--grad); color: #fff; box-shadow: 0 4px 12px var(--glow-1); }
 
 /* ── debentures ──────────────────────────────────────────── */
@@ -671,3 +676,71 @@ dialog input[type="date"], dialog input[type="time"] { -webkit-appearance: none;
 .wev-actions .btn.primary { background: var(--cg); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18); flex-basis: 100%; }
 .wev-empty { text-align: center; }
 .wev-empty-icon { font-size: 48px; margin: 4px 0; }
+
+/* ── F-100 watch ─────────────────────────────────────────── */
+.theme-garage {
+  --grad: linear-gradient(135deg, #e03131 0%, #f76707 40%, #f59f00 62%, #1098ad 100%);
+  --tint: rgba(247, 103, 7, 0.1); --glow-1: rgba(240, 62, 62, 0.3); --glow-2: rgba(16, 152, 173, 0.25);
+}
+.car-hero { position: relative; overflow: hidden; color: #fff; border: 1px solid rgba(255, 255, 255, 0.45);
+  background: radial-gradient(120% 90% at 100% 0%, rgba(255, 255, 255, 0.35), transparent 55%), var(--grad);
+  box-shadow: 0 14px 34px var(--glow-1), inset 0 1px 1px rgba(255, 255, 255, 0.6); }
+.car-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.38) 50%, transparent 65%);
+  transform: translateX(-120%); animation: car-shine 5s ease-in-out 0.6s infinite; }
+@keyframes car-shine { 0%, 55% { transform: translateX(-120%); } 85%, 100% { transform: translateX(120%); } }
+.car-hero .hero-label { color: rgba(255, 255, 255, 0.92); text-transform: uppercase; letter-spacing: 0.06em; font-size: 12px; font-weight: 800; }
+.car-hero-art { position: absolute; right: -6px; bottom: -14px; font-size: 92px; opacity: 0.9; transform: scaleX(-1) rotate(-6deg);
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.25)); }
+.car-hero-num { font-size: 52px; font-weight: 900; margin: 2px 0 0; line-height: 1; text-shadow: 0 3px 12px rgba(0, 0, 0, 0.22); }
+.car-hero-num span { font-size: 17px; font-weight: 800; text-shadow: none; }
+.car-hero-sub { margin: 8px 0 10px; font-weight: 600; font-size: 14px; color: rgba(255, 255, 255, 0.95); max-width: 78%; }
+.car-hero-pills { display: flex; flex-wrap: wrap; gap: 6px; max-width: 80%; }
+.car-pill { font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.24);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.car-seg { display: grid; grid-template-columns: 1fr 1fr; width: 100%; margin: 4px 0 6px; border-radius: 14px; }
+.car-seg button { padding: 9px 6px; border-radius: 11px; }
+.car-seg button[aria-pressed="true"] { background: var(--grad); color: #fff; box-shadow: 0 4px 12px var(--glow-1); }
+.car-empty { text-align: center; }
+.car-empty-art { font-size: 54px; margin: 4px 0 0; }
+.car-empty h3 { margin: 4px 0 6px; }
+.car-card { padding: 0; overflow: hidden; }
+.car-card.fresh { box-shadow: 0 0 0 2px #f76707, 0 12px 30px var(--glow-1); }
+.car-photo { position: relative; display: block; aspect-ratio: 16 / 10; background: var(--grad); overflow: hidden; }
+.car-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.car-photo-fallback { position: absolute; inset: 0; display: none; place-items: center; font-size: 72px; }
+.car-photo.no-photo img { display: none; }
+.car-photo.no-photo .car-photo-fallback { display: grid; }
+.car-new { position: absolute; top: 10px; left: 10px; font-size: 12px; font-weight: 900; letter-spacing: 0.08em; color: #fff;
+  padding: 5px 11px; border-radius: 999px; background: linear-gradient(135deg, #e03131, #f76707);
+  box-shadow: 0 4px 14px rgba(224, 49, 49, 0.45); animation: car-pulse 1.8s ease-in-out infinite; }
+@keyframes car-pulse { 50% { transform: scale(1.08); } }
+.car-year { position: absolute; right: 10px; bottom: 10px; font-size: 24px; font-weight: 900; color: #fff; padding: 2px 12px;
+  border-radius: 12px; background: rgba(0, 0, 0, 0.38); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.car-body { padding: 12px 14px 14px; }
+.car-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.v8 { font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 999px; color: #fff; }
+.v8-yes { background: linear-gradient(135deg, #2b8a3e, #0ca678); }
+.v8-likely { background: linear-gradient(135deg, #f59f00, #f76707); }
+.v8-check { background: linear-gradient(135deg, #5c7cfa, #845ef7); }
+.v8-no { background: #868e96; }
+.car-src { font-size: 12px; font-weight: 700; color: var(--ink-2); padding: 3px 9px; border-radius: 999px; background: var(--tint); }
+.car-title { margin: 8px 0 2px; font-size: 17px; line-height: 1.25; }
+.car-price { margin: 0; font-size: 22px; font-weight: 900; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.car-meta { margin: 2px 0 0; font-size: 13px; color: var(--ink-2); font-weight: 600; }
+.car-why { margin: 6px 0 0; }
+.car-text { margin-top: 8px; font-size: 13px; }
+.car-text summary { cursor: pointer; font-weight: 700; color: var(--ink-2); }
+.car-text p { margin: 6px 0 0; white-space: pre-line; }
+.car-open { display: flex; justify-content: center; width: 100%; margin-top: 12px; font-size: 16px; min-height: 44px; align-items: center; text-decoration: none; }
+.car-sources h3 { margin: 4px 0 8px; font-size: 15px; }
+.car-sources h3 + ul + h3 { margin-top: 14px; }
+.car-sources ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.car-source { display: grid; grid-template-columns: 12px 1fr; gap: 10px; align-items: start; }
+.car-source a { font-weight: 800; color: var(--ink); text-decoration: none; }
+.car-source p { margin: 2px 0 0; }
+.car-source-dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; }
+.car-source-dot.ok { background: #2b8a3e; box-shadow: 0 0 0 3px rgba(43, 138, 62, 0.2); }
+.car-source-dot.bad { background: #e03131; box-shadow: 0 0 0 3px rgba(224, 49, 49, 0.2); }
+.car-source-dot.off { background: #adb5bd; }
+@media (prefers-reduced-motion: reduce) { .car-hero::after, .car-new { animation: none; } }

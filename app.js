@@ -18,7 +18,12 @@
                view: localStorage.getItem("ft.view") || "flights", showOther: false,
                mode: localStorage.getItem("ft.mode") || "flights", ntnbRange: localStorage.getItem("ft.ntnb") || "1Y",
                wevCat: localStorage.getItem("ft.wevCat") || "all",
-               wevWhere: JSON.parse(localStorage.getItem("ft.wevWhere") || '{"br":true,"abroad":true}'), wevPin: null };
+               wevWhere: JSON.parse(localStorage.getItem("ft.wevWhere") || '{"br":true,"abroad":true}'), wevPin: null,
+               carsOthers: false };
+  // a notification can open a tab directly: …/#cars, #events, #debentures, #flights
+  const hashMode = () => { const m = location.hash.slice(1); if (["flights", "debentures", "events", "cars"].includes(m)) { ui.mode = m; localStorage.setItem("ft.mode", m); } };
+  hashMode();
+  window.addEventListener("hashchange", () => { hashMode(); if (data) render(); });
   // colour theme per destination (see style.css); unknown cities take the next one in turn
   const THEMES = { SYD: "sky", BKK: "sunset", HKG: "neon" };
   const THEME_ORDER = ["sky", "sunset", "neon", "jungle", "berry", "gold", "ocean", "rose"];
@@ -176,7 +181,10 @@
       let debentures = null;  // positions + NTN-B 2040 (data/debentures.json, written each business evening)
       try { debentures = JSON.parse(await api("/contents/data/debentures.json")); }
       catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      data = { dashboard: dash, prices, btgPrices, content, tripsFile, debentures, fetchedAt: Date.now() };
+      let cars = null;  // F-100 watch (data/cars.json, written every morning)
+      try { cars = JSON.parse(await api("/contents/data/cars.json")); }
+      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
+      data = { dashboard: dash, prices, btgPrices, content, tripsFile, debentures, cars, fetchedAt: Date.now() };
       store.cache = data;
       lastFetch = Date.now();
       render();
@@ -250,6 +258,7 @@
     renderModes();
     if (ui.mode === "debentures") { renderDebentures(offlineNote); return; }
     if (ui.mode === "events") { renderWorldEvents(); return; }
+    if (ui.mode === "cars") { renderCars(offlineNote); return; }
     $("title").textContent = document.title = "Flights";
     const dash = data.dashboard;
     const updated = new Date(dash.updated_at);
@@ -706,9 +715,123 @@
     return li;
   }
 
+  /* ── F-100 watch ────────────────────────────────────────── */
+  const V8_BADGE = {
+    stated: ["V8 in the ad", "v8-yes"],
+    likely: ["Likely V8 · confirm", "v8-likely"],
+    check: ["Check the engine", "v8-check"],
+  };
+  const SRC_ICON = { webmotors: "🅦", mobiauto: "🅜", napista: "🅝", armazem: "🏚️", instagram: "📸" };
+
+  function renderCars(offlineNote) {
+    $("title").textContent = document.title = "F-100 V8";
+    $("trip-tabs").hidden = true;
+    clearTimeout(refreshTimer);
+    document.body.className = "theme-garage";
+    setBanner(offlineNote ? [offlineNote] : []);
+    const d = data.cars;
+    if (!d || !d.sources) {
+      $("updated").textContent = "";
+      renderMessage("No F-100 check yet",
+        "The watch runs every morning at about 8h. To run it now, open the repository's Actions tab and run “F-100 watch – new listings”.");
+      return;
+    }
+    const checked = new Date(d.generated_at);
+    $("updated").textContent = `Checked ${ago(checked)}`;
+    const sinceDays = d.since ? Math.floor((Date.now() - parseDay(d.since)) / 864e5) : 0;
+    const showOthers = ui.carsOthers;
+    const list = showOthers ? (d.others || []) : (d.new || []);
+    const isToday = r => r.found && r.found.slice(0, 10) === d.generated_at.slice(0, 10);
+    const groups = [];
+    for (const r of list) {
+      const day = r.found.slice(0, 10);
+      const g = groups[groups.length - 1];
+      if (g && g.day === day) g.items.push(r); else groups.push({ day, items: [r] });
+    }
+    const content = [
+      h("section", { class: "card car-hero" },
+        h("div", { class: "car-hero-art", "aria-hidden": "true" }, "🛻"),
+        h("p", { class: "hero-label" }, "Ford F-100 · V8 · all of Brazil"),
+        h("p", { class: "car-hero-num" }, String(d.today_new || 0),
+          h("span", null, d.today_new === 1 ? " new listing today" : " new listings today")),
+        h("p", { class: "car-hero-sub" },
+          `${(d.new || []).length} new V8 match${(d.new || []).length === 1 ? "" : "es"} since ${d.since ? brDate(d.since) : "the first check"}`,
+          h("br"), `${d.tracked} listings already known`),
+        h("div", { class: "car-hero-pills" },
+          ...d.sources.filter(s => s.ok).map(s => h("span", { class: "car-pill" }, `${SRC_ICON[s.name] || "•"} ${s.label} ${s.count}`)))),
+      h("div", { class: "seg car-seg", role: "group", "aria-label": "Which listings" },
+        h("button", { "aria-pressed": String(!showOthers), onclick: () => { ui.carsOthers = false; render(); } },
+          `V8 matches (${(d.new || []).length})`),
+        h("button", { "aria-pressed": String(showOthers), onclick: () => { ui.carsOthers = true; render(); } },
+          `Other new F-100s (${(d.others || []).length})`)),
+    ];
+    if (!list.length) {
+      content.push(h("section", { class: "card car-empty" },
+        h("p", { class: "car-empty-art", "aria-hidden": "true" }, showOthers ? "🔧" : "🔭"),
+        h("h3", null, showOthers ? "No other F-100s yet" : sinceDays < 1 ? "Watching starts today" : "Nothing new yet"),
+        h("p", { class: "muted" }, showOthers
+          ? "New F-100s that don't look like a V8 (a six, a four-cylinder or diesel, or 1972+ with no V8 mentioned) are kept here, in case you want to double-check."
+          : `The ${d.tracked} F-100s listed on ${d.since ? brDate(d.since) : "the first day"} are saved as ones you already know. ` +
+            "From tomorrow, every new V8 listing appears here and on your phone, with a direct link.")));
+    }
+    for (const g of groups) {
+      content.push(h("h2", { class: "section-title" }, g.day === d.generated_at.slice(0, 10) ? "Today" : dayLabel(g.day)));
+      content.push(...g.items.map(r => carCard(r, isToday(r))));
+    }
+    content.push(carSources(d));
+    content.push(h("p", { class: "footer-note" },
+      "How the V8 check works: an ad counts when it mentions a V8 (V8, 272, 292, 302, Y-block…). F-100s made in Brazil " +
+      "from 1957 to 1971 left the factory with a V8, so those are shown as “likely” — confirm the engine with the seller. " +
+      "From 1972 they came with a six or four-cylinder, so those only count when the ad mentions a V8. " +
+      "Webmotors only shows its catalogue version, not the seller's text."));
+    $("content").replaceChildren(...content);
+  }
+
+  function carCard(r, fresh) {
+    const [badge, cls] = V8_BADGE[r.v8] || ["Not a V8 match", "v8-no"];
+    const photo = r.photo ? h("img", { src: r.photo, alt: "", loading: "lazy", referrerpolicy: "no-referrer",
+      onerror: e => e.target.parentNode.classList.add("no-photo") }) : null;
+    const snippet = r.snippet && r.snippet.length > 4 ? h("details", { class: "car-text" },
+      h("summary", null, r.source === "instagram" ? "Post text" : "What the ad says"), h("p", null, r.snippet)) : null;
+    return h("article", { class: "card car-card" + (fresh ? " fresh" : "") },
+      h("a", { class: "car-photo" + (photo ? "" : " no-photo"), href: r.url, target: "_blank", rel: "noopener" },
+        photo, h("span", { class: "car-photo-fallback", "aria-hidden": "true" }, "🛻"),
+        fresh ? h("span", { class: "car-new" }, "NEW") : null,
+        r.year ? h("span", { class: "car-year" }, String(r.year)) : null),
+      h("div", { class: "car-body" },
+        h("div", { class: "car-badges" },
+          h("span", { class: "v8 " + cls }, badge),
+          h("span", { class: "car-src" }, `${SRC_ICON[r.source] || ""} ${r.source_label}`)),
+        h("h3", { class: "car-title" }, r.title),
+        h("p", { class: "car-price" }, r.price ? brl(r.price) : "Price on request"),
+        h("p", { class: "car-meta" }, [r.place, r.found ? `found ${when(new Date(r.found))}` : ""].filter(Boolean).join(" · ")),
+        h("p", { class: "car-why muted small" }, r.why),
+        snippet,
+        h("a", { class: "btn primary car-open", href: r.url, target: "_blank", rel: "noopener" }, "Open listing ↗")));
+  }
+
+  function carSources(d) {
+    const rows = d.sources.map(s => h("li", { class: "car-source" },
+      h("span", { class: "car-source-dot " + (s.ok ? "ok" : s.skipped ? "off" : "bad"), "aria-hidden": "true" }),
+      h("div", null,
+        h("a", { href: s.url, target: "_blank", rel: "noopener" }, s.label),
+        h("p", { class: "muted small" }, s.ok
+          ? `${s.count} F-100 listing${s.count === 1 ? "" : "s"} · checked ${ago(new Date(s.last_ok))}` +
+            ((s.notes || []).length ? ` · ${s.notes.join("; ")}` : "")
+          : s.name === "instagram"
+            ? `Not connected yet: ${(d.instagram_accounts || []).map(a => "@" + a).join(", ")}. Needs Meta's official API key — see the tracker's README.`
+            : `Couldn't be read: ${s.error}${s.last_ok ? ` · last good check ${ago(new Date(s.last_ok))}` : ""}`))));
+    const blocked = (d.not_read || []).map(s => h("li", { class: "car-source" },
+      h("span", { class: "car-source-dot off", "aria-hidden": "true" }),
+      h("div", null, h("a", { href: s.url, target: "_blank", rel: "noopener" }, `${s.label} ↗`), h("p", { class: "muted small" }, s.note))));
+    return h("section", { class: "card car-sources" },
+      h("h3", null, "Sources checked every morning"), h("ul", null, ...rows),
+      h("h3", null, "Check these yourself"), h("ul", null, ...blocked));
+  }
+
   /* ── debentures ─────────────────────────────────────────── */
   function renderModes() {
-    const modes = [["flights", "✈️", "Flights"], ["debentures", "📈", "Debentures"], ["events", "🌍", "Events"]];
+    const modes = [["flights", "✈️", "Flights"], ["debentures", "📈", "Debentures"], ["events", "🌍", "Events"], ["cars", "🛻", "F-100"]];
     $("modes").hidden = false;
     $("modes").replaceChildren(...modes.map(([key, icon, label]) => h("button", {
       "aria-pressed": String(ui.mode === key),

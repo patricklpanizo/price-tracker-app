@@ -1,6 +1,6 @@
 // Keeps the app itself available offline. Price data is not cached here
 // (it comes from api.github.com and is kept by the app in localStorage).
-const CACHE = "flights-v13";
+const CACHE = "flights-v14";
 const SHELL = ["./", "index.html", "style.css", "charts.js", "app.js", "manifest.webmanifest",
                "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
