@@ -52,9 +52,9 @@ def get(url: str, params: dict) -> dict:
                 return d
             # a busy server answers 200 with an "error" body (maxlag): that is not "no results"
             code = d["error"].get("code", "")
-            if attempt == 5 or code not in ("maxlag", "ratelimited", "readonly"):
+            if attempt == 5 or code not in ("maxlag", "ratelimited", "readonly", "cirrussearch-too-busy-error"):
                 raise RuntimeError(f"Wikimedia: {code} {d['error'].get('info', '')[:120]}")
-            time.sleep(5 * (attempt + 1))
+            time.sleep(8 * (attempt + 1))
         except urllib.error.HTTPError as e:
             if attempt == 5 or e.code not in (429, 500, 502, 503, 504):
                 raise
@@ -214,12 +214,13 @@ def main(fetch_photos: bool = True, only_changed: bool = False) -> None:
         if ev.get("photo_skip"):
             photos = [p for p in photos if not re.search(ev["photo_skip"], p["page"], re.I)]
         same = all(ev.get(k) == prev.get(ev["id"], {}).get(k) for k in ("commons", "wiki", "photo_skip", "name"))
-        if fetch_photos and not (only_changed and photos and same):
+        if fetch_photos and not (only_changed and photos and same and not prev[ev["id"]].get("photos_stale")):
             looked += 1
             try:
                 photos = find_photos(ev) or photos
             except Exception:
                 failures += 1
+                ev["photos_stale"] = True  # the next push run looks again
         events.append({**ev, "photos": photos, "ics": f"events/ics/{ev['id']}.ics"})
         (ICS / f"{ev['id']}.ics").write_bytes(ics(ev).encode("utf-8"))
         print(f"{ev['id']}: {len(photos)} photos")

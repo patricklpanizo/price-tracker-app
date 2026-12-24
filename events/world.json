@@ -2492,8 +2492,7 @@
    "wiki": "it:Kappa FuturFestival",
    "commons": [
     "\"Kappa Futur Festival\"",
-    "Parco Dora Torino",
-    "Parco Dora"
+    "Parco Dora Torino"
    ],
    "photo_caption": "The festival and Parco Dora, its venue"
   },
@@ -2662,9 +2661,11 @@
    "wiki": "en:Amsterdam Dance Event",
    "commons": [
     "\"Amsterdam Dance Event\"",
-    "Amsterdam Dance Event DJ"
+    "Amsterdam Dance Event DJ",
+    "Gashouder Amsterdam techno"
    ],
-   "photo_skip": "Ade-info"
+   "photo_skip": "Ade-info|MDMA|Pill|Pil_|soundsystem|AKG|Kings",
+   "photo_caption": "Club nights in Amsterdam"
   },
   {
    "id": "tomorrowland-thailand",
