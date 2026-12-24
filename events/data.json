@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:27+00:00",
+ "generated_at": "2026-12-24T17:29+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -3659,11 +3659,11 @@
    "url": "https://www.ingresse.com/so-track-boa-2027/",
    "commons": [
     "\"Só Track Boa\"",
-    "\"Vintage Culture\"",
-    "Lollapalooza Interlagos palco"
+    "\"Vintage Culture\" DJ",
+    "\"Vintage Culture\""
    ],
    "photo_skip": "vintage_culture_(of|and)|museum",
-   "photo_caption": "Interlagos racetrack on a festival day, where the 2026 edition was held",
+   "photo_caption": "Vintage Culture, the festival's creator",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg/1280px-Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3713,12 +3713,11 @@
    ],
    "url": "https://www.time-warp.de/brasil/info/",
    "commons": [
-    "\"Time Warp\" Mannheim",
-    "\"Time Warp\" DJ",
-    "Sven Väth DJ"
+    "Sven Väth DJ",
+    "Nina Kraviz"
    ],
-   "photo_caption": "Techno stars who play Time Warp",
-   "photo_skip": "Rocky|dance|Tim_Curry|horror|musical",
+   "photo_caption": "Techno stars who have played Time Warp",
+   "photo_skip": "Rocky|horror|musical|Tim_Curry",
    "photos": [],
    "ics": "events/ics/time-warp-brasil.ics"
   },
@@ -4434,7 +4433,7 @@
    ],
    "once": true,
    "photo_skip": "Clapton",
-   "photo_caption": "Königsplatz set up for concerts, and Anyma",
+   "photo_caption": "Königsplatz set up for concerts",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/K%C3%B6nigsplatz_mit_B%C3%BChne_0659.jpg/1280px-K%C3%B6nigsplatz_mit_B%C3%BChne_0659.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4534,48 +4533,51 @@
    ],
    "url": "https://ultramusicfestival.com",
    "wiki": "en:Ultra Music Festival",
-   "commons": "\"Ultra Music Festival\" Miami",
-   "photo_skip": "UMF2018",
+   "commons": [
+    "\"Ultra Music Festival\" Miami",
+    "Ultra Music Festival Bayfront Park"
+   ],
+   "photo_skip": "UMF2018|Split|Europe|Croatia",
    "photos": [
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ultra_Music_Festival_year_2000.jpg/1280px-Ultra_Music_Festival_year_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1096,
-     "credit": "FR-TaxCollector",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ultra_Music_Festival_year_2000.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ultra_Music_Festival_20110326.jpg/1280px-Ultra_Music_Festival_20110326.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 666,
-     "credit": "Averette",
-     "license": "CC BY 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ultra_Music_Festival_20110326.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ultra_Music_Festival_-2_Year_2000.jpg/1280px-Ultra_Music_Festival_-2_Year_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1094,
-     "credit": "FR-TaxCollector",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ultra_Music_Festival_-2_Year_2000.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Swedish_House_Mafia_on_Platform_During_ULTRA_Miami_2018.jpg/1280px-Swedish_House_Mafia_on_Platform_During_ULTRA_Miami_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1008,
-     "credit": "HollywoodAdam78",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Swedish_House_Mafia_on_Platform_During_ULTRA_Miami_2018.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Split%2C_Ultra_Europe_2015_%284%29.jpg/1280px-Split%2C_Ultra_Europe_2015_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ultra_Music_Festival_Miami_20090327.jpg/1280px-Ultra_Music_Festival_Miami_20090327.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
-     "credit": "Shadster",
+     "credit": "Averette",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ultra_Music_Festival_Miami_20090327.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Bayfront_Park%2C_Miami%2C_FL%2C_USA_-_2014_Ultra_Music_Festival.jpg/1280px-Bayfront_Park%2C_Miami%2C_FL%2C_USA_-_2014_Ultra_Music_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Pietro",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Bayfront_Park,_Miami,_FL,_USA_-_2014_Ultra_Music_Festival.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Panoramic_View_of_Bayfront_Park_during_the_2013_Ultra_Music_Festival_in_Miami%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 795,
+     "credit": "Robert Giordano",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Bayfront_Park_during_the_2013_Ultra_Music_Festival_in_Miami,_Florida.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bayfront_Park%2C_Miami%2C_FL%2C_USA_-_2014_Ultra_Music_Festival_-_tilt_adjusted.jpg/1280px-Bayfront_Park%2C_Miami%2C_FL%2C_USA_-_2014_Ultra_Music_Festival_-_tilt_adjusted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1537,
+     "credit": "Pietro",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Bayfront_Park,_Miami,_FL,_USA_-_2014_Ultra_Music_Festival_-_tilt_adjusted.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Hardwell_Ultra_Miami_2022_-_Rebels_Never_Die.jpg/1280px-Hardwell_Ultra_Miami_2022_-_Rebels_Never_Die.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 730,
+     "credit": "Ss279",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Split,_Ultra_Europe_2015_(4).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Hardwell_Ultra_Miami_2022_-_Rebels_Never_Die.jpg"
     }
    ],
    "ics": "events/ics/ultra-miami.ics"
@@ -4995,8 +4997,9 @@
    "url": "https://www.kappafuturfestival.it/en",
    "wiki": "it:Kappa FuturFestival",
    "commons": [
-    "Kappa Futur Festival",
-    "Parco Dora Torino"
+    "\"Kappa Futur Festival\"",
+    "Parco Dora Torino",
+    "Parco Dora"
    ],
    "photo_caption": "The festival and Parco Dora, its venue",
    "photos": [
@@ -5269,7 +5272,8 @@
    "url": "https://creamfields.com",
    "wiki": "en:Creamfields",
    "commons": [
-    "Creamfields 2",
+    "Creamfields Daresbury",
+    "Creamfields 2010",
     "Creamfields festival"
    ],
    "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania",
@@ -5305,17 +5309,50 @@
    "url": "https://www.amsterdam-dance-event.nl",
    "wiki": "en:Amsterdam Dance Event",
    "commons": [
-    "Amsterdam Dance Event",
-    "\"ADE\" Amsterdam DJ"
+    "\"Amsterdam Dance Event\"",
+    "Amsterdam Dance Event DJ"
    ],
+   "photo_skip": "Ade-info",
    "photos": [
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ade-info-2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Jack_O%27Kings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 900,
-     "credit": "Paul2",
+     "h": 1198,
+     "credit": "CallistoGB",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ade-info-2016.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Jack_O%27Kings.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/DJ_AKG_with_Laurent_Garnier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1200,
+     "credit": "Djakg",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:DJ_AKG_with_Laurent_Garnier.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Frenchcore_soundsystem.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1695,
+     "credit": "Hardcontributor",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Frenchcore_soundsystem.png"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Yellow_ADE_Pill_warning_-_MDMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1698,
+     "credit": "Unity",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Yellow_ADE_Pill_warning_-_MDMA.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Gele_ADE_XTV_Pil_waarschuwing_MDMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1698,
+     "credit": "Unity",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Gele_ADE_XTV_Pil_waarschuwing_MDMA.jpg"
     }
    ],
    "ics": "events/ics/ade.ics"
