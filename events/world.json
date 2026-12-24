@@ -2046,11 +2046,11 @@
    ],
    "url": "https://dayzerofestival.com",
    "commons": [
-    "Damian Lazarus",
     "Tulum ruins",
-    "Tulum jungle"
+    "Tulum beach"
    ],
-   "photo_caption": "Tulum and its Mayan surroundings"
+   "photo_caption": "Tulum and its Mayan surroundings",
+   "photo_skip": "Altar_Bells|Benediction|Walters"
   },
   {
    "id": "circoloco-nyd",
@@ -2629,7 +2629,7 @@
     "Creamfields 2010",
     "Creamfields festival"
    ],
-   "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania"
+   "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania|Farm_track|Bob_Rifo|Luisnieva"
   },
   {
    "id": "ade",
@@ -2664,7 +2664,7 @@
     "Amsterdam Dance Event DJ",
     "Gashouder Amsterdam techno"
    ],
-   "photo_skip": "Ade-info|MDMA|Pill|Pil_|soundsystem|AKG|Kings",
+   "photo_skip": "Ade-info|MDMA|Pill|Pil_|soundsystem|AKG|Kings|Herman_Olvik|Big_Day_Out",
    "photo_caption": "Club nights in Amsterdam"
   },
   {
