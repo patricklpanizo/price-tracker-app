@@ -1714,7 +1714,13 @@
    ],
    "url": "https://brasil.tomorrowland.com",
    "wiki": "en:Tomorrowland (festival)",
-   "commons": "\"Tomorrowland\" Brasil Itu"
+   "commons": [
+    "\"Tomorrowland Brasil\"",
+    "\"Tomorrowland Brazil\"",
+    "Tomorrowland mainstage"
+   ],
+   "photo_skip": "palco_principal|Disney|Space_Mountain|Anaheim|Magic_Kingdom|Shanghai",
+   "photo_caption": "Tomorrowland (some photos are from the original festival in Belgium)"
   },
   {
    "id": "so-track-boa",
@@ -1746,8 +1752,11 @@
    "url": "https://www.ingresse.com/so-track-boa-2027/",
    "commons": [
     "\"Só Track Boa\"",
-    "\"Vintage Culture\" DJ"
-   ]
+    "\"Vintage Culture\"",
+    "Lollapalooza Interlagos palco"
+   ],
+   "photo_skip": "vintage_culture_(of|and)|museum",
+   "photo_caption": "Interlagos racetrack on a festival day, where the 2026 edition was held"
   },
   {
    "id": "time-warp-brasil",
@@ -1777,8 +1786,12 @@
     "Signature light design"
    ],
    "url": "https://www.time-warp.de/brasil/info/",
-   "commons": "\"Time Warp\" techno",
-   "photo_caption": "Time Warp, the original festival in Germany",
+   "commons": [
+    "\"Time Warp\" Mannheim",
+    "\"Time Warp\" DJ",
+    "Sven Väth DJ"
+   ],
+   "photo_caption": "Techno stars who play Time Warp",
    "photo_skip": "Rocky|dance|Tim_Curry|horror|musical"
   },
   {
@@ -1839,7 +1852,8 @@
    ],
    "url": "https://universoparalello.org",
    "wiki": "pt:Universo Paralello",
-   "commons": "\"Universo Paralello\""
+   "commons": "\"Universo Paralello\"",
+   "photo_skip": "Yogibogey|Spec_Live"
   },
   {
    "id": "warung-day",
@@ -1869,8 +1883,8 @@
    ],
    "url": "https://warungdayfestival.com.br",
    "commons": [
-    "\"Warung Day Festival\"",
-    "\"Pedreira Paulo Leminski\""
+    "Pedreira Paulo Leminski",
+    "Ópera de Arame Curitiba"
    ],
    "photo_caption": "Pedreira Paulo Leminski, the festival's venue"
   },
@@ -1931,7 +1945,11 @@
     "Sunset to sunrise"
    ],
    "url": "https://zamnafestival.com/events",
-   "commons": "\"Zamna\" festival Tulum"
+   "commons": [
+    "Zamna Tulum",
+    "Laroc Club"
+   ],
+   "photo_caption": "Laroc Club, where the last editions took place"
   },
   {
    "id": "day-zero-brasil",
@@ -1994,7 +2012,12 @@
     "Jungle all-nighters"
    ],
    "url": "https://zamnafestival.com/events",
-   "commons": "\"Zamna\" festival Tulum"
+   "commons": [
+    "Zamna Tulum",
+    "Tulum cenote",
+    "Tulum beach"
+   ],
+   "photo_caption": "Tulum, where the festival takes place"
   },
   {
    "id": "day-zero-tulum",
@@ -2024,9 +2047,11 @@
    ],
    "url": "https://dayzerofestival.com",
    "commons": [
-    "\"Day Zero\" Tulum",
-    "\"Damian Lazarus\""
-   ]
+    "Damian Lazarus",
+    "Tulum ruins",
+    "Tulum jungle"
+   ],
+   "photo_caption": "Tulum and its Mayan surroundings"
   },
   {
    "id": "circoloco-nyd",
@@ -2160,10 +2185,12 @@
    ],
    "url": "https://laylo.com/anyma/m/aeden",
    "commons": [
-    "\"Anyma\" DJ",
-    "Giza pyramids night"
+    "Anyma Sphere",
+    "Giza pyramids night",
+    "Giza pyramids illuminated"
    ],
-   "once": true
+   "once": true,
+   "photo_caption": "The Pyramids of Giza and Anyma's shows"
   },
   {
    "id": "anyma-munich",
@@ -2195,7 +2222,9 @@
     "\"Anyma\" DJ",
     "Königsplatz München Konzert"
    ],
-   "once": true
+   "once": true,
+   "photo_skip": "Clapton",
+   "photo_caption": "Königsplatz set up for concerts, and Anyma"
   },
   {
    "id": "prydz-crssd",
@@ -2257,7 +2286,8 @@
    ],
    "url": "https://ultramusicfestival.com",
    "wiki": "en:Ultra Music Festival",
-   "commons": "\"Ultra Music Festival\" Miami"
+   "commons": "\"Ultra Music Festival\" Miami",
+   "photo_skip": "UMF2018"
   },
   {
    "id": "time-warp",
@@ -2288,7 +2318,14 @@
    ],
    "url": "https://www.time-warp.de/",
    "wiki": "en:Time Warp (event)",
-   "commons": "\"Time Warp\" Mannheim"
+   "commons": [
+    "\"Time Warp\" Mannheim",
+    "\"Time Warp\" DJ",
+    "Sven Väth DJ",
+    "Nina Kraviz"
+   ],
+   "photo_skip": "Rocky|dance|Tim_Curry|horror|musical",
+   "photo_caption": "Techno stars on the Time Warp line-up"
   },
   {
    "id": "edc-las-vegas",
@@ -2420,7 +2457,8 @@
    ],
    "url": "https://www.q-dance.com",
    "wiki": "en:Defqon.1 Festival",
-   "commons": "\"Defqon.1\""
+   "commons": "\"Defqon.1\"",
+   "photo_skip": "mask"
   },
   {
    "id": "kappa-futur",
@@ -2451,9 +2489,10 @@
    "url": "https://www.kappafuturfestival.it/en",
    "wiki": "it:Kappa FuturFestival",
    "commons": [
-    "\"Kappa FuturFestival\"",
-    "\"Parco Dora\" Torino"
-   ]
+    "Kappa Futur Festival",
+    "Parco Dora Torino"
+   ],
+   "photo_caption": "The festival and Parco Dora, its venue"
   },
   {
    "id": "awakenings",
@@ -2484,7 +2523,8 @@
    ],
    "url": "https://www.awakenings.com",
    "wiki": "en:Awakenings (festival)",
-   "commons": "Awakenings techno festival"
+   "commons": "Awakenings techno festival",
+   "photo_caption": "Awakenings at the Gashouder, its indoor home in Amsterdam"
   },
   {
    "id": "tomorrowland",
@@ -2582,7 +2622,11 @@
    ],
    "url": "https://creamfields.com",
    "wiki": "en:Creamfields",
-   "commons": "Creamfields Daresbury"
+   "commons": [
+    "Creamfields 2",
+    "Creamfields festival"
+   ],
+   "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania"
   },
   {
    "id": "ade",
@@ -2612,7 +2656,10 @@
    ],
    "url": "https://www.amsterdam-dance-event.nl",
    "wiki": "en:Amsterdam Dance Event",
-   "commons": "\"Amsterdam Dance Event\""
+   "commons": [
+    "Amsterdam Dance Event",
+    "\"ADE\" Amsterdam DJ"
+   ]
   },
   {
    "id": "tomorrowland-thailand",
@@ -2642,9 +2689,12 @@
     "Full-size main stage"
    ],
    "url": "https://thailand.tomorrowland.com",
-   "commons": "Tomorrowland festival stage",
+   "commons": [
+    "Tomorrowland mainstage",
+    "Tomorrowland Boom"
+   ],
    "photo_caption": "Tomorrowland, the original festival in Belgium",
-   "photo_skip": "Disney|Space_Mountain|Anaheim|Magic_Kingdom"
+   "photo_skip": "Disney|Space_Mountain|Anaheim|Magic_Kingdom|Shanghai|palco_principal"
   }
  ],
  "checked_cats": {

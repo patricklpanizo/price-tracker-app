@@ -187,15 +187,17 @@ def vevent(ev: dict, nxt: dict) -> list[str]:
 
 # ── main ────────────────────────────────────────────────────
 
-def main(fetch_photos: bool = True) -> None:
+def main(fetch_photos: bool = True, only_changed: bool = False) -> None:
+    """only_changed: look up photos just for events that have none or whose photo settings changed (fast, used on pushes)."""
     src = json.loads(SRC.read_text(encoding="utf-8"))
-    old = {}
+    old, prev = {}, {}
     if OUT.exists():
-        old = {e["id"]: e.get("photos", []) for e in json.loads(OUT.read_text(encoding="utf-8")).get("events", [])}
+        prev = {e["id"]: e for e in json.loads(OUT.read_text(encoding="utf-8")).get("events", [])}
+        old = {k: e.get("photos", []) for k, e in prev.items()}
     ids = [e["id"] for e in src["events"]]
     assert len(ids) == len(set(ids)), "duplicate event ids"
     ICS.mkdir(parents=True, exist_ok=True)
-    events, failures = [], 0
+    events, failures, looked = [], 0, 0
     for ev in src["events"]:
         for c in ev["cats"]:
             assert c in CATEGORY, f"{ev['id']}: unknown category {c}"
@@ -204,7 +206,9 @@ def main(fetch_photos: bool = True) -> None:
         photos = old.get(ev["id"], [])
         if ev.get("photo_skip"):
             photos = [p for p in photos if not re.search(ev["photo_skip"], p["page"], re.I)]
-        if fetch_photos:
+        same = all(ev.get(k) == prev.get(ev["id"], {}).get(k) for k in ("commons", "wiki", "photo_skip", "name"))
+        if fetch_photos and not (only_changed and photos and same):
+            looked += 1
             try:
                 photos = find_photos(ev) or photos
             except Exception:
@@ -219,9 +223,9 @@ def main(fetch_photos: bool = True) -> None:
                                "checked": src.get("checked"), "checked_cats": src.get("checked_cats", {}), "about": src.get("about"), "events": events},
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(events)} events, {sum(bool(e['photos']) for e in events)} with photos, {failures} lookups failed")
-    if fetch_photos and failures == len(events):
+    if looked and failures == looked:
         sys.exit("Wikimedia could not be reached")
 
 
 if __name__ == "__main__":
-    main(fetch_photos="--no-photos" not in sys.argv)
+    main(fetch_photos="--no-photos" not in sys.argv, only_changed="--changed" in sys.argv)
