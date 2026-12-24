@@ -1752,11 +1752,11 @@
    "url": "https://www.ingresse.com/so-track-boa-2027/",
    "commons": [
     "\"Só Track Boa\"",
-    "\"Vintage Culture\"",
-    "Lollapalooza Interlagos palco"
+    "\"Vintage Culture\" DJ",
+    "\"Vintage Culture\""
    ],
    "photo_skip": "vintage_culture_(of|and)|museum",
-   "photo_caption": "Interlagos racetrack on a festival day, where the 2026 edition was held"
+   "photo_caption": "Vintage Culture, the festival's creator"
   },
   {
    "id": "time-warp-brasil",
@@ -1787,12 +1787,11 @@
    ],
    "url": "https://www.time-warp.de/brasil/info/",
    "commons": [
-    "\"Time Warp\" Mannheim",
-    "\"Time Warp\" DJ",
-    "Sven Väth DJ"
+    "Sven Väth DJ",
+    "Nina Kraviz"
    ],
-   "photo_caption": "Techno stars who play Time Warp",
-   "photo_skip": "Rocky|dance|Tim_Curry|horror|musical"
+   "photo_caption": "Techno stars who have played Time Warp",
+   "photo_skip": "Rocky|horror|musical|Tim_Curry"
   },
   {
    "id": "ame-laroc",
@@ -2224,7 +2223,7 @@
    ],
    "once": true,
    "photo_skip": "Clapton",
-   "photo_caption": "Königsplatz set up for concerts, and Anyma"
+   "photo_caption": "Königsplatz set up for concerts"
   },
   {
    "id": "prydz-crssd",
@@ -2286,8 +2285,11 @@
    ],
    "url": "https://ultramusicfestival.com",
    "wiki": "en:Ultra Music Festival",
-   "commons": "\"Ultra Music Festival\" Miami",
-   "photo_skip": "UMF2018"
+   "commons": [
+    "\"Ultra Music Festival\" Miami",
+    "Ultra Music Festival Bayfront Park"
+   ],
+   "photo_skip": "UMF2018|Split|Europe|Croatia"
   },
   {
    "id": "time-warp",
@@ -2489,8 +2491,9 @@
    "url": "https://www.kappafuturfestival.it/en",
    "wiki": "it:Kappa FuturFestival",
    "commons": [
-    "Kappa Futur Festival",
-    "Parco Dora Torino"
+    "\"Kappa Futur Festival\"",
+    "Parco Dora Torino",
+    "Parco Dora"
    ],
    "photo_caption": "The festival and Parco Dora, its venue"
   },
@@ -2623,7 +2626,8 @@
    "url": "https://creamfields.com",
    "wiki": "en:Creamfields",
    "commons": [
-    "Creamfields 2",
+    "Creamfields Daresbury",
+    "Creamfields 2010",
     "Creamfields festival"
    ],
    "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania"
@@ -2657,9 +2661,10 @@
    "url": "https://www.amsterdam-dance-event.nl",
    "wiki": "en:Amsterdam Dance Event",
    "commons": [
-    "Amsterdam Dance Event",
-    "\"ADE\" Amsterdam DJ"
-   ]
+    "\"Amsterdam Dance Event\"",
+    "Amsterdam Dance Event DJ"
+   ],
+   "photo_skip": "Ade-info"
   },
   {
    "id": "tomorrowland-thailand",

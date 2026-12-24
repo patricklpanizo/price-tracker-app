@@ -47,7 +47,14 @@ def get(url: str, params: dict) -> dict:
         _last[0] = time.monotonic()
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
-                return json.load(r)
+                d = json.load(r)
+            if "error" not in d:
+                return d
+            # a busy server answers 200 with an "error" body (maxlag): that is not "no results"
+            code = d["error"].get("code", "")
+            if attempt == 5 or code not in ("maxlag", "ratelimited", "readonly"):
+                raise RuntimeError(f"Wikimedia: {code} {d['error'].get('info', '')[:120]}")
+            time.sleep(5 * (attempt + 1))
         except urllib.error.HTTPError as e:
             if attempt == 5 or e.code not in (429, 500, 502, 503, 504):
                 raise
