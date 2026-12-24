@@ -1,14 +1,15 @@
 // Keeps the app itself available offline. Price data is not cached here
+// (the "cigar-photos" cache belongs to cigars.js)
 // (it comes from api.github.com and is kept by the app in localStorage).
-const CACHE = "flights-v15";
-const SHELL = ["./", "index.html", "style.css", "charts.js", "app.js", "manifest.webmanifest",
+const CACHE = "flights-v16";
+const SHELL = ["./", "index.html", "style.css", "charts.js", "cigars.js", "app.js", "manifest.webmanifest",
                "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== "cigar-photos").map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 // Network first (so updates show up), cached copy when offline.

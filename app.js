@@ -19,9 +19,10 @@
                mode: localStorage.getItem("ft.mode") || "flights", ntnbRange: localStorage.getItem("ft.ntnb") || "1Y",
                wevCat: localStorage.getItem("ft.wevCat") || "all",
                wevWhere: JSON.parse(localStorage.getItem("ft.wevWhere") || '{"br":true,"abroad":true}'), wevPin: null,
-               carsOthers: false };
-  // a notification can open a tab directly: …/#cars, #events, #debentures, #flights
-  const hashMode = () => { const m = location.hash.slice(1); if (["flights", "debentures", "events", "cars"].includes(m)) { ui.mode = m; localStorage.setItem("ft.mode", m); } };
+               carsOthers: false, area: localStorage.getItem("ft.area") || "trackers" };
+  const setArea = a => { ui.area = a; localStorage.setItem("ft.area", a); };
+  // a notification can open a tab directly: …/#cars, #events, #debentures, #flights, #cigars
+  const hashMode = () => { const m = location.hash.slice(1); if (["flights", "debentures", "events", "cars"].includes(m)) { ui.mode = m; localStorage.setItem("ft.mode", m); setArea("trackers"); } else if (m === "cigars") setArea("collection"); };
   hashMode();
   window.addEventListener("hashchange", () => { hashMode(); if (data) render(); });
   // colour theme per destination (see style.css); unknown cities take the next one in turn
@@ -184,7 +185,10 @@
       let cars = null;  // F-100 watch (data/cars.json, written every morning)
       try { cars = JSON.parse(await api("/contents/data/cars.json")); }
       catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      data = { dashboard: dash, prices, btgPrices, content, tripsFile, debentures, cars, fetchedAt: Date.now() };
+      let cigars = null;  // cigar catalogue (catalog/cigars.json, edited in the app)
+      try { cigars = JSON.parse(await api("/contents/catalog/cigars.json")); }
+      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
+      data = { dashboard: dash, prices, btgPrices, content, tripsFile, debentures, cars, cigars, fetchedAt: Date.now() };
       store.cache = data;
       lastFetch = Date.now();
       render();
@@ -255,7 +259,9 @@
 
   let refreshTimer = null;
   function render(offlineNote) {
+    renderBottomNav();
     renderModes();
+    if (ui.area === "collection") { renderCollection(offlineNote); return; }
     if (ui.mode === "debentures") { renderDebentures(offlineNote); return; }
     if (ui.mode === "events") { renderWorldEvents(); return; }
     if (ui.mode === "cars") { renderCars(offlineNote); return; }
@@ -830,7 +836,46 @@
   }
 
   /* ── debentures ─────────────────────────────────────────── */
+  /* ── bottom menu: Trackers | My Collection ────────────────
+     Each area has its own row of tabs at the top. To catalogue something else
+     one day, add a line to COLLECTIONS with its own render function. */
+  const AREAS = [
+    ["trackers", "Trackers", "M4 19V5M4 19h16M8 15l3.5-4 3 2.5L20 7"],
+    ["collection", "My Collection", "M4 4h16v5H4zM5.5 9v11h13V9M10 13h4"],
+  ];
+  const COLLECTIONS = [["cigars", "🚬", "Cigar Catalogue"]];
+  function renderBottomNav() {
+    $("bottom-nav").hidden = false;
+    $("bottom-nav").replaceChildren(...AREAS.map(([key, label, icon]) => h("button", {
+      "aria-current": ui.area === key ? "page" : null,
+      onclick: () => { if (ui.area !== key) { setArea(key); render(); } window.scrollTo({ top: 0 }); },
+    }, svgIcon(icon), h("span", null, label))));
+    const lounge = ui.area === "collection";
+    document.querySelector('meta[name="theme-color"]').content = lounge ? "#17100d" : "#eaf5ff";
+    document.documentElement.classList.toggle("lounge", lounge);
+  }
+  const cigarCatalogue = window.CigarCatalogue({ h, api, ApiError, b64enc, b64dec, flagOf: cc => flagOf(cc), norm: s => norm(s), isoToday, saveError, store,
+    getCigars: () => (data && data.cigars && data.cigars.cigars) || [],
+    setCigars: json => { data.cigars = json; store.cache = data; } });
+  function renderCollection(offlineNote) {
+    $("title").textContent = document.title = "My Collection";
+    $("updated").textContent = "Things I have tried and kept notes on";
+    $("trip-tabs").hidden = true;
+    clearTimeout(refreshTimer);
+    document.body.className = "theme-lounge";
+    setBanner(offlineNote ? [offlineNote] : []);
+    chartJobs = [];
+    cigarCatalogue.render($("content"), () => { if (ui.area === "collection") render(); });
+  }
+
   function renderModes() {
+    if (ui.area === "collection") {
+      $("modes").hidden = false;
+      $("modes").style.gridTemplateColumns = `repeat(${COLLECTIONS.length}, 1fr)`;
+      $("modes").replaceChildren(...COLLECTIONS.map(([, icon, label]) => h("button", { "aria-pressed": "true" }, h("span", { "aria-hidden": "true" }, icon), label)));
+      return;
+    }
+    $("modes").style.gridTemplateColumns = "";
     const modes = [["flights", "✈️", "Flights"], ["debentures", "📈", "Debentures"], ["events", "🌍", "Events"], ["cars", "🛻", "F-100"]];
     $("modes").hidden = false;
     $("modes").replaceChildren(...modes.map(([key, icon, label]) => h("button", {
@@ -1607,7 +1652,7 @@
   }
   $("open-settings").onclick = () => openSettings();
   $("forget").onclick = () => {
-    store.token = ""; localStorage.removeItem("ft.cache"); data = null;
+    store.token = ""; localStorage.removeItem("ft.cache"); data = null; cigarCatalogue.forgetPhotos();
     $("settings").close(); renderWelcome();
   };
   $("settings-form").addEventListener("submit", async e => {
