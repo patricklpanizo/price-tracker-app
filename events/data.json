@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:34+00:00",
+ "generated_at": "2026-12-24T17:39+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -4228,51 +4228,51 @@
    ],
    "url": "https://dayzerofestival.com",
    "commons": [
-    "Damian Lazarus",
     "Tulum ruins",
-    "Tulum jungle"
+    "Tulum beach"
    ],
    "photo_caption": "Tulum and its Mayan surroundings",
+   "photo_skip": "Altar_Bells|Benediction|Walters",
    "photos": [
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Altar_Bells_of_St._Damian_of_Molokai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Tulum_2001_by_Gary_Todd_01.jpg/1280px-Tulum_2001_by_Gary_Todd_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 811,
+     "credit": "Gary Todd",
+     "license": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tulum_2001_by_Gary_Todd_01.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tulum_-_01.jpg/1280px-Tulum_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
-     "credit": "JakobLazarus",
+     "credit": "Carlos Delgado",
      "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Altar_Bells_of_St._Damian_of_Molokai.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tulum_-_01.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Georgian_-_Benediction_Cross_-_Walters_61141_-_Back.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141_-_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tulum_Ruins_From_the_Roof_of_Siente_Tulum_June_2024.jpg/1280px-Tulum_Ruins_From_the_Roof_of_Siente_Tulum_June_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1548,
-     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141_-_Back.jpg"
+     "h": 447,
+     "credit": "Eden, Janine and Jim",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tulum_Ruins_From_the_Roof_of_Siente_Tulum_June_2024.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Georgian_-_Benediction_Cross_-_Walters_61141.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ruins_of_Tulum%2C_QR.jpg/1280px-Ruins_of_Tulum%2C_QR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1548,
-     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141.jpg"
+     "h": 900,
+     "credit": "Erik Cleves Kristensen",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_Tulum,_QR.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_E.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maya_ruins_at_Tulum_2023_-_beach.jpg/1280px-Maya_ruins_at_Tulum_2023_-_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1371,
-     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_E.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_F.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1371,
-     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
-     "license": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_F.jpg"
+     "h": 900,
+     "credit": "Erik Cleves Kristensen",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Maya_ruins_at_Tulum_2023_-_beach.jpg"
     }
    ],
    "ics": "events/ics/day-zero-tulum.ics"
@@ -5430,33 +5430,8 @@
     "Creamfields 2010",
     "Creamfields festival"
    ],
-   "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania",
-   "photos": [
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Farm_track_skirts_Creamfields_site_near_Outer_Wood_-_geograph.org.uk_-_4141329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 900,
-     "credit": "Raymond Knapman",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Farm_track_skirts_Creamfields_site_near_Outer_Wood_-_geograph.org.uk_-_4141329.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bob_Rifo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 1517,
-     "credit": "Jared Wiltshire",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Bob_Rifo.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Luisnievacream.jpj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 800,
-     "credit": "Lucianobenz",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Luisnievacream.jpj.jpg"
-    }
-   ],
+   "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania|Farm_track|Bob_Rifo|Luisnieva",
+   "photos": [],
    "ics": "events/ics/creamfields.ics"
   },
   {
@@ -5492,7 +5467,7 @@
     "Amsterdam Dance Event DJ",
     "Gashouder Amsterdam techno"
    ],
-   "photo_skip": "Ade-info|MDMA|Pill|Pil_|soundsystem|AKG|Kings",
+   "photo_skip": "Ade-info|MDMA|Pill|Pil_|soundsystem|AKG|Kings|Herman_Olvik|Big_Day_Out",
    "photo_caption": "Club nights in Amsterdam",
    "photos": [
     {
@@ -5518,22 +5493,6 @@
      "credit": "damicoandvalax",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:D%27Amico_%26_Valax,_ADE_2019.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Herman_Olvik_Red_Carpet.jpg/1280px-Herman_Olvik_Red_Carpet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1200,
-     "credit": "Max Van Aalst",
-     "license": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Herman_Olvik_Red_Carpet.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Big_Day_Out_%288392285402%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 800,
-     "credit": "Eva Rinaldi",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Big_Day_Out_(8392285402).jpg"
     }
    ],
    "ics": "events/ics/ade.ics"
