@@ -27,7 +27,8 @@ UA = "events-page-builder/1.0 (GitHub Actions; static site)"
 MAX_PHOTOS = 5
 SKIP = re.compile(r"logo|icon|flag|map|locator|signature|coat[_ ]of[_ ]arms|wappen|emblem|diagram|chart|plan\b|seal|poster|\.svg$|\.gif$|\.tif", re.I)
 CATEGORY = {"classic": "Classic cars", "new": "New cars", "moto": "Motorcycles", "whisky": "Whisky",
-            "wine": "Wine", "cigars": "Cigars", "movies": "Movies"}
+            "wine": "Wine", "cigars": "Cigars", "movies": "Movies",
+            "edm": "Electronic music"}
 
 
 # ── Wikimedia ───────────────────────────────────────────────
@@ -150,7 +151,15 @@ def span(nxt: dict) -> tuple[date, date, bool]:
 
 
 def ics(ev: dict) -> str:
+    """One calendar file per event; an edition with more dates (a second weekend) gets one entry for each."""
     nxt = ev["next"]
+    body = [l for d in [nxt, *nxt.get("more", [])] for l in vevent(ev, {**nxt, **d})]
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Tracker app//World events//EN", "CALSCALE:GREGORIAN",
+             "METHOD:PUBLISH", *body, "END:VCALENDAR"]
+    return "\r\n".join(fold(l) for l in lines) + "\r\n"
+
+
+def vevent(ev: dict, nxt: dict) -> list[str]:
     first, last, month_only = span(nxt)
     title = ev["name"]
     if month_only:
@@ -165,7 +174,6 @@ def ics(ev: dict) -> str:
     alarms = ([("-P30D", "in 30 days"), ("-P1D", "tomorrow")] if not month_only
               else [("PT9H", "this month — check the dates")])
     lines = [
-        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Tracker app//World events//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
         "BEGIN:VEVENT", f"UID:{ev['id']}-{nxt['start']}@events.tracker-app", f"DTSTAMP:{stamp}",
         f"DTSTART;VALUE=DATE:{first:%Y%m%d}", f"DTEND;VALUE=DATE:{last + timedelta(days=1):%Y%m%d}",
         f"SUMMARY:{esc(title)}", f"LOCATION:{esc(', '.join(x for x in [ev.get('venue'), ev['city']] if x))}",
@@ -174,8 +182,7 @@ def ics(ev: dict) -> str:
     ]
     for trig, when in alarms:
         lines += ["BEGIN:VALARM", "ACTION:DISPLAY", f"TRIGGER:{trig}", f"DESCRIPTION:{esc(ev['name'] + ' ' + when)}", "END:VALARM"]
-    lines += ["END:VEVENT", "END:VCALENDAR"]
-    return "\r\n".join(fold(l) for l in lines) + "\r\n"
+    return lines + ["END:VEVENT"]
 
 
 # ── main ────────────────────────────────────────────────────
@@ -192,7 +199,8 @@ def main(fetch_photos: bool = True) -> None:
     for ev in src["events"]:
         for c in ev["cats"]:
             assert c in CATEGORY, f"{ev['id']}: unknown category {c}"
-        span(ev["next"])  # validates dates
+        for d in [ev["next"], *ev["next"].get("more", [])]:
+            span(d)  # validates dates
         photos = old.get(ev["id"], [])
         if ev.get("photo_skip"):
             photos = [p for p in photos if not re.search(ev["photo_skip"], p["page"], re.I)]
@@ -208,7 +216,7 @@ def main(fetch_photos: bool = True) -> None:
         if f.stem not in ids:
             f.unlink()
     OUT.write_text(json.dumps({"generated_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                               "checked": src.get("checked"), "about": src.get("about"), "events": events},
+                               "checked": src.get("checked"), "checked_cats": src.get("checked_cats", {}), "about": src.get("about"), "events": events},
                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(events)} events, {sum(bool(e['photos']) for e in events)} with photos, {failures} lookups failed")
     if fetch_photos and failures == len(events):

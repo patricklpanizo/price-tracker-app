@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:awakenings-2027-07-09@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Awakenings Festival
+LOCATION:Beekse Bergen\, Hilvarenbeek
+DESCRIPTION:The Netherlands' techno institution: three days and massive op
+ en-air stages for the biggest names in the genre.\n\nDates confirmed by t
+ he organisers.\n\n30th anniversary year\n\nUsually: Early to mid-July\n\n
+ https://www.awakenings.com
+URL:https://www.awakenings.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Awakenings Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Awakenings Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

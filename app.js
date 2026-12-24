@@ -1027,7 +1027,7 @@
     : s;
 
   /* ── world events (events/data.json, same site; no GitHub key needed) ── */
-  // fixed order = validated categorical palette order (blue, orange, aqua, yellow, magenta, green, violet)
+  // fixed order = validated categorical palette order (blue, orange, aqua, yellow, magenta, green, violet, red)
   const WCATS = [
     { key: "new", icon: "🚗", label: "New cars", color: "#257de0", grad: "linear-gradient(135deg, #1c7ed6 0%, #5f3dc4 100%)" },
     { key: "classic", icon: "🏎️", label: "Classic cars", color: "#f47230", grad: "linear-gradient(135deg, #f76707 0%, #e03131 100%)" },
@@ -1036,6 +1036,7 @@
     { key: "wine", icon: "🍷", label: "Wine", color: "#ee7fac", grad: "linear-gradient(135deg, #e64980 0%, #862e9c 100%)" },
     { key: "cigars", icon: "🚬", label: "Cigars", color: "#008a17", grad: "linear-gradient(135deg, #2f9e44 0%, #7c4a1e 100%)" },
     { key: "movies", icon: "🎬", label: "Movies", color: "#6a4ce2", grad: "linear-gradient(135deg, #7048e8 0%, #c2255c 100%)" },
+    { key: "edm", icon: "🎧", label: "Electronic", color: "#e34948", grad: "linear-gradient(135deg, #ff2e63 0%, #7b2ff7 55%, #0891b2 100%)" },
   ];
   const wcat = k => WCATS.find(c => c.key === k) || WCATS[0];
   let wev = null, wevLand = null, wevLoading = false, wevError = null;
@@ -1060,7 +1061,10 @@
   }
 
   function wevSpan(ev) {
-    const n = ev.next, monthOnly = n.start.length === 7;
+    // next.more lists further dates of the same edition (a second weekend): use the first one not over yet
+    const dates = [ev.next, ...(ev.next.more || [])];
+    const n = dates.find(d => (d.end || d.start) >= isoToday()) || dates[dates.length - 1];
+    const monthOnly = n.start.length === 7;
     const first = parseDay(monthOnly ? n.start + "-01" : n.start);
     const last = monthOnly ? new Date(first.getFullYear(), first.getMonth() + 1, 0) : parseDay(n.end || n.start);
     return { first, last, monthOnly };
@@ -1070,7 +1074,8 @@
     if (monthOnly) return first.toLocaleDateString("en-GB", { month: "long", year: "numeric" }) + " · dates TBA";
     const d = x => x.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
     if (+first === +last) return d(first) + " " + first.getFullYear();
-    return `${d(first)} – ${d(last)} ${last.getFullYear()}`;
+    const y = first.getFullYear() === last.getFullYear() ? "" : ` ${first.getFullYear()}`;
+    return `${d(first)}${y} – ${d(last)} ${last.getFullYear()}`;
   }
   function wevCountdown(ev) {
     const { first, last, monthOnly } = wevSpan(ev);
@@ -1110,11 +1115,11 @@
       else $("content").replaceChildren(h("div", { class: "card" }, h("p", { class: "muted" }, "Loading events…")));
       return;
     }
-    $("updated").textContent = `${wev.events.length} major events · checked ${shortDay(parseDay(wev.checked))}`;
+    $("updated").textContent = `${wev.events.length} major events · checked ${shortDay(parseDay((wev.checked_cats || {})[ui.wevCat] || wev.checked))}`;
     const list = wevFiltered().map(e => ({ e, s: wevSpan(e) }));
     const today = parseDay(isoToday());
     const upcoming = list.filter(x => x.s.last >= today).sort((a, b) => a.s.first - b.s.first || a.s.monthOnly - b.s.monthOnly);
-    const past = list.filter(x => x.s.last < today);
+    const past = list.filter(x => x.s.last < today && !x.e.once);  // one-off shows just disappear once they are over
 
     const out = [wevHero(upcoming), wevFilters(), wevMap(upcoming.map(x => x.e))];
     if (!upcoming.length && !past.length) {
@@ -1138,7 +1143,8 @@
       out.push(...past.map(x => wevCard(x.e, true)));
     }
     out.push(h("p", { class: "footer-note" },
-      "A hand-picked list of the most important events in each area, checked " + brDate(wev.checked) + ". " +
+      "A hand-picked list of the most important events in each area, checked " + brDate(wev.checked) +
+      Object.entries(wev.checked_cats || {}).map(([k, d]) => ` (${wcat(k).label.toLowerCase()}: ${brDate(d)})`).join("") + ". " +
       "“Expected” dates follow each event's usual timing — confirm on the official site before booking. " +
       "Photos from Wikimedia Commons, credited on each photo."));
     $("content").replaceChildren(...out);
@@ -1152,7 +1158,7 @@
       h("div", { class: "wev-hero-icons", "aria-hidden": "true" }, ...cats),
       h("p", { class: "cb-kicker" }, "Your interests, worldwide"),
       h("h2", { class: "wev-hero-title" }, "The big events"),
-      h("p", { class: "wev-hero-sub" }, `${wev.events.length} of the most important events in cars, motorcycles, whisky, wine, cigars and movies — ` +
+      h("p", { class: "wev-hero-sub" }, `${wev.events.length} of the most important events in cars, motorcycles, whisky, wine, cigars, movies and electronic music — ` +
         `${wev.events.filter(e => e.br).length} in Brazil.`),
       next ? h("button", { class: "wev-next", onclick: () => wevScrollTo(next.e.id) },
         h("span", null, "Next up"), h("strong", null, `${wcat(next.e.cats[0]).icon} ${next.e.name}`),
@@ -1239,7 +1245,7 @@
 
   function wevCard(e, past) {
     const c = wcat(e.cats[0]);
-    const cd = past ? null : wevCountdown(e);
+    const cd = past ? null : e.next.status === "uncertain" ? "Not announced" : wevCountdown(e);
     const status = e.next.status;
     const photos = e.photos || [];
     const media = h("div", { class: "wev-media", style: `--cg:${c.grad}` });
@@ -1272,9 +1278,9 @@
           h("div", { class: "wev-fact" }, h("span", { class: "k" }, "📅 When"),
             h("span", null, past ? `Usually ${e.usual.charAt(0).toLowerCase() + e.usual.slice(1)}` : wevWhen(e), " ", past ? null : statusTag)),
           h("div", { class: "wev-fact" }, h("span", { class: "k" }, "📍 Where"), h("span", null, [e.venue, e.city].filter(Boolean).join(" · "))),
-          h("div", { class: "wev-fact" }, h("span", { class: "k" }, "🏛️ Since"),
-            h("span", null, `${e.since} · ${e.every === "year" ? "every year" : "every " + e.every}` +
-              (e.since ? ` · ${new Date().getFullYear() - e.since} years running` : ""))),
+          e.since || e.every ? h("div", { class: "wev-fact" }, h("span", { class: "k" }, "🏛️ Since"),
+            h("span", null, [e.since, e.every && `every ${e.every}`,
+              e.since && new Date().getFullYear() - e.since > 1 ? `${new Date().getFullYear() - e.since} years running` : null].filter(Boolean).join(" · "))) : null,
           e.next.note ? h("p", { class: "wev-note" }, e.next.note) : null),
         h("p", { class: "wev-desc" }, e.desc),
         e.highlights && e.highlights.length ? h("ul", { class: "wev-hl" }, ...e.highlights.map(t => h("li", null, t))) : null,

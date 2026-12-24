@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edc-las-vegas-2027-05-14@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:EDC Las Vegas
+LOCATION:Las Vegas Motor Speedway\, Las Vegas
+DESCRIPTION:Electric Daisy Carnival\, North America's biggest electronic f
+ estival: a neon city with funfair rides\, fireworks and giant stages\, fr
+ om dusk to dawn on a racetrack.\n\nDates confirmed by the organisers.\n\n
+ First time with two weekends: EDC Dusk 14–16 May\, EDC Dawn 21–23 May
+ \n\nUsually: Mid-May\n\nhttps://lasvegas.edc.com
+URL:https://lasvegas.edc.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:EDC Las Vegas in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:EDC Las Vegas tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:edc-las-vegas-2027-05-21@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:EDC Las Vegas
+LOCATION:Las Vegas Motor Speedway\, Las Vegas
+DESCRIPTION:Electric Daisy Carnival\, North America's biggest electronic f
+ estival: a neon city with funfair rides\, fireworks and giant stages\, fr
+ om dusk to dawn on a racetrack.\n\nDates confirmed by the organisers.\n\n
+ First time with two weekends: EDC Dusk 14–16 May\, EDC Dawn 21–23 May
+ \n\nUsually: Mid-May\n\nhttps://lasvegas.edc.com
+URL:https://lasvegas.edc.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:EDC Las Vegas in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:EDC Las Vegas tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

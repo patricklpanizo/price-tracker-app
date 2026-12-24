@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ame-laroc-2027-02-06@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ame Laroc Festival
+LOCATION:Ame Club & Laroc Club\, Valinhos\, SP
+DESCRIPTION:Electronic music's big Carnival: the neighbouring Ame and Laro
+ c clubs\, regulars in the world's top-club rankings\, open together for s
+ unset-to-sunrise parties.\n\nDates confirmed by the organisers.\n\nTwo da
+ ys: Saturday 6 and Monday 8 February (no Sunday)\n\nUsually: Carnival wee
+ kend\n\nhttps://www.ingresse.com/ame-laroc-festival-2027
+URL:https://www.ingresse.com/ame-laroc-festival-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Ame Laroc Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Ame Laroc Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

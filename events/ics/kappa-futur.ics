@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kappa-futur-2027-07-02@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:Kappa FuturFestival
+LOCATION:Parco Dora\, Turin
+DESCRIPTION:Italy's top techno and house festival\, noon to midnight under
+  the steel skeleton of a former Fiat ironworks district.\n\nDates confirm
+ ed by the organisers.\n\nUsually: First weekend of July\n\nhttps://www.ka
+ ppafuturfestival.it/en
+URL:https://www.kappafuturfestival.it/en
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Kappa FuturFestival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Kappa FuturFestival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

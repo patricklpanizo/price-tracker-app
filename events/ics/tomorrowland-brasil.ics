@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tomorrowland-brasil-2027-04-30@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:Tomorrowland Brasil
+LOCATION:Parque Maeda\, Itu\, SP
+DESCRIPTION:The Brazilian edition of the world's most famous electronic fe
+ stival: the giant storybook main stage\, several themed stages and the Dr
+ eamVille campsite\, an hour and a half from São Paulo.\n\nDates confirme
+ d by the organisers.\n\nTicket sales are open\; Saturday was reported sol
+ d out in December\n\nUsually: Late April / early May (October until 2025)
+ \n\nhttps://brasil.tomorrowland.com
+URL:https://brasil.tomorrowland.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Tomorrowland Brasil in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrowland Brasil tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

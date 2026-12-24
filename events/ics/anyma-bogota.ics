@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anyma-bogota-2027-01-30@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Anyma presents ÆDEN — Bogotá
+LOCATION:Parque Simón Bolívar\, Bogotá
+DESCRIPTION:Anyma's first show in Colombia: ÆDEN\, the audiovisual specta
+ cle he premiered at Coachella 2026\, with giant 3D characters and melodic
+  techno.\n\nDates confirmed by the organisers.\n\nThe closest announced 
+ ÆDEN date to Brazil after the São Paulo show of 23 December 2026\n\nUsu
+ ally: One-off date\n\nhttps://laylo.com/anyma/m/aeden
+URL:https://laylo.com/anyma/m/aeden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Anyma presents ÆDEN — Bogotá in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Anyma presents ÆDEN — Bogotá tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:day-zero-brasil-2027-01-03@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Day Zero Brasil (expected dates)
+LOCATION:Beach and palm groves\, São Miguel dos Milagres\, AL
+DESCRIPTION:Damian Lazarus's Tulum ritual on the Alagoas coast. The first 
+ Brazilian edition\, in January 2026\, had Black Coffee\, Honey Dijon and 
+ Vintage Culture.\n\nExpected dates\, based on the usual timing — check 
+ the official site.\n\nDate from ticket and listing sites (16:00 start)\, 
+ not from an organiser announcement — check before travelling\n\nUsually
+ : Early January\n\nhttps://dayzerofestival.com
+URL:https://dayzerofestival.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Day Zero Brasil in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Day Zero Brasil tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

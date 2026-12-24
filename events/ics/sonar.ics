@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sonar-2027-06-17@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270620
+SUMMARY:Sónar
+LOCATION:Seafront & Fira Gran Via\, Barcelona
+DESCRIPTION:Barcelona's festival of advanced music: cutting-edge electroni
+ c acts by day and huge club halls by night\, mixed with digital art and t
+ echnology.\n\nDates confirmed by the organisers.\n\nRelaunched format\, w
+ ith Sónar by Day back in the centre\n\nUsually: Mid-June\n\nhttps://sona
+ r.es
+URL:https://sonar.es
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Sónar in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Sónar tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

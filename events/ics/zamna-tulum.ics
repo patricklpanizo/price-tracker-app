@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zamna-tulum-2026-12-31@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270111
+SUMMARY:Zamna Festival Tulum
+LOCATION:UX Arena\, Chemuyil\, Tulum
+DESCRIPTION:The festival that made Tulum a world capital of electronic mus
+ ic: all-night parties in the jungle with giant staging. This is the 10th 
+ anniversary season.\n\nDates confirmed by the organisers.\n\nSix separate
+  nights: 31 Dec\, 2\, 4\, 6\, 8 and 10 Jan. Anyma's ÆDEN is on 4 Jan\n\n
+ Usually: New Year's to mid-January\n\nhttps://zamnafestival.com/events
+URL:https://zamnafestival.com/events
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Zamna Festival Tulum in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Zamna Festival Tulum tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

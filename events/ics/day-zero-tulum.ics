@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:day-zero-tulum-2027-01-09@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Day Zero Tulum
+LOCATION:Jungle outside Tulum\, Tulum
+DESCRIPTION:Damian Lazarus's one-night ritual in the Mayan jungle\, from s
+ unset to a sunrise set. Theme for 2027: “Begin Again”.\n\nDates confi
+ rmed by the organisers.\n\nUsually: Second weekend of January\n\nhttps://
+ dayzerofestival.com
+URL:https://dayzerofestival.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Day Zero Tulum in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Day Zero Tulum tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

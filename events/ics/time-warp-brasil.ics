@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:time-warp-brasil-2027-09-24@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270926
+SUMMARY:Time Warp Brasil
+LOCATION:Venue to be announced\, São Paulo\, SP
+DESCRIPTION:The São Paulo edition of Germany's legendary techno marathon:
+  two nights of the world's top techno DJs with the brand's famous light a
+ nd ceiling installations.\n\nDates confirmed by the organisers.\n\nMoved 
+ from May to September for 2027. Two nights\, 22:00–08:00\n\nUsually: Ma
+ y until 2026\; September in 2027\n\nhttps://www.time-warp.de/brasil/info/
+URL:https://www.time-warp.de/brasil/info/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Time Warp Brasil in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Time Warp Brasil tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zamna-brasil-2027-04@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Zamna Brasil — dates TBA (April 2027)
+LOCATION:Laroc Club (2024–25)\, Valinhos\, SP
+DESCRIPTION:The Brazilian edition of Tulum's jungle festival\, held at Lar
+ oc: melodic techno and house with the brand's Mayan-inspired staging.\n\n
+ This edition is uncertain.\n\nNo 2027 edition announced. The last one fou
+ nd was 19 April 2025\; April is only a placeholder\n\nUsually: No fixed d
+ ate (April in 2024 and 2025)\n\nhttps://zamnafestival.com/events
+URL:https://zamnafestival.com/events
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Zamna Brasil this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

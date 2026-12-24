@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:time-warp-2027-04-03@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Time Warp
+LOCATION:Maimarkthalle\, Mannheim
+DESCRIPTION:Techno's most respected indoor rave: a marathon of about 19 ho
+ urs across five floors\, famous for its lighting and ceiling installation
+ s.\n\nDates confirmed by the organisers.\n\nSaturday 19:00 to Sunday 14:0
+ 0\n\nUsually: Early spring\n\nhttps://www.time-warp.de/
+URL:https://www.time-warp.de/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Time Warp in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Time Warp tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

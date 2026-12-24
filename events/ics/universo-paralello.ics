@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:universo-paralello-2026-12-27@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270105
+SUMMARY:Universo Paralello
+LOCATION:Praia de Pratigi\, Ituberá\, BA
+DESCRIPTION:Brazil's most famous psytrance and alternative-culture festiva
+ l: nine days of music on a palm-lined Bahia beach over New Year's\, creat
+ ed by DJ Swarup\, Alok's father.\n\nDates confirmed by the organisers.\n\
+ n19th edition\; tickets reported sold out\n\nUsually: Around New Year's E
+ ve\, roughly every two years\n\nhttps://universoparalello.org
+URL:https://universoparalello.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Universo Paralello in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Universo Paralello tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

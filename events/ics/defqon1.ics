@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:defqon1-2027-06-24@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:Defqon.1
+LOCATION:Walibi Holland\, Biddinghuizen
+DESCRIPTION:The world's biggest hardstyle festival: four days of harder st
+ yles\, colour-coded stages and the spectacular Saturday-night Endshow.\n\
+ nDates confirmed by the organisers.\n\nSold out\, with an official waitin
+ g list\; the 2026 edition was cancelled because of extreme heat\n\nUsuall
+ y: Late June\n\nhttps://www.q-dance.com
+URL:https://www.q-dance.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Defqon.1 in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Defqon.1 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

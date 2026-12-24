@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:creamfields-2027-08-26@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+SUMMARY:Creamfields
+LOCATION:Daresbury Estate\, Daresbury\, Cheshire
+DESCRIPTION:Britain's biggest dance-music festival\, born from Liverpool's
+  legendary Cream club: four days\, giant stages and all-night arenas.\n\n
+ Dates confirmed by the organisers.\n\nUsually: Late August\n\nhttps://cre
+ amfields.com
+URL:https://creamfields.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Creamfields in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Creamfields tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

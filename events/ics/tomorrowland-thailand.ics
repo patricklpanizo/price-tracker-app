@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tomorrowland-thailand-2027-12-10@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271213
+SUMMARY:Tomorrowland Thailand
+LOCATION:Wisdom Valley\, Pattaya
+DESCRIPTION:Tomorrowland's full-scale Asian edition\, back for its second 
+ year after a sold-out debut with 150\,000 admissions.\n\nDates confirmed 
+ by the organisers.\n\nA second weekend is being considered\n\nUsually: Mi
+ d-December\n\nhttps://thailand.tomorrowland.com
+URL:https://thailand.tomorrowland.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Tomorrowland Thailand in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrowland Thailand tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

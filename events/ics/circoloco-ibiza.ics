@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:circoloco-ibiza-2027-04@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Circoloco Ibiza — season opening — dates TBA (April 2027)
+LOCATION:DC-10\, Ibiza
+DESCRIPTION:The legendary Monday party at DC-10: raw house and techno on t
+ he terrace and garden\, every week all summer. The opening is one of the 
+ biggest days of the Ibiza calendar.\n\nExpected dates\, based on the usua
+ l timing — check the official site.\n\n2027 season not announced yet\; 
+ in 2026 it opened on Monday 27 April\n\nUsually: Mondays\, late April to 
+ mid-October\n\nhttps://circolocoibiza.com
+URL:https://circolocoibiza.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Circoloco Ibiza — season opening this month — check the da
+ tes
+END:VALARM
+END:VEVENT
+END:VCALENDAR

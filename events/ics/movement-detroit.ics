@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:movement-detroit-2027-05-29@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270601
+SUMMARY:Movement Detroit
+LOCATION:Hart Plaza\, Detroit
+DESCRIPTION:Techno in the city that invented it: three days by the Detroit
+  River where the genre's founders share the bill with today's stars.\n\nD
+ ates confirmed by the organisers.\n\nUsually: Memorial Day weekend (late 
+ May)\n\nhttps://movementfestival.com
+URL:https://movementfestival.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Movement Detroit in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Movement Detroit tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

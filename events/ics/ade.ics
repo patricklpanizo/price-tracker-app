@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ade-2027-10-20@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271025
+SUMMARY:Amsterdam Dance Event (ADE)
+LOCATION:Clubs and venues across the city\, Amsterdam
+DESCRIPTION:The whole electronic scene in one city: five days\, close to 4
+ \,000 artists in venues all over Amsterdam\, and the industry's main conf
+ erence by day.\n\nDates confirmed by the organisers.\n\nUsually: Third we
+ ek of October\n\nhttps://www.amsterdam-dance-event.nl
+URL:https://www.amsterdam-dance-event.nl
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Amsterdam Dance Event (ADE) in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Amsterdam Dance Event (ADE) tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

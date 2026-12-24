@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prydz-crssd-2027-03-13@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Eric Prydz at CRSSD Festival
+LOCATION:Waterfront Park\, San Diego
+DESCRIPTION:Eric Prydz\, the man behind the HOLO hologram shows\, leads Sa
+ n Diego's bayside house and techno festival together with Adam Beyer.\n\n
+ Dates confirmed by the organisers.\n\nNo HOLO show has been announced for
+  2027 yet\n\nUsually: March (and again in autumn)\n\nhttps://www.songkick
+ .com/artists/315347-eric-prydz
+URL:https://www.songkick.com/artists/315347-eric-prydz
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Eric Prydz at CRSSD Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eric Prydz at CRSSD Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

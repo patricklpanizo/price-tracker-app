@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:untold-2027-08-05@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270809
+SUMMARY:UNTOLD
+LOCATION:Cluj Arena\, Cluj-Napoca
+DESCRIPTION:One of Europe's largest festivals\, with more than 500\,000 vi
+ sits over four days in the heart of Transylvania.\n\nDates confirmed by t
+ he organisers.\n\n“Star Edition”\n\nUsually: Early August\n\nhttps://
+ untold.com
+URL:https://untold.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:UNTOLD in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:UNTOLD tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

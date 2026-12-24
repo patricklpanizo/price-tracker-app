@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:so-track-boa-2027-05-28@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270530
+SUMMARY:Só Track Boa Festival
+LOCATION:Venue to be confirmed (Interlagos in 2026)\, São Paulo\, SP
+DESCRIPTION:Vintage Culture's own festival\, now one of the biggest electr
+ onic events in Brazil: the 2026 edition drew about 80\,000 people to the 
+ Interlagos racetrack over two nights.\n\nDates confirmed by the organiser
+ s.\n\nDates announced\; sources disagree on whether the venue is confirme
+ d\n\nUsually: Late May\n\nhttps://www.ingresse.com/so-track-boa-2027/
+URL:https://www.ingresse.com/so-track-boa-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Só Track Boa Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Só Track Boa Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

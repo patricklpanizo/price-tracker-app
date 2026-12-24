@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ultra-miami-2027-03-26@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:Ultra Music Festival
+LOCATION:Bayfront Park\, Miami
+DESCRIPTION:The festival that opens the season: three days by Biscayne Bay
+  to close Miami Music Week\, where the year's big tracks and shows are fi
+ rst heard.\n\nDates confirmed by the organisers.\n\nEric Prydz plays as C
+ irez D\, back-to-back with Boris Brejcha\n\nUsually: Last weekend of Marc
+ h\n\nhttps://ultramusicfestival.com
+URL:https://ultramusicfestival.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Ultra Music Festival in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Ultra Music Festival tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

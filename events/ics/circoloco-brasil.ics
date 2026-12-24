@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:circoloco-brasil-2027-11@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Circoloco Brasil — dates TBA (November 2027)
+LOCATION:Autódromo Capuava (2025)\, Indaiatuba\, SP
+DESCRIPTION:Ibiza's most famous Monday party in Brazil: it came back in 20
+ 25 after six years away\, with Seth Troxler\, PAWSA\, Chris Stussy and Ca
+ rlita.\n\nThis edition is uncertain.\n\nNo 2027 edition announced. The la
+ st one found was 15 November 2025\; November is only a placeholder\n\nUsu
+ ally: No fixed date (last held in November 2025)\n\nhttps://circolocoibiz
+ a.com
+URL:https://circolocoibiza.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Circoloco Brasil this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:warung-day-2027-05@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Warung Day Festival — dates TBA (May 2027)
+LOCATION:Pedreira Paulo Leminski\, Curitiba\, PR
+DESCRIPTION:The open-air festival of Warung\, the legendary Itajaí beach 
+ club: around 12 hours of house and techno in a former quarry in Curitiba.
+ \n\nThis edition is uncertain.\n\nNot announced by the organisers: listin
+ gs say 2 May\, but House Mag expects it to move to the second half of the
+  year\n\nUsually: April or May\n\nhttps://warungdayfestival.com.br
+URL:https://warungdayfestival.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Warung Day Festival this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

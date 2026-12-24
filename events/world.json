@@ -1684,6 +1684,970 @@
    "url": "https://www.ccxp.com.br",
    "wiki": "en:Comic Con Experience",
    "commons": "CCXP São Paulo"
+  },
+  {
+   "id": "tomorrowland-brasil",
+   "name": "Tomorrowland Brasil",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Itu, SP",
+   "cc": "BR",
+   "venue": "Parque Maeda",
+   "lat": -23.27,
+   "lon": -47.37,
+   "since": 2015,
+   "every": "year",
+   "next": {
+    "start": "2027-04-30",
+    "end": "2027-05-02",
+    "status": "confirmed",
+    "note": "Ticket sales are open; Saturday was reported sold out in December"
+   },
+   "usual": "Late April / early May (October until 2025)",
+   "desc": "The Brazilian edition of the world's most famous electronic festival: the giant storybook main stage, several themed stages and the DreamVille campsite, an hour and a half from São Paulo.",
+   "highlights": [
+    "100+ acts, incl. Alok & The Chainsmokers",
+    "Fairy-tale main stage",
+    "DreamVille camping"
+   ],
+   "url": "https://brasil.tomorrowland.com",
+   "wiki": "en:Tomorrowland (festival)",
+   "commons": "\"Tomorrowland\" Brasil Itu"
+  },
+  {
+   "id": "so-track-boa",
+   "name": "Só Track Boa Festival",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Venue to be confirmed (Interlagos in 2026)",
+   "lat": -23.701,
+   "lon": -46.697,
+   "since": 2015,
+   "every": "year",
+   "next": {
+    "start": "2027-05-28",
+    "end": "2027-05-29",
+    "status": "confirmed",
+    "note": "Dates announced; sources disagree on whether the venue is confirmed"
+   },
+   "usual": "Late May",
+   "desc": "Vintage Culture's own festival, now one of the biggest electronic events in Brazil: the 2026 edition drew about 80,000 people to the Interlagos racetrack over two nights.",
+   "highlights": [
+    "Vintage Culture's home crowd",
+    "Boris Brejcha, Argy & Adam Beyer on the first list",
+    "House and techno stages"
+   ],
+   "url": "https://www.ingresse.com/so-track-boa-2027/",
+   "commons": [
+    "\"Só Track Boa\"",
+    "\"Vintage Culture\" DJ"
+   ]
+  },
+  {
+   "id": "time-warp-brasil",
+   "name": "Time Warp Brasil",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Venue to be announced",
+   "lat": -23.55,
+   "lon": -46.633,
+   "since": 2018,
+   "every": "year",
+   "next": {
+    "start": "2027-09-24",
+    "end": "2027-09-25",
+    "status": "confirmed",
+    "note": "Moved from May to September for 2027. Two nights, 22:00–08:00"
+   },
+   "usual": "May until 2026; September in 2027",
+   "desc": "The São Paulo edition of Germany's legendary techno marathon: two nights of the world's top techno DJs with the brand's famous light and ceiling installations.",
+   "highlights": [
+    "The techno elite",
+    "Two all-nighters",
+    "Signature light design"
+   ],
+   "url": "https://www.time-warp.de/brasil/info/",
+   "commons": "\"Time Warp\" techno",
+   "photo_caption": "Time Warp, the original festival in Germany",
+   "photo_skip": "Rocky|dance|Tim_Curry|horror|musical"
+  },
+  {
+   "id": "ame-laroc",
+   "name": "Ame Laroc Festival",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Valinhos, SP",
+   "cc": "BR",
+   "venue": "Ame Club & Laroc Club",
+   "lat": -23.02,
+   "lon": -46.98,
+   "every": "year",
+   "next": {
+    "start": "2027-02-06",
+    "end": "2027-02-08",
+    "status": "confirmed",
+    "note": "Two days: Saturday 6 and Monday 8 February (no Sunday)"
+   },
+   "usual": "Carnival weekend",
+   "desc": "Electronic music's big Carnival: the neighbouring Ame and Laroc clubs, regulars in the world's top-club rankings, open together for sunset-to-sunrise parties.",
+   "highlights": [
+    "Armin van Buuren, Alesso & Bob Sinclar",
+    "Laroc's sunset main stage",
+    "The electronic Carnival"
+   ],
+   "url": "https://www.ingresse.com/ame-laroc-festival-2027",
+   "commons": "\"Laroc Club\""
+  },
+  {
+   "id": "universo-paralello",
+   "name": "Universo Paralello",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Ituberá, BA",
+   "cc": "BR",
+   "venue": "Praia de Pratigi",
+   "lat": -13.73,
+   "lon": -38.98,
+   "since": 2000,
+   "every": "2 years",
+   "next": {
+    "start": "2026-12-27",
+    "end": "2027-01-04",
+    "status": "confirmed",
+    "note": "19th edition; tickets reported sold out"
+   },
+   "usual": "Around New Year's Eve, roughly every two years",
+   "desc": "Brazil's most famous psytrance and alternative-culture festival: nine days of music on a palm-lined Bahia beach over New Year's, created by DJ Swarup, Alok's father.",
+   "highlights": [
+    "Seven stages by the sea",
+    "Astrix, Infected Mushroom & Vini Vici",
+    "New Year's Eve on the beach"
+   ],
+   "url": "https://universoparalello.org",
+   "wiki": "pt:Universo Paralello",
+   "commons": "\"Universo Paralello\""
+  },
+  {
+   "id": "warung-day",
+   "name": "Warung Day Festival",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Curitiba, PR",
+   "cc": "BR",
+   "venue": "Pedreira Paulo Leminski",
+   "lat": -25.387,
+   "lon": -49.276,
+   "since": 2014,
+   "every": "year",
+   "next": {
+    "start": "2027-05",
+    "status": "uncertain",
+    "note": "Not announced by the organisers: listings say 2 May, but House Mag expects it to move to the second half of the year"
+   },
+   "usual": "April or May",
+   "desc": "The open-air festival of Warung, the legendary Itajaí beach club: around 12 hours of house and techno in a former quarry in Curitiba.",
+   "highlights": [
+    "Quarry amphitheatre",
+    "House & techno legends",
+    "Warung's heritage"
+   ],
+   "url": "https://warungdayfestival.com.br",
+   "commons": [
+    "\"Warung Day Festival\"",
+    "\"Pedreira Paulo Leminski\""
+   ],
+   "photo_caption": "Pedreira Paulo Leminski, the festival's venue"
+  },
+  {
+   "id": "circoloco-brasil",
+   "name": "Circoloco Brasil",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Indaiatuba, SP",
+   "cc": "BR",
+   "venue": "Autódromo Capuava (2025)",
+   "lat": -23.09,
+   "lon": -47.22,
+   "next": {
+    "start": "2027-11",
+    "status": "uncertain",
+    "note": "No 2027 edition announced. The last one found was 15 November 2025; November is only a placeholder"
+   },
+   "usual": "No fixed date (last held in November 2025)",
+   "desc": "Ibiza's most famous Monday party in Brazil: it came back in 2025 after six years away, with Seth Troxler, PAWSA, Chris Stussy and Carlita.",
+   "highlights": [
+    "The DC-10 spirit in Brazil",
+    "House music heavyweights",
+    "16:00 to 04:00"
+   ],
+   "url": "https://circolocoibiza.com",
+   "commons": [
+    "Circoloco Ibiza",
+    "\"DC-10\" Ibiza"
+   ],
+   "photo_skip": "Douglas|McDonnell|aircraft|airline|KLM|airport",
+   "photo_caption": "Circoloco and DC-10 in Ibiza"
+  },
+  {
+   "id": "zamna-brasil",
+   "name": "Zamna Brasil",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Valinhos, SP",
+   "cc": "BR",
+   "venue": "Laroc Club (2024–25)",
+   "lat": -23.02,
+   "lon": -46.98,
+   "next": {
+    "start": "2027-04",
+    "status": "uncertain",
+    "note": "No 2027 edition announced. The last one found was 19 April 2025; April is only a placeholder"
+   },
+   "usual": "No fixed date (April in 2024 and 2025)",
+   "desc": "The Brazilian edition of Tulum's jungle festival, held at Laroc: melodic techno and house with the brand's Mayan-inspired staging.",
+   "highlights": [
+    "Tulum's jungle staging",
+    "Melodic techno & house",
+    "Sunset to sunrise"
+   ],
+   "url": "https://zamnafestival.com/events",
+   "commons": "\"Zamna\" festival Tulum"
+  },
+  {
+   "id": "day-zero-brasil",
+   "name": "Day Zero Brasil",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "São Miguel dos Milagres, AL",
+   "cc": "BR",
+   "venue": "Beach and palm groves",
+   "lat": -9.265,
+   "lon": -35.37,
+   "since": 2026,
+   "every": "year",
+   "next": {
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "status": "expected",
+    "note": "Date from ticket and listing sites (16:00 start), not from an organiser announcement — check before travelling"
+   },
+   "usual": "Early January",
+   "desc": "Damian Lazarus's Tulum ritual on the Alagoas coast. The first Brazilian edition, in January 2026, had Black Coffee, Honey Dijon and Vintage Culture.",
+   "highlights": [
+    "Second edition",
+    "Sunset to sunrise",
+    "Alagoas' “Coast of Miracles”"
+   ],
+   "url": "https://dayzerofestival.com",
+   "commons": [
+    "\"São Miguel dos Milagres\" praia"
+   ],
+   "photo_caption": "São Miguel dos Milagres, where the party takes place"
+  },
+  {
+   "id": "zamna-tulum",
+   "name": "Zamna Festival Tulum",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Tulum",
+   "cc": "MX",
+   "venue": "UX Arena, Chemuyil",
+   "lat": 20.35,
+   "lon": -87.36,
+   "since": 2017,
+   "every": "year",
+   "next": {
+    "start": "2026-12-31",
+    "end": "2027-01-10",
+    "status": "confirmed",
+    "note": "Six separate nights: 31 Dec, 2, 4, 6, 8 and 10 Jan. Anyma's ÆDEN is on 4 Jan"
+   },
+   "usual": "New Year's to mid-January",
+   "desc": "The festival that made Tulum a world capital of electronic music: all-night parties in the jungle with giant staging. This is the 10th anniversary season.",
+   "highlights": [
+    "Anyma on 4 January",
+    "10th anniversary",
+    "Jungle all-nighters"
+   ],
+   "url": "https://zamnafestival.com/events",
+   "commons": "\"Zamna\" festival Tulum"
+  },
+  {
+   "id": "day-zero-tulum",
+   "name": "Day Zero Tulum",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Tulum",
+   "cc": "MX",
+   "venue": "Jungle outside Tulum",
+   "lat": 20.21,
+   "lon": -87.46,
+   "since": 2012,
+   "every": "year",
+   "next": {
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "status": "confirmed"
+   },
+   "usual": "Second weekend of January",
+   "desc": "Damian Lazarus's one-night ritual in the Mayan jungle, from sunset to a sunrise set. Theme for 2027: “Begin Again”.",
+   "highlights": [
+    "One night, sunset to sunrise",
+    "30 artists, 3 stages",
+    "Vintage Culture on the bill"
+   ],
+   "url": "https://dayzerofestival.com",
+   "commons": [
+    "\"Day Zero\" Tulum",
+    "\"Damian Lazarus\""
+   ]
+  },
+  {
+   "id": "circoloco-nyd",
+   "name": "Circoloco — New Year's Day at DC-10",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Ibiza",
+   "cc": "ES",
+   "venue": "DC-10",
+   "lat": 38.877,
+   "lon": 1.39,
+   "since": 1999,
+   "every": "year",
+   "next": {
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "status": "confirmed",
+    "note": "14 hours: 16:00 to 06:00"
+   },
+   "usual": "New Year's Day",
+   "desc": "The one winter date of Ibiza's most famous party: a 14-hour marathon at DC-10, next to the airport runway where Circoloco was born in 1999.",
+   "highlights": [
+    "14-hour marathon",
+    "The original DC-10 terrace",
+    "Only winter date"
+   ],
+   "url": "https://circolocoibiza.com",
+   "wiki": "en:Circoloco",
+   "commons": [
+    "Circoloco Ibiza",
+    "\"DC-10\" Ibiza"
+   ],
+   "photo_skip": "Douglas|McDonnell|aircraft|airline|KLM|airport"
+  },
+  {
+   "id": "circoloco-ibiza",
+   "name": "Circoloco Ibiza — season opening",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Ibiza",
+   "cc": "ES",
+   "venue": "DC-10",
+   "lat": 38.877,
+   "lon": 1.39,
+   "since": 1999,
+   "every": "year",
+   "next": {
+    "start": "2027-04",
+    "status": "expected",
+    "note": "2027 season not announced yet; in 2026 it opened on Monday 27 April"
+   },
+   "usual": "Mondays, late April to mid-October",
+   "desc": "The legendary Monday party at DC-10: raw house and techno on the terrace and garden, every week all summer. The opening is one of the biggest days of the Ibiza calendar.",
+   "highlights": [
+    "Every Monday all summer",
+    "Terrace & garden",
+    "House and techno royalty"
+   ],
+   "url": "https://circolocoibiza.com",
+   "wiki": "en:DC10 (nightclub)",
+   "commons": [
+    "\"DC-10\" Ibiza",
+    "Circoloco Ibiza"
+   ],
+   "photo_skip": "Douglas|McDonnell|aircraft|airline|KLM|airport"
+  },
+  {
+   "id": "anyma-bogota",
+   "name": "Anyma presents ÆDEN — Bogotá",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Bogotá",
+   "cc": "CO",
+   "venue": "Parque Simón Bolívar",
+   "lat": 4.658,
+   "lon": -74.094,
+   "next": {
+    "start": "2027-01-30",
+    "end": "2027-01-30",
+    "status": "confirmed",
+    "note": "The closest announced ÆDEN date to Brazil after the São Paulo show of 23 December 2026"
+   },
+   "usual": "One-off date",
+   "desc": "Anyma's first show in Colombia: ÆDEN, the audiovisual spectacle he premiered at Coachella 2026, with giant 3D characters and melodic techno.",
+   "highlights": [
+    "First time in Colombia",
+    "Giant 3D visuals",
+    "Open-air park"
+   ],
+   "url": "https://laylo.com/anyma/m/aeden",
+   "wiki": "en:Anyma",
+   "commons": "\"Anyma\" DJ",
+   "once": true
+  },
+  {
+   "id": "anyma-giza",
+   "name": "Anyma — ÆDEN MILLENNIUM at the Pyramids",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Giza",
+   "cc": "EG",
+   "venue": "Great Pyramids of Giza",
+   "lat": 29.976,
+   "lon": 31.133,
+   "next": {
+    "start": "2027-03-19",
+    "end": "2027-03-19",
+    "status": "confirmed",
+    "note": "Two shows: Friday 19 and Friday 26 March 2027",
+    "more": [
+     {
+      "start": "2027-03-26",
+      "end": "2027-03-26"
+     }
+    ]
+   },
+   "usual": "One-off dates",
+   "desc": "Anyma returns to the Great Pyramids with a show built only for Giza, joined on both nights by electronic pioneer Jean-Michel Jarre.",
+   "highlights": [
+    "With Jean-Michel Jarre",
+    "The Pyramids as backdrop",
+    "Unique production"
+   ],
+   "url": "https://laylo.com/anyma/m/aeden",
+   "commons": [
+    "\"Anyma\" DJ",
+    "Giza pyramids night"
+   ],
+   "once": true
+  },
+  {
+   "id": "anyma-munich",
+   "name": "Anyma presents ÆDEN — Munich",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Munich",
+   "cc": "DE",
+   "venue": "Königsplatz",
+   "lat": 48.146,
+   "lon": 11.565,
+   "next": {
+    "start": "2027-06-19",
+    "end": "2027-06-20",
+    "status": "confirmed",
+    "note": "19 June is sold out; 20 June was added as an extra show"
+   },
+   "usual": "One-off dates",
+   "desc": "Anyma's first headline show in Germany, in the open air among the neoclassical temples of Königsplatz.",
+   "highlights": [
+    "German premiere of ÆDEN",
+    "Open air",
+    "Neoclassical square"
+   ],
+   "url": "https://www.muenchen.de/veranstaltungen/konzerte/show/anyma-presents-aeden",
+   "commons": [
+    "\"Anyma\" DJ",
+    "Königsplatz München Konzert"
+   ],
+   "once": true
+  },
+  {
+   "id": "prydz-crssd",
+   "name": "Eric Prydz at CRSSD Festival",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "San Diego",
+   "cc": "US",
+   "venue": "Waterfront Park",
+   "lat": 32.722,
+   "lon": -117.172,
+   "since": 2015,
+   "every": "year",
+   "next": {
+    "start": "2027-03-13",
+    "end": "2027-03-14",
+    "status": "confirmed",
+    "note": "No HOLO show has been announced for 2027 yet"
+   },
+   "usual": "March (and again in autumn)",
+   "desc": "Eric Prydz, the man behind the HOLO hologram shows, leads San Diego's bayside house and techno festival together with Adam Beyer.",
+   "highlights": [
+    "Eric Prydz under his own name",
+    "Adam Beyer",
+    "Waterfront stages"
+   ],
+   "url": "https://www.songkick.com/artists/315347-eric-prydz",
+   "wiki": "en:Eric Prydz",
+   "commons": "\"Eric Prydz\""
+  },
+  {
+   "id": "ultra-miami",
+   "name": "Ultra Music Festival",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Miami",
+   "cc": "US",
+   "venue": "Bayfront Park",
+   "lat": 25.775,
+   "lon": -80.186,
+   "since": 1999,
+   "every": "year",
+   "next": {
+    "start": "2027-03-26",
+    "end": "2027-03-28",
+    "status": "confirmed",
+    "note": "Eric Prydz plays as Cirez D, back-to-back with Boris Brejcha"
+   },
+   "usual": "Last weekend of March",
+   "desc": "The festival that opens the season: three days by Biscayne Bay to close Miami Music Week, where the year's big tracks and shows are first heard.",
+   "highlights": [
+    "Calvin Harris & Martin Garrix",
+    "Cirez D b2b Boris Brejcha",
+    "Ends Miami Music Week"
+   ],
+   "url": "https://ultramusicfestival.com",
+   "wiki": "en:Ultra Music Festival",
+   "commons": "\"Ultra Music Festival\" Miami"
+  },
+  {
+   "id": "time-warp",
+   "name": "Time Warp",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Mannheim",
+   "cc": "DE",
+   "venue": "Maimarkthalle",
+   "lat": 49.465,
+   "lon": 8.522,
+   "since": 1994,
+   "every": "year",
+   "next": {
+    "start": "2027-04-03",
+    "end": "2027-04-04",
+    "status": "confirmed",
+    "note": "Saturday 19:00 to Sunday 14:00"
+   },
+   "usual": "Early spring",
+   "desc": "Techno's most respected indoor rave: a marathon of about 19 hours across five floors, famous for its lighting and ceiling installations.",
+   "highlights": [
+    "Sven Väth, Nina Kraviz & Charlotte de Witte",
+    "Five floors",
+    "About 19 hours non-stop"
+   ],
+   "url": "https://www.time-warp.de/",
+   "wiki": "en:Time Warp (event)",
+   "commons": "\"Time Warp\" Mannheim"
+  },
+  {
+   "id": "edc-las-vegas",
+   "name": "EDC Las Vegas",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Las Vegas",
+   "cc": "US",
+   "venue": "Las Vegas Motor Speedway",
+   "lat": 36.272,
+   "lon": -115.01,
+   "since": 1997,
+   "every": "year",
+   "next": {
+    "start": "2027-05-14",
+    "end": "2027-05-16",
+    "status": "confirmed",
+    "note": "First time with two weekends: EDC Dusk 14–16 May, EDC Dawn 21–23 May",
+    "more": [
+     {
+      "start": "2027-05-21",
+      "end": "2027-05-23"
+     }
+    ]
+   },
+   "usual": "Mid-May",
+   "desc": "Electric Daisy Carnival, North America's biggest electronic festival: a neon city with funfair rides, fireworks and giant stages, from dusk to dawn on a racetrack.",
+   "highlights": [
+    "Two weekends for the first time",
+    "Funfair & fireworks",
+    "Dusk till dawn"
+   ],
+   "url": "https://lasvegas.edc.com",
+   "wiki": "en:Electric Daisy Carnival",
+   "commons": "\"Electric Daisy Carnival\" Las Vegas"
+  },
+  {
+   "id": "movement-detroit",
+   "name": "Movement Detroit",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Detroit",
+   "cc": "US",
+   "venue": "Hart Plaza",
+   "lat": 42.328,
+   "lon": -83.044,
+   "since": 2000,
+   "every": "year",
+   "next": {
+    "start": "2027-05-29",
+    "end": "2027-05-31",
+    "status": "confirmed"
+   },
+   "usual": "Memorial Day weekend (late May)",
+   "desc": "Techno in the city that invented it: three days by the Detroit River where the genre's founders share the bill with today's stars.",
+   "highlights": [
+    "Birthplace of techno",
+    "Richie Hawtin & Kevin Saunderson",
+    "Riverside plaza"
+   ],
+   "url": "https://movementfestival.com",
+   "wiki": "en:Movement Electronic Music Festival",
+   "commons": [
+    "\"Detroit Electronic Music Festival\"",
+    "\"Movement\" festival Detroit Hart Plaza"
+   ]
+  },
+  {
+   "id": "sonar",
+   "name": "Sónar",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Barcelona",
+   "cc": "ES",
+   "venue": "Seafront & Fira Gran Via",
+   "lat": 41.38,
+   "lon": 2.19,
+   "since": 1994,
+   "every": "year",
+   "next": {
+    "start": "2027-06-17",
+    "end": "2027-06-19",
+    "status": "confirmed",
+    "note": "Relaunched format, with Sónar by Day back in the centre"
+   },
+   "usual": "Mid-June",
+   "desc": "Barcelona's festival of advanced music: cutting-edge electronic acts by day and huge club halls by night, mixed with digital art and technology.",
+   "highlights": [
+    "Carl Cox & Peggy Gou",
+    "Sónar by Day / by Night",
+    "Digital art"
+   ],
+   "url": "https://sonar.es",
+   "wiki": "en:Sónar",
+   "commons": "\"Sónar\" festival Barcelona"
+  },
+  {
+   "id": "defqon1",
+   "name": "Defqon.1",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Biddinghuizen",
+   "cc": "NL",
+   "venue": "Walibi Holland",
+   "lat": 52.44,
+   "lon": 5.765,
+   "since": 2003,
+   "every": "year",
+   "next": {
+    "start": "2027-06-24",
+    "end": "2027-06-27",
+    "status": "confirmed",
+    "note": "Sold out, with an official waiting list; the 2026 edition was cancelled because of extreme heat"
+   },
+   "usual": "Late June",
+   "desc": "The world's biggest hardstyle festival: four days of harder styles, colour-coded stages and the spectacular Saturday-night Endshow.",
+   "highlights": [
+    "Hardstyle's holy ground",
+    "The Endshow",
+    "Four-day camping"
+   ],
+   "url": "https://www.q-dance.com",
+   "wiki": "en:Defqon.1 Festival",
+   "commons": "\"Defqon.1\""
+  },
+  {
+   "id": "kappa-futur",
+   "name": "Kappa FuturFestival",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Turin",
+   "cc": "IT",
+   "venue": "Parco Dora",
+   "lat": 45.09,
+   "lon": 7.667,
+   "since": 2012,
+   "every": "year",
+   "next": {
+    "start": "2027-07-02",
+    "end": "2027-07-04",
+    "status": "confirmed"
+   },
+   "usual": "First weekend of July",
+   "desc": "Italy's top techno and house festival, noon to midnight under the steel skeleton of a former Fiat ironworks district.",
+   "highlights": [
+    "Skrillex, Solomun & Alok",
+    "Post-industrial park",
+    "Noon to midnight"
+   ],
+   "url": "https://www.kappafuturfestival.it/en",
+   "wiki": "it:Kappa FuturFestival",
+   "commons": [
+    "\"Kappa FuturFestival\"",
+    "\"Parco Dora\" Torino"
+   ]
+  },
+  {
+   "id": "awakenings",
+   "name": "Awakenings Festival",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Hilvarenbeek",
+   "cc": "NL",
+   "venue": "Beekse Bergen",
+   "lat": 51.52,
+   "lon": 5.12,
+   "since": 1997,
+   "every": "year",
+   "next": {
+    "start": "2027-07-09",
+    "end": "2027-07-11",
+    "status": "confirmed",
+    "note": "30th anniversary year"
+   },
+   "usual": "Early to mid-July",
+   "desc": "The Netherlands' techno institution: three days and massive open-air stages for the biggest names in the genre.",
+   "highlights": [
+    "Charlotte de Witte & Adam Beyer",
+    "30 years of Awakenings",
+    "Pure techno"
+   ],
+   "url": "https://www.awakenings.com",
+   "wiki": "en:Awakenings (festival)",
+   "commons": "Awakenings techno festival"
+  },
+  {
+   "id": "tomorrowland",
+   "name": "Tomorrowland",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Boom",
+   "cc": "BE",
+   "venue": "De Schorre",
+   "lat": 51.091,
+   "lon": 4.384,
+   "since": 2005,
+   "every": "year",
+   "next": {
+    "start": "2027-07-16",
+    "end": "2027-07-18",
+    "status": "confirmed",
+    "note": "Two weekends: 16–18 and 23–25 July 2027. Ticket sales start in January",
+    "more": [
+     {
+      "start": "2027-07-23",
+      "end": "2027-07-25"
+     }
+    ]
+   },
+   "usual": "Second half of July, two weekends",
+   "desc": "The most famous electronic festival on Earth: hundreds of thousands of fans from some 200 countries, flags everywhere and a new storybook main stage each year.",
+   "highlights": [
+    "A new main stage every year",
+    "Two weekends",
+    "DreamVille"
+   ],
+   "url": "https://www.tomorrowland.com",
+   "wiki": "en:Tomorrowland (festival)",
+   "commons": "Tomorrowland Boom mainstage"
+  },
+  {
+   "id": "untold",
+   "name": "UNTOLD",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Cluj-Napoca",
+   "cc": "RO",
+   "venue": "Cluj Arena",
+   "lat": 46.768,
+   "lon": 23.572,
+   "since": 2015,
+   "every": "year",
+   "next": {
+    "start": "2027-08-05",
+    "end": "2027-08-08",
+    "status": "confirmed",
+    "note": "“Star Edition”"
+   },
+   "usual": "Early August",
+   "desc": "One of Europe's largest festivals, with more than 500,000 visits over four days in the heart of Transylvania.",
+   "highlights": [
+    "Transylvania setting",
+    "Stadium main stage",
+    "DJ Snake & Boris Brejcha"
+   ],
+   "url": "https://untold.com",
+   "wiki": "en:Untold Festival",
+   "commons": "\"Untold Festival\" Cluj"
+  },
+  {
+   "id": "creamfields",
+   "name": "Creamfields",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Daresbury, Cheshire",
+   "cc": "GB",
+   "venue": "Daresbury Estate",
+   "lat": 53.34,
+   "lon": -2.63,
+   "since": 1998,
+   "every": "year",
+   "next": {
+    "start": "2027-08-26",
+    "end": "2027-08-29",
+    "status": "confirmed"
+   },
+   "usual": "Late August",
+   "desc": "Britain's biggest dance-music festival, born from Liverpool's legendary Cream club: four days, giant stages and all-night arenas.",
+   "highlights": [
+    "The Prodigy & David Guetta",
+    "New 20,000-capacity stage",
+    "Born from Cream, Liverpool"
+   ],
+   "url": "https://creamfields.com",
+   "wiki": "en:Creamfields",
+   "commons": "Creamfields Daresbury"
+  },
+  {
+   "id": "ade",
+   "name": "Amsterdam Dance Event (ADE)",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Amsterdam",
+   "cc": "NL",
+   "venue": "Clubs and venues across the city",
+   "lat": 52.373,
+   "lon": 4.9,
+   "since": 1996,
+   "every": "year",
+   "next": {
+    "start": "2027-10-20",
+    "end": "2027-10-24",
+    "status": "confirmed"
+   },
+   "usual": "Third week of October",
+   "desc": "The whole electronic scene in one city: five days, close to 4,000 artists in venues all over Amsterdam, and the industry's main conference by day.",
+   "highlights": [
+    "Nearly 4,000 artists",
+    "City-wide parties",
+    "Industry conference"
+   ],
+   "url": "https://www.amsterdam-dance-event.nl",
+   "wiki": "en:Amsterdam Dance Event",
+   "commons": "\"Amsterdam Dance Event\""
+  },
+  {
+   "id": "tomorrowland-thailand",
+   "name": "Tomorrowland Thailand",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Pattaya",
+   "cc": "TH",
+   "venue": "Wisdom Valley",
+   "lat": 12.92,
+   "lon": 101.03,
+   "since": 2026,
+   "every": "year",
+   "next": {
+    "start": "2027-12-10",
+    "end": "2027-12-12",
+    "status": "confirmed",
+    "note": "A second weekend is being considered"
+   },
+   "usual": "Mid-December",
+   "desc": "Tomorrowland's full-scale Asian edition, back for its second year after a sold-out debut with 150,000 admissions.",
+   "highlights": [
+    "Second edition ever",
+    "Near Bangkok",
+    "Full-size main stage"
+   ],
+   "url": "https://thailand.tomorrowland.com",
+   "commons": "Tomorrowland festival stage",
+   "photo_caption": "Tomorrowland, the original festival in Belgium",
+   "photo_skip": "Disney|Space_Mountain|Anaheim|Magic_Kingdom"
   }
- ]
+ ],
+ "checked_cats": {
+  "edm": "2026-12-24"
+ }
 }

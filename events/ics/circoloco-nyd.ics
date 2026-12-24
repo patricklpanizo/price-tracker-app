@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:circoloco-nyd-2027-01-01@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Circoloco — New Year's Day at DC-10
+LOCATION:DC-10\, Ibiza
+DESCRIPTION:The one winter date of Ibiza's most famous party: a 14-hour ma
+ rathon at DC-10\, next to the airport runway where Circoloco was born in 
+ 1999.\n\nDates confirmed by the organisers.\n\n14 hours: 16:00 to 06:00\n
+ \nUsually: New Year's Day\n\nhttps://circolocoibiza.com
+URL:https://circolocoibiza.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Circoloco — New Year's Day at DC-10 in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Circoloco — New Year's Day at DC-10 tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tomorrowland-2027-07-16@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:Tomorrowland
+LOCATION:De Schorre\, Boom
+DESCRIPTION:The most famous electronic festival on Earth: hundreds of thou
+ sands of fans from some 200 countries\, flags everywhere and a new storyb
+ ook main stage each year.\n\nDates confirmed by the organisers.\n\nTwo we
+ ekends: 16–18 and 23–25 July 2027. Ticket sales start in January\n\nU
+ sually: Second half of July\, two weekends\n\nhttps://www.tomorrowland.co
+ m
+URL:https://www.tomorrowland.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Tomorrowland in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrowland tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tomorrowland-2027-07-23@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:Tomorrowland
+LOCATION:De Schorre\, Boom
+DESCRIPTION:The most famous electronic festival on Earth: hundreds of thou
+ sands of fans from some 200 countries\, flags everywhere and a new storyb
+ ook main stage each year.\n\nDates confirmed by the organisers.\n\nTwo we
+ ekends: 16–18 and 23–25 July 2027. Ticket sales start in January\n\nU
+ sually: Second half of July\, two weekends\n\nhttps://www.tomorrowland.co
+ m
+URL:https://www.tomorrowland.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Tomorrowland in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrowland tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

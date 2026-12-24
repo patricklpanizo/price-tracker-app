@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anyma-munich-2027-06-19@events.tracker-app
+DTSTAMP:20261224T170416Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:Anyma presents ÆDEN — Munich
+LOCATION:Königsplatz\, Munich
+DESCRIPTION:Anyma's first headline show in Germany\, in the open air among
+  the neoclassical temples of Königsplatz.\n\nDates confirmed by the orga
+ nisers.\n\n19 June is sold out\; 20 June was added as an extra show\n\nUs
+ ually: One-off dates\n\nhttps://www.muenchen.de/veranstaltungen/konzerte/
+ show/anyma-presents-aeden
+URL:https://www.muenchen.de/veranstaltungen/konzerte/show/anyma-presents-a
+ eden
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Anyma presents ÆDEN — Munich in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Anyma presents ÆDEN — Munich tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
