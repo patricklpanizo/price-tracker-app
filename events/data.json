@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:29+00:00",
+ "generated_at": "2026-12-24T17:34+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -3718,7 +3718,48 @@
    ],
    "photo_caption": "Techno stars who have played Time Warp",
    "photo_skip": "Rocky|horror|musical|Tim_Curry",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/V%C3%A4th_0047.jpg/1280px-V%C3%A4th_0047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1247,
+     "credit": "SvenVaeth",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:V%C3%A4th_0047.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sven_V%C3%A4th_01.jpg/1280px-Sven_V%C3%A4th_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1200,
+     "credit": "Krd",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_01.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sven_V%C3%A4th_%2852%29.JPG/1280px-Sven_V%C3%A4th_%2852%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "User:JoeJoeJoe93",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_(52).JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Sven_V%C3%A4th_%2844%29.JPG/1280px-Sven_V%C3%A4th_%2844%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "User:JoeJoeJoe93",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_(44).JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sven_V%C3%A4th_%2843%29.JPG/1280px-Sven_V%C3%A4th_%2843%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "User:JoeJoeJoe93",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_(43).JPG"
+    }
+   ],
    "ics": "events/ics/time-warp-brasil.ics"
   },
   {
@@ -4192,7 +4233,48 @@
     "Tulum jungle"
    ],
    "photo_caption": "Tulum and its Mayan surroundings",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Altar_Bells_of_St._Damian_of_Molokai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 900,
+     "credit": "JakobLazarus",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Altar_Bells_of_St._Damian_of_Molokai.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Georgian_-_Benediction_Cross_-_Walters_61141_-_Back.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141_-_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1548,
+     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141_-_Back.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Georgian_-_Benediction_Cross_-_Walters_61141.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1548,
+     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_E.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1371,
+     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_E.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_F.jpg/1280px-Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1371,
+     "credit": "Georgian\nAnonymous (Greek artist)Unknown author\n\nPatriarch Domenti IV (Georgian,",
+     "license": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Georgian_-_Benediction_Cross_-_Walters_61141_-_Detail_F.jpg"
+    }
+   ],
    "ics": "events/ics/day-zero-tulum.ics"
   },
   {
@@ -4398,7 +4480,48 @@
    ],
    "once": true,
    "photo_caption": "The Pyramids of Giza and Anyma's shows",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Anyma_-_Las_Vegas_Sphere%2C_2024.jpg/1280px-Anyma_-_Las_Vegas_Sphere%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1500,
+     "credit": "ObAnyma",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Anyma_-_Las_Vegas_Sphere,_2024.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Anyma_-_Las_Vegas_Sphere%2C_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1600,
+     "credit": "ObAnyma",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Anyma_-_Las_Vegas_Sphere,_2024_(cropped).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/ANYMA_%2854239508567%29.jpg/1280px-ANYMA_%2854239508567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 962,
+     "credit": "Steve Jurvetson from Los Altos, USA",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:ANYMA_(54239508567).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Giza_Pyramids_10.JPG/1280px-Giza_Pyramids_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Waelfouda",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_10.JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Pyramid_of_Giza_at_night_-_panoramio.jpg/1280px-Pyramid_of_Giza_at_night_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "David Broad",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Giza_at_night_-_panoramio.jpg"
+    }
+   ],
    "ics": "events/ics/anyma-giza.ics"
   },
   {
@@ -4998,18 +5121,49 @@
    "wiki": "it:Kappa FuturFestival",
    "commons": [
     "\"Kappa Futur Festival\"",
-    "Parco Dora Torino",
-    "Parco Dora"
+    "Parco Dora Torino"
    ],
    "photo_caption": "The festival and Parco Dora, its venue",
    "photos": [
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kappa_Futur_Festival_2025_-_Futur_Stage.jpg/1280px-Kappa_Futur_Festival_2025_-_Futur_Stage.jpg?utm_source=it.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kappa_Futur_Festival_2025_-_Esibizione_di_Boris_Brejcha.jpg/1280px-Kappa_Futur_Festival_2025_-_Esibizione_di_Boris_Brejcha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
      "credit": "MadBob",
      "license": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Futur_Stage.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Esibizione_di_Boris_Brejcha.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kappa_Futur_Festival_2025_-_Esibizione_di_Kevin_de_Vries.jpg/1280px-Kappa_Futur_Festival_2025_-_Esibizione_di_Kevin_de_Vries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "MadBob",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Esibizione_di_Kevin_de_Vries.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kappa_Futur_Festival_2025_-_Esibizione_di_Carl_Cox.jpg/1280px-Kappa_Futur_Festival_2025_-_Esibizione_di_Carl_Cox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "MadBob",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Esibizione_di_Carl_Cox.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kappa_Futur_Festival_2025_-_Voyager_Stage_e_Stands.jpg/1280px-Kappa_Futur_Festival_2025_-_Voyager_Stage_e_Stands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "MadBob",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Voyager_Stage_e_Stands.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kappa_Futur_Festival_2025_-_Voyager_Stage.jpg/1280px-Kappa_Futur_Festival_2025_-_Voyager_Stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "MadBob",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Voyager_Stage.jpg"
     }
    ],
    "ics": "events/ics/kappa-futur.ics"
@@ -5277,7 +5431,32 @@
     "Creamfields festival"
    ],
    "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Farm_track_skirts_Creamfields_site_near_Outer_Wood_-_geograph.org.uk_-_4141329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 900,
+     "credit": "Raymond Knapman",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Farm_track_skirts_Creamfields_site_near_Outer_Wood_-_geograph.org.uk_-_4141329.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bob_Rifo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1517,
+     "credit": "Jared Wiltshire",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Bob_Rifo.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Luisnievacream.jpj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 800,
+     "credit": "Lucianobenz",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Luisnievacream.jpj.jpg"
+    }
+   ],
    "ics": "events/ics/creamfields.ics"
   },
   {
@@ -5310,49 +5489,51 @@
    "wiki": "en:Amsterdam Dance Event",
    "commons": [
     "\"Amsterdam Dance Event\"",
-    "Amsterdam Dance Event DJ"
+    "Amsterdam Dance Event DJ",
+    "Gashouder Amsterdam techno"
    ],
-   "photo_skip": "Ade-info",
+   "photo_skip": "Ade-info|MDMA|Pill|Pil_|soundsystem|AKG|Kings",
+   "photo_caption": "Club nights in Amsterdam",
    "photos": [
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Jack_O%27Kings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jonathan_Mendelsohn_ADE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 1198,
-     "credit": "CallistoGB",
+     "h": 978,
+     "credit": "Ss279",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Jack_O%27Kings.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Mendelsohn_ADE.png"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/DJ_AKG_with_Laurent_Garnier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/D%27Amico_%26_Valax%2C_ADE_2019a.jpg/1280px-D%27Amico_%26_Valax%2C_ADE_2019a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "Damicoandvalax",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:D%27Amico_%26_Valax,_ADE_2019a.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/D%27Amico_%26_Valax%2C_ADE_2019.jpg/1280px-D%27Amico_%26_Valax%2C_ADE_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "damicoandvalax",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:D%27Amico_%26_Valax,_ADE_2019.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Herman_Olvik_Red_Carpet.jpg/1280px-Herman_Olvik_Red_Carpet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 1200,
-     "credit": "Djakg",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:DJ_AKG_with_Laurent_Garnier.jpg"
+     "credit": "Max Van Aalst",
+     "license": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Herman_Olvik_Red_Carpet.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Frenchcore_soundsystem.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Big_Day_Out_%288392285402%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
-     "h": 1695,
-     "credit": "Hardcontributor",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Frenchcore_soundsystem.png"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Yellow_ADE_Pill_warning_-_MDMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 1698,
-     "credit": "Unity",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Yellow_ADE_Pill_warning_-_MDMA.jpg"
-    },
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Gele_ADE_XTV_Pil_waarschuwing_MDMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 1698,
-     "credit": "Unity",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Gele_ADE_XTV_Pil_waarschuwing_MDMA.jpg"
+     "h": 800,
+     "credit": "Eva Rinaldi",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Big_Day_Out_(8392285402).jpg"
     }
    ],
    "ics": "events/ics/ade.ics"
