@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:19+00:00",
+ "generated_at": "2026-12-24T17:27+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -3578,7 +3578,13 @@
    ],
    "url": "https://brasil.tomorrowland.com",
    "wiki": "en:Tomorrowland (festival)",
-   "commons": "\"Tomorrowland\" Brasil Itu",
+   "commons": [
+    "\"Tomorrowland Brasil\"",
+    "\"Tomorrowland Brazil\"",
+    "Tomorrowland mainstage"
+   ],
+   "photo_skip": "palco_principal|Disney|Space_Mountain|Anaheim|Magic_Kingdom|Shanghai",
+   "photo_caption": "Tomorrowland (some photos are from the original festival in Belgium)",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tomorrowland_venue.jpg/1280px-Tomorrowland_venue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3589,36 +3595,36 @@
      "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_venue.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Tomorrowland_palco_principal_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Tomorrowland_open-start_29juillet2018_mainstage_%28cropped%29.jpg/1280px-Tomorrowland_open-start_29juillet2018_mainstage_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 503,
-     "credit": "Ossila",
+     "h": 803,
+     "credit": "Arroser",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_palco_principal_2008.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_open-start_29juillet2018_mainstage_(cropped).jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Tomorrowland_palco_principal_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tomorrowland_mainstage_2019_%28cropped%29.jpg/1280px-Tomorrowland_mainstage_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 898,
-     "credit": "Ossila",
+     "h": 707,
+     "credit": "Arroser",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_palco_principal_2007.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_mainstage_2019_(cropped).jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Tomorrowland_palco_principal_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tomorrowland_main_stage_30juillet_2017.jpg/1280px-Tomorrowland_main_stage_30juillet_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 900,
-     "credit": "Ossila",
+     "credit": "Arroser",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_palco_principal_2006.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_main_stage_30juillet_2017.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tomorrowland_palco_principal_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Tomorrowland_hugel_2018_dragon.jpg/1280px-Tomorrowland_hugel_2018_dragon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 896,
-     "credit": "Ossila",
+     "h": 900,
+     "credit": "Arroser",
      "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_palco_principal_2005.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_hugel_2018_dragon.jpg"
     }
    ],
    "ics": "events/ics/tomorrowland-brasil.ics"
@@ -3653,9 +3659,29 @@
    "url": "https://www.ingresse.com/so-track-boa-2027/",
    "commons": [
     "\"Só Track Boa\"",
-    "\"Vintage Culture\" DJ"
+    "\"Vintage Culture\"",
+    "Lollapalooza Interlagos palco"
    ],
-   "photos": [],
+   "photo_skip": "vintage_culture_(of|and)|museum",
+   "photo_caption": "Interlagos racetrack on a festival day, where the 2026 edition was held",
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg/1280px-Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 2131,
+     "credit": "Pablo Diego from Pará de Minas, MG, Brazil",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vintage_Culture_-_House_Paradise_2024-04-30_(53693905125).jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Vintage_Culture_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1200,
+     "credit": "Deezrt",
+     "license": "CC BY-SA 2.5",
+     "page": "https://commons.wikimedia.org/wiki/File:Vintage_Culture_in_2026.jpg"
+    }
+   ],
    "ics": "events/ics/so-track-boa.ics"
   },
   {
@@ -3686,8 +3712,12 @@
     "Signature light design"
    ],
    "url": "https://www.time-warp.de/brasil/info/",
-   "commons": "\"Time Warp\" techno",
-   "photo_caption": "Time Warp, the original festival in Germany",
+   "commons": [
+    "\"Time Warp\" Mannheim",
+    "\"Time Warp\" DJ",
+    "Sven Väth DJ"
+   ],
+   "photo_caption": "Techno stars who play Time Warp",
    "photo_skip": "Rocky|dance|Tim_Curry|horror|musical",
    "photos": [],
    "ics": "events/ics/time-warp-brasil.ics"
@@ -3778,6 +3808,7 @@
    "url": "https://universoparalello.org",
    "wiki": "pt:Universo Paralello",
    "commons": "\"Universo Paralello\"",
+   "photo_skip": "Yogibogey|Spec_Live",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Universo_Paralello_in_2009.jpg/1280px-Universo_Paralello_in_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3794,22 +3825,6 @@
      "credit": "André Becker Photography",
      "license": "CC BY-SA 3.0",
      "page": "https://commons.wikimedia.org/wiki/File:Coqueiral_praia_de_Pratigi_-_BA.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Spec_Live.jpg/1280px-Spec_Live.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1491,
-     "credit": "User:Danilo Neves",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Spec_Live.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Yogibogeynyc_12-6-2008_4-53-16_AM.jpg/1280px-Yogibogeynyc_12-6-2008_4-53-16_AM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 798,
-     "credit": "rei hardt",
-     "license": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Yogibogeynyc_12-6-2008_4-53-16_AM.jpg"
     }
    ],
    "ics": "events/ics/universo-paralello.ics"
@@ -3842,11 +3857,52 @@
    ],
    "url": "https://warungdayfestival.com.br",
    "commons": [
-    "\"Warung Day Festival\"",
-    "\"Pedreira Paulo Leminski\""
+    "Pedreira Paulo Leminski",
+    "Ópera de Arame Curitiba"
    ],
    "photo_caption": "Pedreira Paulo Leminski, the festival's venue",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg/1280px-Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 440,
+     "credit": "Gustavo L. Simianer Procat from Curitiba - PR, Brasil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pedreira_Paulo_Leminski_-_Curitiba_PR_(5517408663).jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Parque_Pedreira_Paulo_Leminski_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 786,
+     "credit": "enioprado",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Parque_Pedreira_Paulo_Leminski_-_panoramio.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Parque_Pedreira_Paulo_Leminski_-_panoramio_-_enioprado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 780,
+     "credit": "enioprado",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Parque_Pedreira_Paulo_Leminski_-_panoramio_-_enioprado.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg/1280px-Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Isacks1",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/2007maskavo_pedreira3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 801,
+     "credit": "Pratamaskavo",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2007maskavo_pedreira3.jpg"
+    }
+   ],
    "ics": "events/ics/warung-day.ics"
   },
   {
@@ -3917,8 +3973,37 @@
     "Sunset to sunrise"
    ],
    "url": "https://zamnafestival.com/events",
-   "commons": "\"Zamna\" festival Tulum",
-   "photos": [],
+   "commons": [
+    "Zamna Tulum",
+    "Laroc Club"
+   ],
+   "photo_caption": "Laroc Club, where the last editions took place",
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Laroc_Club_2018.jpg/1280px-Laroc_Club_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "AnderNigro",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Laroc_Club_2018.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Laroc_Club_2019.jpg/1280px-Laroc_Club_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Horcoff",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Laroc_Club_2019.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Rooftime_highs_and_lows_laroc_club.jpg/1280px-Rooftime_highs_and_lows_laroc_club.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 675,
+     "credit": "Rooftime",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Rooftime_highs_and_lows_laroc_club.jpg"
+    }
+   ],
    "ics": "events/ics/zamna-brasil.ics"
   },
   {
@@ -4025,8 +4110,54 @@
     "Jungle all-nighters"
    ],
    "url": "https://zamnafestival.com/events",
-   "commons": "\"Zamna\" festival Tulum",
-   "photos": [],
+   "commons": [
+    "Zamna Tulum",
+    "Tulum cenote",
+    "Tulum beach"
+   ],
+   "photo_caption": "Tulum, where the festival takes place",
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maya_ruins_at_Tulum_2023_-_beach.jpg/1280px-Maya_ruins_at_Tulum_2023_-_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Erik Cleves Kristensen",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Maya_ruins_at_Tulum_2023_-_beach.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tulum_Beach_Panorama.jpg/1280px-Tulum_Beach_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 400,
+     "credit": "Eden, Janine and Jim from New York City",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tulum_Beach_Panorama.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mexico_-_beach_by_Tulum%2C_2022.jpg/1280px-Mexico_-_beach_by_Tulum%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Mikkie27",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Mexico_-_beach_by_Tulum,_2022.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tulum_beach_and_huts_below_Mayan_ruins.jpg/1280px-Tulum_beach_and_huts_below_Mayan_ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 837,
+     "credit": "Blair Stirrett",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tulum_beach_and_huts_below_Mayan_ruins.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Tulum_-_God_of_the_Winds_Temple_03.JPG/1280px-Tulum_-_God_of_the_Winds_Temple_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 676,
+     "credit": "Martin Falbisoner",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tulum_-_God_of_the_Winds_Temple_03.JPG"
+    }
+   ],
    "ics": "events/ics/zamna-tulum.ics"
   },
   {
@@ -4057,9 +4188,11 @@
    ],
    "url": "https://dayzerofestival.com",
    "commons": [
-    "\"Day Zero\" Tulum",
-    "\"Damian Lazarus\""
+    "Damian Lazarus",
+    "Tulum ruins",
+    "Tulum jungle"
    ],
+   "photo_caption": "Tulum and its Mayan surroundings",
    "photos": [],
    "ics": "events/ics/day-zero-tulum.ics"
   },
@@ -4260,10 +4393,12 @@
    ],
    "url": "https://laylo.com/anyma/m/aeden",
    "commons": [
-    "\"Anyma\" DJ",
-    "Giza pyramids night"
+    "Anyma Sphere",
+    "Giza pyramids night",
+    "Giza pyramids illuminated"
    ],
    "once": true,
+   "photo_caption": "The Pyramids of Giza and Anyma's shows",
    "photos": [],
    "ics": "events/ics/anyma-giza.ics"
   },
@@ -4298,6 +4433,8 @@
     "Königsplatz München Konzert"
    ],
    "once": true,
+   "photo_skip": "Clapton",
+   "photo_caption": "Königsplatz set up for concerts, and Anyma",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/K%C3%B6nigsplatz_mit_B%C3%BChne_0659.jpg/1280px-K%C3%B6nigsplatz_mit_B%C3%BChne_0659.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4314,14 +4451,6 @@
      "credit": "Henning Schlottmann (User:H-stt)",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigsplatz_mit_B%C3%BChne_0660.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Eric_Clapton_in_concert.jpg/1280px-Eric_Clapton_in_concert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 800,
-     "credit": "Majvdl",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Eric_Clapton_in_concert.jpg"
     }
    ],
    "ics": "events/ics/anyma-munich.ics"
@@ -4406,6 +4535,7 @@
    "url": "https://ultramusicfestival.com",
    "wiki": "en:Ultra Music Festival",
    "commons": "\"Ultra Music Festival\" Miami",
+   "photo_skip": "UMF2018",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ultra_Music_Festival_year_2000.jpg/1280px-Ultra_Music_Festival_year_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4432,20 +4562,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Ultra_Music_Festival_-2_Year_2000.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/UMF2018.png/1280px-UMF2018.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 646,
-     "credit": "User:Eestlane321",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:UMF2018.png"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Swedish_House_Mafia_on_Platform_During_ULTRA_Miami_2018.jpg/1280px-Swedish_House_Mafia_on_Platform_During_ULTRA_Miami_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 1008,
      "credit": "HollywoodAdam78",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Swedish_House_Mafia_on_Platform_During_ULTRA_Miami_2018.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Split%2C_Ultra_Europe_2015_%284%29.jpg/1280px-Split%2C_Ultra_Europe_2015_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Shadster",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Split,_Ultra_Europe_2015_(4).jpg"
     }
    ],
    "ics": "events/ics/ultra-miami.ics"
@@ -4479,8 +4609,56 @@
    ],
    "url": "https://www.time-warp.de/",
    "wiki": "en:Time Warp (event)",
-   "commons": "\"Time Warp\" Mannheim",
-   "photos": [],
+   "commons": [
+    "\"Time Warp\" Mannheim",
+    "\"Time Warp\" DJ",
+    "Sven Väth DJ",
+    "Nina Kraviz"
+   ],
+   "photo_skip": "Rocky|dance|Tim_Curry|horror|musical",
+   "photo_caption": "Techno stars on the Time Warp line-up",
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/V%C3%A4th_0047.jpg/1280px-V%C3%A4th_0047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1247,
+     "credit": "SvenVaeth",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:V%C3%A4th_0047.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sven_V%C3%A4th_01.jpg/1280px-Sven_V%C3%A4th_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1200,
+     "credit": "Krd",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_01.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sven_V%C3%A4th_%2852%29.JPG/1280px-Sven_V%C3%A4th_%2852%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "User:JoeJoeJoe93",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_(52).JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Sven_V%C3%A4th_%2844%29.JPG/1280px-Sven_V%C3%A4th_%2844%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "User:JoeJoeJoe93",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_(44).JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sven_V%C3%A4th_%2843%29.JPG/1280px-Sven_V%C3%A4th_%2843%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "User:JoeJoeJoe93",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sven_V%C3%A4th_(43).JPG"
+    }
+   ],
    "ics": "events/ics/time-warp.ics"
   },
   {
@@ -4743,6 +4921,7 @@
    "url": "https://www.q-dance.com",
    "wiki": "en:Defqon.1 Festival",
    "commons": "\"Defqon.1\"",
+   "photo_skip": "mask",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Defqon.1_2014_Red_stage_with_audience_daytime.jpg/1280px-Defqon.1_2014_Red_stage_with_audience_daytime.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4761,14 +4940,6 @@
      "page": "https://commons.wikimedia.org/wiki/File:Red_Stage_Defqon.1_Weekend_Festival_2022.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Defqon-mask.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 1282,
-     "credit": "Q-dance",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Defqon-mask.png"
-    },
-    {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Defqon1_Red_2023.jpg/1280px-Defqon1_Red_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
      "h": 675,
@@ -4783,6 +4954,14 @@
      "credit": "Wvdp",
      "license": "CC0",
      "page": "https://commons.wikimedia.org/wiki/File:Miss_K8_performing_on_BLACK_stage_at_Defqon1_-_2024-06-27.JPG"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Defqon.1_-_2017_-_Wildstylez_%282%29.jpg/1280px-Defqon.1_-_2017_-_Wildstylez_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Wvdp",
+     "license": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Defqon.1_-_2017_-_Wildstylez_(2).jpg"
     }
    ],
    "ics": "events/ics/defqon1.ics"
@@ -4816,9 +4995,10 @@
    "url": "https://www.kappafuturfestival.it/en",
    "wiki": "it:Kappa FuturFestival",
    "commons": [
-    "\"Kappa FuturFestival\"",
-    "\"Parco Dora\" Torino"
+    "Kappa Futur Festival",
+    "Parco Dora Torino"
    ],
+   "photo_caption": "The festival and Parco Dora, its venue",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kappa_Futur_Festival_2025_-_Futur_Stage.jpg/1280px-Kappa_Futur_Festival_2025_-_Futur_Stage.jpg?utm_source=it.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4861,6 +5041,7 @@
    "url": "https://www.awakenings.com",
    "wiki": "en:Awakenings (festival)",
    "commons": "Awakenings techno festival",
+   "photo_caption": "Awakenings at the Gashouder, its indoor home in Amsterdam",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gashouder%2C_Techno_%28Ank_Kumar%29_03.jpg/1280px-Gashouder%2C_Techno_%28Ank_Kumar%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5087,17 +5268,12 @@
    ],
    "url": "https://creamfields.com",
    "wiki": "en:Creamfields",
-   "commons": "Creamfields Daresbury",
-   "photos": [
-    {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Creamfields_Brasil_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 795,
-     "credit": "Gerardo Lazzari",
-     "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Creamfields_Brasil_2013.jpg"
-    }
+   "commons": [
+    "Creamfields 2",
+    "Creamfields festival"
    ],
+   "photo_skip": "Brasil|Buenos|Argentina|Chile|Peru|Romania",
+   "photos": [],
    "ics": "events/ics/creamfields.ics"
   },
   {
@@ -5128,7 +5304,10 @@
    ],
    "url": "https://www.amsterdam-dance-event.nl",
    "wiki": "en:Amsterdam Dance Event",
-   "commons": "\"Amsterdam Dance Event\"",
+   "commons": [
+    "Amsterdam Dance Event",
+    "\"ADE\" Amsterdam DJ"
+   ],
    "photos": [
     {
      "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ade-info-2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5169,10 +5348,54 @@
     "Full-size main stage"
    ],
    "url": "https://thailand.tomorrowland.com",
-   "commons": "Tomorrowland festival stage",
+   "commons": [
+    "Tomorrowland mainstage",
+    "Tomorrowland Boom"
+   ],
    "photo_caption": "Tomorrowland, the original festival in Belgium",
-   "photo_skip": "Disney|Space_Mountain|Anaheim|Magic_Kingdom",
-   "photos": [],
+   "photo_skip": "Disney|Space_Mountain|Anaheim|Magic_Kingdom|Shanghai|palco_principal",
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tomorrowland_mainstage_yellow_WeekEnd2.jpg/1280px-Tomorrowland_mainstage_yellow_WeekEnd2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Arroser",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_mainstage_yellow_WeekEnd2.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tomorrowland_2019_WeekEnd2_Mainstage_yellow.jpg/1280px-Tomorrowland_2019_WeekEnd2_Mainstage_yellow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Arroser",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_2019_WeekEnd2_Mainstage_yellow.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tomorrowland-mainstage-juillet2019.jpg/1280px-Tomorrowland-mainstage-juillet2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Arroser",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland-mainstage-juillet2019.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tomorrowland_Mainstage_2014.jpg/1280px-Tomorrowland_Mainstage_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 356,
+     "credit": "Fossiy",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_Mainstage_2014.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tomorrowland_Mainstage_close.jpg/1280px-Tomorrowland_Mainstage_close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Arroser",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Tomorrowland_Mainstage_close.jpg"
+    }
+   ],
    "ics": "events/ics/tomorrowland-thailand.ics"
   }
  ]
