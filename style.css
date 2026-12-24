@@ -844,6 +844,9 @@ html.lounge { background: #17100d; }
 .cg-mine { border: 1px solid rgba(201, 162, 94, 0.45); border-radius: 16px; background: linear-gradient(160deg, #5a1b27, #3a131b); padding: 20px 18px 18px; }
 .cg-mine blockquote { margin: 0 0 12px; font: 19px/1.5 var(--serif); white-space: pre-line; overflow-wrap: anywhere; }
 .cg-mine :is(.cg-sign, .cg-missing) { color: #dfc6b8; }
+.cg-mine .cg-price { margin: 10px 0 0; font-size: 14px; color: #dfc6b8; }
+.cg-mine .cg-price strong { color: #fff; }
+.cg-idnote { margin: 12px 0 0; padding: 11px 14px; border-left: 3px solid var(--gold); border-radius: 4px 12px 12px 4px; background: rgba(255, 255, 255, 0.06); font-size: 14px; line-height: 1.5; }
 .cg-divider { text-align: center; margin: 26px 0 0 !important; color: var(--gold); font: italic 16px/1.4 var(--serif); }
 .cg-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .cg-tag { padding: 6px 11px; border-radius: 999px; background: rgba(201, 162, 94, 0.2); font-size: 14px; font-weight: 600; }

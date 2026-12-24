@@ -16,7 +16,7 @@ window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, no
   const levelOf = c => STRENGTHS.indexOf(infoOf(c).strength) + 1;   // 0 = unknown
   const nameOf = c => [c.brand, c.name].filter(Boolean).join(" ");
   const listText = v => (Array.isArray(v) ? v.join(", ") : v) || "";
-  const missing = c => h("span", { class: "cg-missing" }, researched(c) ? "Not found" : "Not researched yet");
+  const missing = c => h("span", { class: "cg-missing" }, researched(c) ? "Not found" : infoOf(c).status === "unidentified" ? "Unknown" : "Not researched yet");
 
   /* ── photos: private, so they are read with the key and kept on this phone ── */
   const urls = new Map();
@@ -168,10 +168,12 @@ window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, no
 
         h("section", { class: "cg-sec cg-mine" }, h("h3", null, h("span", { class: "cg-num" }, 2), "My personal review"),
           c.review && c.review.text ? h("blockquote", null, c.review.text) : h("p", { class: "cg-missing" }, "You haven't written a review for this one."),
+          c.review && c.review.price_note ? h("p", { class: "cg-price" }, h("span", null, "Price I noted"), " ", h("strong", null, c.review.price_note)) : null,
           h("p", { class: "cg-sign" }, ["My own words", c.smoked_on && `smoked ${new Date(c.smoked_on + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`].filter(Boolean).join(" · ")),
           h("button", { class: "btn small", onclick: () => openEditor(c) }, "Edit my entry")),
 
-        h("p", { class: "cg-divider" }, done ? "From here on: online research, not my tasting" : "Online research for this cigar hasn't been done yet"),
+        h("p", { class: "cg-divider" }, done ? "From here on: online research, not my tasting" : i.status === "unidentified" ? "Not identified, so not researched" : "Online research for this cigar hasn't been done yet"),
+        i.id_note ? h("p", { class: "cg-idnote" }, i.id_note) : null,
         ...(!done ? [] : [
           section(3, "Flavor & tasting notes",
             f.main && f.main.length ? [h("h4", null, "Main notes"), tags(f.main)] : para("Main notes"),
@@ -185,7 +187,7 @@ window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, no
           section(5, "Pairing recommendations", pairs.length ? PAIR_GROUPS.flatMap(([title, kinds]) => {
             const g = pairs.filter(p => kinds.includes(p.kind));
             return g.length ? [h("h4", null, title), h("ul", { class: "cg-pairs" }, ...g.map(p => h("li", null, h("span", { "aria-hidden": "true" }, PAIR[p.kind]), h("div", null, h("strong", null, p.name), h("p", null, p.why)))))] : [];
-          }) : para("Pairings")),
+          }) : para("Pairings"), pairs.length && i.pairing_note ? h("p", { class: "muted small" }, i.pairing_note) : null),
           section(6, "Background & interesting facts", para("History", i.history),
             i.facts && i.facts.length ? h("ul", { class: "cg-list" }, ...i.facts.map(x => h("li", null, x))) : null,
             h("h4", null, "Awards"), i.awards && i.awards.length ? h("ul", { class: "cg-list" }, ...i.awards.map(x => h("li", null, x))) : h("p", { class: "cg-missing" }, "None found")),
