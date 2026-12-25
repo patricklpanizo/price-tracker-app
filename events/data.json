@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:52+00:00",
+ "generated_at": "2026-12-25T13:58+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -1855,6 +1855,7 @@
    "url": "https://www.prowine-saopaulo.com",
    "wiki": "en:ProWein",
    "commons": "\"ProWine\" São Paulo",
+   "photos_stale": true,
    "photos": [],
    "ics": "events/ics/prowine-sp.ics"
   },
@@ -4253,11 +4254,10 @@
    ],
    "url": "https://www.weareboma.com.br",
    "commons": [
-    "\"Pedreira Paulo Leminski\"",
-    "\"WhoMadeWho\" band",
-    "\"Joseph Capriati\""
+    "\"Pedreira Paulo Leminski\""
    ],
-   "photo_caption": "The venue and artists from the line-up",
+   "photo_caption": "Pedreira Paulo Leminski, where the party takes place",
+   "photo_skip": "Sheeran|maskavo",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg/1280px-Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4268,14 +4268,6 @@
      "page": "https://commons.wikimedia.org/wiki/File:Pedreira_Paulo_Leminski_-_Curitiba_PR_(5517408663).jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg/1280px-Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1600,
-     "credit": "Isacks1",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg"
-    },
-    {
      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Parque_Pedreira_Paulo_Leminski_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 786,
@@ -4284,20 +4276,28 @@
      "page": "https://commons.wikimedia.org/wiki/File:Parque_Pedreira_Paulo_Leminski_-_panoramio.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/2007maskavo_pedreira3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "w": 1200,
-     "h": 801,
-     "credit": "Pratamaskavo",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2007maskavo_pedreira3.jpg"
-    },
-    {
      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Parque_Pedreira_Paulo_Leminski_-_panoramio_-_enioprado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "w": 1200,
      "h": 780,
      "credit": "enioprado",
      "license": "CC BY-SA 3.0",
      "page": "https://commons.wikimedia.org/wiki/File:Parque_Pedreira_Paulo_Leminski_-_panoramio_-_enioprado.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gar%C3%A7a_branca_pequena_egretta_thula.jpg/1280px-Gar%C3%A7a_branca_pequena_egretta_thula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "Halley Pacheco de Oliveira",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Gar%C3%A7a_branca_pequena_egretta_thula.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Quero_quero_vanellus_chilensis_filhotes.jpg/1280px-Quero_quero_vanellus_chilensis_filhotes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 800,
+     "credit": "Halley Pacheco de Oliveira",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Quero_quero_vanellus_chilensis_filhotes.jpg"
     }
    ],
    "ics": "events/ics/boma-curitiba.ics"
@@ -4404,11 +4404,9 @@
    "url": "https://www.instagram.com/thegridsao/",
    "commons": [
     "\"Kobosil\"",
-    "\"Klangkuenstler\"",
-    "techno party crowd lasers"
+    "\"Klangkuenstler\""
    ],
-   "photo_caption": "DJs and techno nights (not this party)",
-   "photos_stale": true,
+   "photo_caption": "DJs who have played at The Grid",
    "photos": [],
    "ics": "events/ics/the-grid.ics"
   },
@@ -4493,17 +4491,9 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "photos": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1800,
-     "credit": "Dimitri Aless",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
-    },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
@@ -4569,18 +4559,10 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true,
    "photos": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1800,
-     "credit": "Dimitri Aless",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
-    },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
@@ -4646,18 +4628,10 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true,
    "photos": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1800,
-     "credit": "Dimitri Aless",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
-    },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
@@ -4723,18 +4697,10 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true,
    "photos": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1800,
-     "credit": "Dimitri Aless",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
-    },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
@@ -4800,18 +4766,10 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true,
    "photos": [
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1800,
-     "credit": "Dimitri Aless",
-     "license": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
-    },
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
@@ -4877,8 +4835,8 @@
     "\"Pacha\" Ibiza",
     "\"Solomun\" DJ"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
-   "photo_caption": "Pacha Ibiza and Solomun",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
+   "photo_caption": "Pacha Ibiza",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Pacha_Ibiza_Balloon_1.jpg/1280px-Pacha_Ibiza_Balloon_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4905,20 +4863,20 @@
      "page": "https://commons.wikimedia.org/wiki/File:Pacha_Ibiza_Main_Room.jpg"
     },
     {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_1.jpg/1280px-Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Dancer_in_a_cocktail_bowl_at_Pacha_Ibiza.jpg/1280px-Dancer_in_a_cocktail_bowl_at_Pacha_Ibiza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 953,
-     "credit": "Certo Xornal",
+     "h": 900,
+     "credit": "Abir Anwar",
      "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_1.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Dancer_in_a_cocktail_bowl_at_Pacha_Ibiza.jpg"
     },
     {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sneaky_Sound_System_performing_at_Pacha_Ibiza.jpg/1280px-Sneaky_Sound_System_performing_at_Pacha_Ibiza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "w": 1200,
-     "h": 1404,
-     "credit": "Certo Xornal",
+     "h": 900,
+     "credit": "Abir Anwar",
      "license": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_2.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Sneaky_Sound_System_performing_at_Pacha_Ibiza.jpg"
     }
    ],
    "ics": "events/ics/solomun-ibiza.ics"
