@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:58+00:00",
+ "generated_at": "2026-12-25T14:01+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -1855,7 +1855,6 @@
    "url": "https://www.prowine-saopaulo.com",
    "wiki": "en:ProWein",
    "commons": "\"ProWine\" São Paulo",
-   "photos_stale": true,
    "photos": [],
    "ics": "events/ics/prowine-sp.ics"
   },
@@ -4257,7 +4256,7 @@
     "\"Pedreira Paulo Leminski\""
    ],
    "photo_caption": "Pedreira Paulo Leminski, where the party takes place",
-   "photo_skip": "Sheeran|maskavo",
+   "photo_skip": "Sheeran|maskavo|egretta|vanellus|quero_quero|bird|ave_",
    "photos": [
     {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg/1280px-Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4282,22 +4281,6 @@
      "credit": "enioprado",
      "license": "CC BY-SA 3.0",
      "page": "https://commons.wikimedia.org/wiki/File:Parque_Pedreira_Paulo_Leminski_-_panoramio_-_enioprado.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gar%C3%A7a_branca_pequena_egretta_thula.jpg/1280px-Gar%C3%A7a_branca_pequena_egretta_thula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 1800,
-     "credit": "Halley Pacheco de Oliveira",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Gar%C3%A7a_branca_pequena_egretta_thula.jpg"
-    },
-    {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Quero_quero_vanellus_chilensis_filhotes.jpg/1280px-Quero_quero_vanellus_chilensis_filhotes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "w": 1200,
-     "h": 800,
-     "credit": "Halley Pacheco de Oliveira",
-     "license": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Quero_quero_vanellus_chilensis_filhotes.jpg"
     }
    ],
    "ics": "events/ics/boma-curitiba.ics"
