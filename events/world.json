@@ -2076,11 +2076,10 @@
    ],
    "url": "https://www.weareboma.com.br",
    "commons": [
-    "\"Pedreira Paulo Leminski\"",
-    "\"WhoMadeWho\" band",
-    "\"Joseph Capriati\""
+    "\"Pedreira Paulo Leminski\""
    ],
-   "photo_caption": "The venue and artists from the line-up"
+   "photo_caption": "Pedreira Paulo Leminski, where the party takes place",
+   "photo_skip": "Sheeran|maskavo"
   },
   {
    "id": "boma-sao-paulo",
@@ -2141,10 +2140,9 @@
    "url": "https://www.instagram.com/thegridsao/",
    "commons": [
     "\"Kobosil\"",
-    "\"Klangkuenstler\"",
-    "techno party crowd lasers"
+    "\"Klangkuenstler\""
    ],
-   "photo_caption": "DJs and techno nights (not this party)"
+   "photo_caption": "DJs who have played at The Grid"
   },
   {
    "id": "halo-sao-paulo",
@@ -2208,7 +2206,7 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun"
   },
   {
@@ -2241,7 +2239,7 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true
   },
@@ -2275,7 +2273,7 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true
   },
@@ -2309,7 +2307,7 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true
   },
@@ -2343,7 +2341,7 @@
     "\"Solomun\" DJ",
     "\"Solomun\" Mladen"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
    "photo_caption": "Solomun",
    "once": true
   },
@@ -2377,8 +2375,8 @@
     "\"Pacha\" Ibiza",
     "\"Solomun\" DJ"
    ],
-   "photo_skip": "Solomon|Solomun_Dam|museum",
-   "photo_caption": "Pacha Ibiza and Solomun"
+   "photo_skip": "Solomon|Solomun_Dam|museum|Dimitri|Swedish_House",
+   "photo_caption": "Pacha Ibiza"
   },
   {
    "id": "zamna-tulum",
