@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:42+00:00",
+ "generated_at": "2026-12-25T13:52+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -4155,7 +4155,24 @@
    "photo_skip": "vintage_culture_(of|and)|museum",
    "photo_caption": "Vintage Culture, who created DNA",
    "once": true,
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg/1280px-Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 2131,
+     "credit": "Pablo Diego from Pará de Minas, MG, Brazil",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vintage_Culture_-_House_Paradise_2024-04-30_(53693905125).jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Vintage_Culture_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1200,
+     "credit": "Deezrt",
+     "license": "CC BY-SA 2.5",
+     "page": "https://commons.wikimedia.org/wiki/File:Vintage_Culture_in_2026.jpg"
+    }
+   ],
    "ics": "events/ics/dna-camboriu.ics"
   },
   {
@@ -4189,7 +4206,24 @@
    ],
    "photo_skip": "vintage_culture_(of|and)|museum",
    "photo_caption": "Vintage Culture, who created DNA",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg/1280px-Vintage_Culture_-_House_Paradise_2024-04-30_%2853693905125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 2131,
+     "credit": "Pablo Diego from Pará de Minas, MG, Brazil",
+     "license": "CC BY-SA 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vintage_Culture_-_House_Paradise_2024-04-30_(53693905125).jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Vintage_Culture_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1200,
+     "credit": "Deezrt",
+     "license": "CC BY-SA 2.5",
+     "page": "https://commons.wikimedia.org/wiki/File:Vintage_Culture_in_2026.jpg"
+    }
+   ],
    "ics": "events/ics/dna-sao-paulo.ics"
   },
   {
@@ -4224,7 +4258,48 @@
     "\"Joseph Capriati\""
    ],
    "photo_caption": "The venue and artists from the line-up",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg/1280px-Pedreira_Paulo_Leminski_-_Curitiba_PR_%285517408663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 440,
+     "credit": "Gustavo L. Simianer Procat from Curitiba - PR, Brasil",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pedreira_Paulo_Leminski_-_Curitiba_PR_(5517408663).jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg/1280px-Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Isacks1",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_at_Pedreira_Paulo_Leminski.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Parque_Pedreira_Paulo_Leminski_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 786,
+     "credit": "enioprado",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Parque_Pedreira_Paulo_Leminski_-_panoramio.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/2007maskavo_pedreira3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 801,
+     "credit": "Pratamaskavo",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2007maskavo_pedreira3.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Parque_Pedreira_Paulo_Leminski_-_panoramio_-_enioprado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 780,
+     "credit": "enioprado",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Parque_Pedreira_Paulo_Leminski_-_panoramio_-_enioprado.jpg"
+    }
+   ],
    "ics": "events/ics/boma-curitiba.ics"
   },
   {
@@ -4258,7 +4333,48 @@
     "\"WhoMadeWho\""
    ],
    "photo_caption": "WhoMadeWho, curators of the 2026 edition",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/WhoMadeWho_Rocken_am_Brocken_2015_06.jpg/1280px-WhoMadeWho_Rocken_am_Brocken_2015_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "S. Bollmann",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:WhoMadeWho_Rocken_am_Brocken_2015_06.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/WhoMadeWho%2C_Kosmonaut_09.jpg/1280px-WhoMadeWho%2C_Kosmonaut_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 782,
+     "credit": "Florian Koppe",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:WhoMadeWho,_Kosmonaut_09.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Who_Made_Who%2C_Kosmonaut_17.jpg/1280px-Who_Made_Who%2C_Kosmonaut_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 782,
+     "credit": "Sophie Rudolph",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Who_Made_Who,_Kosmonaut_17.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Who_Made_Who%2C_Kosmonaut_14.jpg/1280px-Who_Made_Who%2C_Kosmonaut_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 825,
+     "credit": "Sophie Rudolph",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Who_Made_Who,_Kosmonaut_14.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Who_Made_Who%2C_Kosmonaut_12.jpg/1280px-Who_Made_Who%2C_Kosmonaut_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 848,
+     "credit": "Sophie Rudolph",
+     "license": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Who_Made_Who,_Kosmonaut_12.jpg"
+    }
+   ],
    "ics": "events/ics/boma-sao-paulo.ics"
   },
   {
@@ -4292,6 +4408,7 @@
     "techno party crowd lasers"
    ],
    "photo_caption": "DJs and techno nights (not this party)",
+   "photos_stale": true,
    "photos": [],
    "ics": "events/ics/the-grid.ics"
   },
@@ -4327,7 +4444,24 @@
    ],
    "photo_skip": "election|politic|party_logo|vote",
    "photo_caption": "Members of HALŌ",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/DubVision_%40_Surf_Worldcup_Podersdorf_2013.jpg/1280px-DubVision_%40_Surf_Worldcup_Podersdorf_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 644,
+     "credit": "Sebastian Judtmann",
+     "license": "CC BY 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:DubVision_@_Surf_Worldcup_Podersdorf_2013.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Matisse_%26_Sadko_live_%40_Novouralsk_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 790,
+     "credit": "Rafael Gadelshin",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Matisse_%26_Sadko_live_@_Novouralsk_2014.jpg"
+    }
+   ],
    "ics": "events/ics/halo-sao-paulo.ics"
   },
   {
@@ -4361,7 +4495,48 @@
    ],
    "photo_skip": "Solomon|Solomun_Dam|museum",
    "photo_caption": "Solomun",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "Dimitri Aless",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_2.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Solumun_Sarajevo_3.jpg/1280px-Solumun_Sarajevo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_3.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Solumun_Sarajevo_4.jpg/1280px-Solumun_Sarajevo_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_4.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Solumun_Sarajevo_1.jpg/1280px-Solumun_Sarajevo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_1.jpg"
+    }
+   ],
    "ics": "events/ics/solomun-brasil.ics"
   },
   {
@@ -4397,7 +4572,48 @@
    "photo_skip": "Solomon|Solomun_Dam|museum",
    "photo_caption": "Solomun",
    "once": true,
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "Dimitri Aless",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_2.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Solumun_Sarajevo_3.jpg/1280px-Solumun_Sarajevo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_3.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Solumun_Sarajevo_4.jpg/1280px-Solumun_Sarajevo_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_4.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Solumun_Sarajevo_1.jpg/1280px-Solumun_Sarajevo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_1.jpg"
+    }
+   ],
    "ics": "events/ics/solomun-punta.ics"
   },
   {
@@ -4433,7 +4649,48 @@
    "photo_skip": "Solomon|Solomun_Dam|museum",
    "photo_caption": "Solomun",
    "once": true,
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "Dimitri Aless",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_2.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Solumun_Sarajevo_3.jpg/1280px-Solumun_Sarajevo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_3.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Solumun_Sarajevo_4.jpg/1280px-Solumun_Sarajevo_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_4.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Solumun_Sarajevo_1.jpg/1280px-Solumun_Sarajevo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_1.jpg"
+    }
+   ],
    "ics": "events/ics/solomun-mendoza.ics"
   },
   {
@@ -4469,7 +4726,48 @@
    "photo_skip": "Solomon|Solomun_Dam|museum",
    "photo_caption": "Solomun",
    "once": true,
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "Dimitri Aless",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_2.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Solumun_Sarajevo_3.jpg/1280px-Solumun_Sarajevo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_3.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Solumun_Sarajevo_4.jpg/1280px-Solumun_Sarajevo_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_4.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Solumun_Sarajevo_1.jpg/1280px-Solumun_Sarajevo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_1.jpg"
+    }
+   ],
    "ics": "events/ics/solomun-mar-del-plata.ics"
   },
   {
@@ -4505,7 +4803,48 @@
    "photo_skip": "Solomon|Solomun_Dam|museum",
    "photo_caption": "Solomun",
    "once": true,
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dimitri_Aless.jpg/1280px-Dimitri_Aless.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1800,
+     "credit": "Dimitri Aless",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Aless.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Solumun_Sarajevo_2.jpg/1280px-Solumun_Sarajevo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_2.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Solumun_Sarajevo_3.jpg/1280px-Solumun_Sarajevo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_3.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Solumun_Sarajevo_4.jpg/1280px-Solumun_Sarajevo_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 1600,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_4.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Solumun_Sarajevo_1.jpg/1280px-Solumun_Sarajevo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "Smooth O",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Solumun_Sarajevo_1.jpg"
+    }
+   ],
    "ics": "events/ics/solomun-tulum.ics"
   },
   {
@@ -4540,7 +4879,48 @@
    ],
    "photo_skip": "Solomon|Solomun_Dam|museum",
    "photo_caption": "Pacha Ibiza and Solomun",
-   "photos": [],
+   "photos": [
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Pacha_Ibiza_Balloon_1.jpg/1280px-Pacha_Ibiza_Balloon_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 859,
+     "credit": "Jose A.",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pacha_Ibiza_Balloon_1.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pacha_Ibiza_Balloon_2.jpg/1280px-Pacha_Ibiza_Balloon_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 869,
+     "credit": "Jose A.",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pacha_Ibiza_Balloon_2.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pacha_Ibiza_Main_Room.jpg/1280px-Pacha_Ibiza_Main_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 900,
+     "credit": "pravin.premkumar",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Pacha_Ibiza_Main_Room.jpg"
+    },
+    {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_1.jpg/1280px-Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 1200,
+     "h": 953,
+     "credit": "Certo Xornal",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_1.jpg"
+    },
+    {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "w": 1200,
+     "h": 1404,
+     "credit": "Certo Xornal",
+     "license": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Beach_promotion_for_Pacha_Ibiza_Swedish_House_Mafia_Show_2.jpg"
+    }
+   ],
    "ics": "events/ics/solomun-ibiza.ics"
   },
   {
