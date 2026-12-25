@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boma-curitiba-2027-05-29@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:BOMA Curitiba
+LOCATION:Pedreira Paulo Leminski\, Curitiba\, PR
+DESCRIPTION:The São Paulo house and techno party\, running since 2018\, g
+ oes to Curitiba for the first time\, in the old quarry that hosts the cit
+ y's big open-air concerts.\n\nDates confirmed by the organisers.\n\n14:00
+  to 01:00\; tickets through Ingresse\n\nUsually: First edition\n\nhttps:/
+ /www.weareboma.com.br
+URL:https://www.weareboma.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:BOMA Curitiba in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:BOMA Curitiba tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

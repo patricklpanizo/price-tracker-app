@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boma-sao-paulo-2027-08@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:BOMA São Paulo — dates TBA (August 2027)
+LOCATION:Mercado Pago Hall\, Pacaembu (2026)\, São Paulo\, SP
+DESCRIPTION:BOMA's home city. The project started here in 2018 and has tak
+ en over places such as Ibirapuera Park and the Anhangabaú valley. WhoMad
+ eWho curated the 2026 night.\n\nThis edition is uncertain.\n\nNo 2027 dat
+ e announced. The 2026 edition was on 22 August\; August is only a placeho
+ lder\n\nUsually: No fixed date (last held on 22 August 2026)\n\nhttps://w
+ ww.weareboma.com.br
+URL:https://www.weareboma.com.br
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:BOMA São Paulo this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

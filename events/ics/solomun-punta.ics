@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solomun-punta-2026-12-29@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Solomun — Punta del Este
+LOCATION:Open Park\, Punta del Este
+DESCRIPTION:Solomun's summer party on the Uruguayan coast\, two nights bef
+ ore New Year's Eve.\n\nDates confirmed by the organisers.\n\nDates listed
+  on tour calendars\; check the ticket page before travelling\n\nUsually: 
+ One-off date\n\nhttps://solomun.org
+URL:https://solomun.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Solomun — Punta del Este in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Solomun — Punta del Este tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

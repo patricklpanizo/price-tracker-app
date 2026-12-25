@@ -1,7 +1,7 @@
 // Keeps the app itself available offline. Price data is not cached here
 // (the "cigar-photos" cache, for all My Collection photos, belongs to collection.js)
 // (it comes from api.github.com and is kept by the app in localStorage).
-const CACHE = "flights-v19";
+const CACHE = "flights-v20";
 const SHELL = ["./", "index.html", "style.css", "charts.js", "collection.js", "cigars.js",
                "whisky-taste.js", "whisky-map.js", "whiskies.js", "app.js", "manifest.webmanifest",
                "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];

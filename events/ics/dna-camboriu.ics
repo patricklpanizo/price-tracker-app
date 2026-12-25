@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dna-camboriu-2026-12-30@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:DNA Art Car — Camboriú
+LOCATION:Arena Open\, Camboriú\, SC
+DESCRIPTION:Vintage Culture's own party: instead of a normal stage\, the D
+ Js play from giant “art cars” built out of real vehicles. The last st
+ op of the 2026 tour.\n\nDates confirmed by the organisers.\n\nListed from
+  21:00\, with tickets sold through Guichê Web. Last DNA of the year\n\nU
+ sually: One-off date of the 2026 tour\n\nhttps://wegoout.com.br/noticias/
+ dna-art-car-2026
+URL:https://wegoout.com.br/noticias/dna-art-car-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:DNA Art Car — Camboriú in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:DNA Art Car — Camboriú tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

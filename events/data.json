@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:39+00:00",
+ "generated_at": "2026-12-25T13:42+00:00",
  "checked": "2026-12-12",
  "checked_cats": {
   "edm": "2026-12-24"
@@ -4121,6 +4121,427 @@
     }
    ],
    "ics": "events/ics/day-zero-brasil.ics"
+  },
+  {
+   "id": "dna-camboriu",
+   "name": "DNA Art Car — Camboriú",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Camboriú, SC",
+   "cc": "BR",
+   "venue": "Arena Open",
+   "lat": -27.02,
+   "lon": -48.65,
+   "next": {
+    "start": "2026-12-30",
+    "status": "confirmed",
+    "end": "2026-12-30",
+    "note": "Listed from 21:00, with tickets sold through Guichê Web. Last DNA of the year"
+   },
+   "usual": "One-off date of the 2026 tour",
+   "desc": "Vintage Culture's own party: instead of a normal stage, the DJs play from giant “art cars” built out of real vehicles. The last stop of the 2026 tour.",
+   "highlights": [
+    "Vintage Culture as host",
+    "New double-decker bus art car",
+    "Day before New Year's Eve"
+   ],
+   "url": "https://wegoout.com.br/noticias/dna-art-car-2026",
+   "commons": [
+    "\"Vintage Culture\" DJ",
+    "\"Vintage Culture\""
+   ],
+   "photo_skip": "vintage_culture_(of|and)|museum",
+   "photo_caption": "Vintage Culture, who created DNA",
+   "once": true,
+   "photos": [],
+   "ics": "events/ics/dna-camboriu.ics"
+  },
+  {
+   "id": "dna-sao-paulo",
+   "name": "DNA Art Car — São Paulo",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Cotia, SP",
+   "cc": "BR",
+   "venue": "Aeródromo Nascimento (2026)",
+   "lat": -23.6,
+   "lon": -46.92,
+   "next": {
+    "start": "2027-12",
+    "status": "uncertain",
+    "note": "No 2027 date announced. The last São Paulo edition was on 5 December 2026; December is only a placeholder"
+   },
+   "usual": "No fixed date (last held on 5 December 2026)",
+   "desc": "The São Paulo edition of Vintage Culture's DNA: more than eight hours of music at an airfield outside the city, for a reported 20,000 people, with a show of 1,800 drones in 2026.",
+   "highlights": [
+    "Art cars as stages",
+    "1,800 drones in 2026",
+    "About 20,000 people"
+   ],
+   "url": "https://wegoout.com.br/noticias/dna-art-car-2026",
+   "commons": [
+    "\"Vintage Culture\" DJ",
+    "\"Vintage Culture\""
+   ],
+   "photo_skip": "vintage_culture_(of|and)|museum",
+   "photo_caption": "Vintage Culture, who created DNA",
+   "photos": [],
+   "ics": "events/ics/dna-sao-paulo.ics"
+  },
+  {
+   "id": "boma-curitiba",
+   "name": "BOMA Curitiba",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "Curitiba, PR",
+   "cc": "BR",
+   "venue": "Pedreira Paulo Leminski",
+   "lat": -25.385,
+   "lon": -49.277,
+   "next": {
+    "start": "2027-05-29",
+    "status": "confirmed",
+    "end": "2027-05-29",
+    "note": "14:00 to 01:00; tickets through Ingresse"
+   },
+   "usual": "First edition",
+   "desc": "The São Paulo house and techno party, running since 2018, goes to Curitiba for the first time, in the old quarry that hosts the city's big open-air concerts.",
+   "highlights": [
+    "Joseph Capriati",
+    "WhoMadeWho & Jimi Jules",
+    "Eli Iwasa, Halfcab & Viot"
+   ],
+   "url": "https://www.weareboma.com.br",
+   "commons": [
+    "\"Pedreira Paulo Leminski\"",
+    "\"WhoMadeWho\" band",
+    "\"Joseph Capriati\""
+   ],
+   "photo_caption": "The venue and artists from the line-up",
+   "photos": [],
+   "ics": "events/ics/boma-curitiba.ics"
+  },
+  {
+   "id": "boma-sao-paulo",
+   "name": "BOMA São Paulo",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Mercado Pago Hall, Pacaembu (2026)",
+   "lat": -23.547,
+   "lon": -46.665,
+   "since": 2018,
+   "next": {
+    "start": "2027-08",
+    "status": "uncertain",
+    "note": "No 2027 date announced. The 2026 edition was on 22 August; August is only a placeholder"
+   },
+   "usual": "No fixed date (last held on 22 August 2026)",
+   "desc": "BOMA's home city. The project started here in 2018 and has taken over places such as Ibirapuera Park and the Anhangabaú valley. WhoMadeWho curated the 2026 night.",
+   "highlights": [
+    "House and techno",
+    "Different venues each time",
+    "WhoMadeWho & Denis Sulta in 2026"
+   ],
+   "url": "https://www.weareboma.com.br",
+   "commons": [
+    "\"WhoMadeWho\" band",
+    "\"WhoMadeWho\""
+   ],
+   "photo_caption": "WhoMadeWho, curators of the 2026 edition",
+   "photos": [],
+   "ics": "events/ics/boma-sao-paulo.ics"
+  },
+  {
+   "id": "the-grid",
+   "name": "The Grid",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Komplexo Tempo, Mooca (2026)",
+   "lat": -23.567,
+   "lon": -46.593,
+   "next": {
+    "start": "2027-03",
+    "status": "uncertain",
+    "note": "No 2027 date announced. The 2026 editions were on 14 March and 21 November; March is only a placeholder"
+   },
+   "usual": "No fixed date (14 March and 21 November in 2026)",
+   "desc": "São Paulo's hard techno night, by BE ON Entertainment, which brings well-known German labels to Brazil: Kobosil's 44 in March 2026 and UNREAL in November.",
+   "highlights": [
+    "Hard, fast techno",
+    "No separate VIP area",
+    "All night, in a former industrial area"
+   ],
+   "url": "https://www.instagram.com/thegridsao/",
+   "commons": [
+    "\"Kobosil\"",
+    "\"Klangkuenstler\"",
+    "techno party crowd lasers"
+   ],
+   "photo_caption": "DJs and techno nights (not this party)",
+   "photos": [],
+   "ics": "events/ics/the-grid.ics"
+  },
+  {
+   "id": "halo-sao-paulo",
+   "name": "HALŌ — São Paulo",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Komplexo Tempo, Mooca (2026)",
+   "lat": -23.567,
+   "lon": -46.593,
+   "next": {
+    "start": "2027-12",
+    "status": "uncertain",
+    "note": "No 2027 date announced anywhere. The first São Paulo show was on 18 December 2026; December is only a placeholder"
+   },
+   "usual": "No fixed date (first held on 18 December 2026)",
+   "desc": "Third Party, Matisse & Sadko and DubVision playing together as one group: melodic, big-room progressive house. Their first São Paulo night had a three-hour set.",
+   "highlights": [
+    "Three acts, one set",
+    "Progressive house",
+    "Three-hour set in 2026"
+   ],
+   "url": "https://haloofc.com",
+   "commons": [
+    "\"DubVision\"",
+    "\"Matisse & Sadko\"",
+    "\"Third Party\" DJ duo"
+   ],
+   "photo_skip": "election|politic|party_logo|vote",
+   "photo_caption": "Members of HALŌ",
+   "photos": [],
+   "ics": "events/ics/halo-sao-paulo.ics"
+  },
+  {
+   "id": "solomun-brasil",
+   "name": "Solomun in Brazil",
+   "cats": [
+    "edm"
+   ],
+   "br": true,
+   "city": "São Paulo, SP",
+   "cc": "BR",
+   "venue": "Parque Villa-Lobos (2026)",
+   "lat": -23.546,
+   "lon": -46.725,
+   "next": {
+    "start": "2027-11",
+    "status": "uncertain",
+    "note": "No 2027 show in Brazil announced. The last ones were in Curitiba (31 October 2026) and São Paulo (1 November 2026); November is only a placeholder"
+   },
+   "usual": "No fixed date (last held on 1 November 2026)",
+   "desc": "Solomun's Brazilian shows. In 2026 he shared Curitiba's Pedreira with Vintage Culture and played an open-air afternoon in Parque Villa-Lobos the next day.",
+   "highlights": [
+    "Melodic house and techno",
+    "Open air in 2026",
+    "Afternoon start"
+   ],
+   "url": "https://solomun.org",
+   "commons": [
+    "\"Solomun\" DJ",
+    "\"Solomun\" Mladen"
+   ],
+   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_caption": "Solomun",
+   "photos": [],
+   "ics": "events/ics/solomun-brasil.ics"
+  },
+  {
+   "id": "solomun-punta",
+   "name": "Solomun — Punta del Este",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Punta del Este",
+   "cc": "UY",
+   "venue": "Open Park",
+   "lat": -34.93,
+   "lon": -54.93,
+   "next": {
+    "start": "2026-12-29",
+    "status": "confirmed",
+    "end": "2026-12-29",
+    "note": "Dates listed on tour calendars; check the ticket page before travelling"
+   },
+   "usual": "One-off date",
+   "desc": "Solomun's summer party on the Uruguayan coast, two nights before New Year's Eve.",
+   "highlights": [
+    "Open air",
+    "High season in Punta",
+    "A short flight from Brazil"
+   ],
+   "url": "https://solomun.org",
+   "commons": [
+    "\"Solomun\" DJ",
+    "\"Solomun\" Mladen"
+   ],
+   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_caption": "Solomun",
+   "once": true,
+   "photos": [],
+   "ics": "events/ics/solomun-punta.ics"
+  },
+  {
+   "id": "solomun-mendoza",
+   "name": "Solomun — New Year's Eve in Mendoza",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Mendoza",
+   "cc": "AR",
+   "venue": "Teatro Griego Frank Romero Day",
+   "lat": -32.897,
+   "lon": -68.906,
+   "next": {
+    "start": "2026-12-31",
+    "status": "confirmed",
+    "end": "2026-12-31",
+    "note": "Dates listed on tour calendars; check the ticket page before travelling"
+   },
+   "usual": "One-off date",
+   "desc": "Solomun sees in the new year in an open-air Greek theatre at the foot of the Andes, in Argentina's wine capital.",
+   "highlights": [
+    "New Year's Eve",
+    "Open-air hillside theatre",
+    "Wine country"
+   ],
+   "url": "https://solomun.org",
+   "commons": [
+    "\"Solomun\" DJ",
+    "\"Solomun\" Mladen"
+   ],
+   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_caption": "Solomun",
+   "once": true,
+   "photos": [],
+   "ics": "events/ics/solomun-mendoza.ics"
+  },
+  {
+   "id": "solomun-mar-del-plata",
+   "name": "Solomun — Mar del Plata",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Mar del Plata",
+   "cc": "AR",
+   "venue": "Mute, Club de Mar",
+   "lat": -38.1,
+   "lon": -57.55,
+   "next": {
+    "start": "2027-01-02",
+    "status": "confirmed",
+    "end": "2027-01-02",
+    "note": "Dates listed on tour calendars; check the ticket page before travelling"
+   },
+   "usual": "One-off date",
+   "desc": "The last night of Solomun's South American tour, at Mute, a beach club on the Argentine coast.",
+   "highlights": [
+    "Beach club",
+    "End of the South American tour",
+    "Saturday night"
+   ],
+   "url": "https://solomun.org",
+   "commons": [
+    "\"Solomun\" DJ",
+    "\"Solomun\" Mladen"
+   ],
+   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_caption": "Solomun",
+   "once": true,
+   "photos": [],
+   "ics": "events/ics/solomun-mar-del-plata.ics"
+  },
+  {
+   "id": "solomun-tulum",
+   "name": "Solomun — Tulum",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Tulum",
+   "cc": "MX",
+   "venue": "Carretera Tulum–Boca Paila",
+   "lat": 20.14,
+   "lon": -87.46,
+   "next": {
+    "start": "2027-01-07",
+    "status": "confirmed",
+    "end": "2027-01-07",
+    "note": "On Solomun's own tour page; ticket sites name the venue as Tehmplo"
+   },
+   "usual": "One-off date",
+   "desc": "Solomun in Tulum during the January party season, the same week as Day Zero.",
+   "highlights": [
+    "Jungle setting",
+    "Same week as Day Zero",
+    "Thursday night"
+   ],
+   "url": "https://solomun.org",
+   "commons": [
+    "\"Solomun\" DJ",
+    "\"Solomun\" Mladen"
+   ],
+   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_caption": "Solomun",
+   "once": true,
+   "photos": [],
+   "ics": "events/ics/solomun-tulum.ics"
+  },
+  {
+   "id": "solomun-ibiza",
+   "name": "Solomun +1 at Pacha Ibiza — season opening",
+   "cats": [
+    "edm"
+   ],
+   "br": false,
+   "city": "Ibiza",
+   "cc": "ES",
+   "venue": "Pacha Ibiza",
+   "lat": 38.918,
+   "lon": 1.443,
+   "every": "year",
+   "next": {
+    "start": "2027-05",
+    "status": "expected",
+    "note": "2027 dates not announced. The 2026 season ran every Sunday from 31 May to 4 October"
+   },
+   "usual": "Sundays, late May to early October",
+   "desc": "Solomun's Sunday residency at Pacha: one guest each week, and the two of them share the decks all night.",
+   "highlights": [
+    "Every Sunday in summer",
+    "One surprise pairing each week",
+    "Pacha's best-known night"
+   ],
+   "url": "https://pacha.com",
+   "commons": [
+    "\"Pacha\" Ibiza",
+    "\"Solomun\" DJ"
+   ],
+   "photo_skip": "Solomon|Solomun_Dam|museum",
+   "photo_caption": "Pacha Ibiza and Solomun",
+   "photos": [],
+   "ics": "events/ics/solomun-ibiza.ics"
   },
   {
    "id": "zamna-tulum",

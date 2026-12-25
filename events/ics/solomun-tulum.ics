@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solomun-tulum-2027-01-07@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Solomun — Tulum
+LOCATION:Carretera Tulum–Boca Paila\, Tulum
+DESCRIPTION:Solomun in Tulum during the January party season\, the same we
+ ek as Day Zero.\n\nDates confirmed by the organisers.\n\nOn Solomun's own
+  tour page\; ticket sites name the venue as Tehmplo\n\nUsually: One-off d
+ ate\n\nhttps://solomun.org
+URL:https://solomun.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Solomun — Tulum in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Solomun — Tulum tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

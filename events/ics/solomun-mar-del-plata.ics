@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solomun-mar-del-plata-2027-01-02@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Solomun — Mar del Plata
+LOCATION:Mute\, Club de Mar\, Mar del Plata
+DESCRIPTION:The last night of Solomun's South American tour\, at Mute\, a 
+ beach club on the Argentine coast.\n\nDates confirmed by the organisers.\
+ n\nDates listed on tour calendars\; check the ticket page before travelli
+ ng\n\nUsually: One-off date\n\nhttps://solomun.org
+URL:https://solomun.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Solomun — Mar del Plata in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Solomun — Mar del Plata tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

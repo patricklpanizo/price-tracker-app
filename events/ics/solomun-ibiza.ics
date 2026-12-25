@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solomun-ibiza-2027-05@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Solomun +1 at Pacha Ibiza — season opening — dates TBA (May 20
+ 27)
+LOCATION:Pacha Ibiza\, Ibiza
+DESCRIPTION:Solomun's Sunday residency at Pacha: one guest each week\, and
+  the two of them share the decks all night.\n\nExpected dates\, based on 
+ the usual timing — check the official site.\n\n2027 dates not announced
+ . The 2026 season ran every Sunday from 31 May to 4 October\n\nUsually: S
+ undays\, late May to early October\n\nhttps://pacha.com
+URL:https://pacha.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Solomun +1 at Pacha Ibiza — season opening this month — ch
+ eck the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

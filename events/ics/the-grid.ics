@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-grid-2027-03@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:The Grid — dates TBA (March 2027)
+LOCATION:Komplexo Tempo\, Mooca (2026)\, São Paulo\, SP
+DESCRIPTION:São Paulo's hard techno night\, by BE ON Entertainment\, whic
+ h brings well-known German labels to Brazil: Kobosil's 44 in March 2026 a
+ nd UNREAL in November.\n\nThis edition is uncertain.\n\nNo 2027 date anno
+ unced. The 2026 editions were on 14 March and 21 November\; March is only
+  a placeholder\n\nUsually: No fixed date (14 March and 21 November in 202
+ 6)\n\nhttps://www.instagram.com/thegridsao/
+URL:https://www.instagram.com/thegridsao/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:The Grid this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

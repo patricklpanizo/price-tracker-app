@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solomun-mendoza-2026-12-31@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Solomun — New Year's Eve in Mendoza
+LOCATION:Teatro Griego Frank Romero Day\, Mendoza
+DESCRIPTION:Solomun sees in the new year in an open-air Greek theatre at t
+ he foot of the Andes\, in Argentina's wine capital.\n\nDates confirmed by
+  the organisers.\n\nDates listed on tour calendars\; check the ticket pag
+ e before travelling\n\nUsually: One-off date\n\nhttps://solomun.org
+URL:https://solomun.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P30D
+DESCRIPTION:Solomun — New Year's Eve in Mendoza in 30 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Solomun — New Year's Eve in Mendoza tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

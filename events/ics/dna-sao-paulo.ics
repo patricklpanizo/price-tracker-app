@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dna-sao-paulo-2027-12@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:DNA Art Car — São Paulo — dates TBA (December 2027)
+LOCATION:Aeródromo Nascimento (2026)\, Cotia\, SP
+DESCRIPTION:The São Paulo edition of Vintage Culture's DNA: more than eig
+ ht hours of music at an airfield outside the city\, for a reported 20\,00
+ 0 people\, with a show of 1\,800 drones in 2026.\n\nThis edition is uncer
+ tain.\n\nNo 2027 date announced. The last São Paulo edition was on 5 Dec
+ ember 2026\; December is only a placeholder\n\nUsually: No fixed date (la
+ st held on 5 December 2026)\n\nhttps://wegoout.com.br/noticias/dna-art-ca
+ r-2026
+URL:https://wegoout.com.br/noticias/dna-art-car-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:DNA Art Car — São Paulo this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

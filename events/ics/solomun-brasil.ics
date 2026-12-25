@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:solomun-brasil-2027-11@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Solomun in Brazil — dates TBA (November 2027)
+LOCATION:Parque Villa-Lobos (2026)\, São Paulo\, SP
+DESCRIPTION:Solomun's Brazilian shows. In 2026 he shared Curitiba's Pedrei
+ ra with Vintage Culture and played an open-air afternoon in Parque Villa-
+ Lobos the next day.\n\nThis edition is uncertain.\n\nNo 2027 show in Braz
+ il announced. The last ones were in Curitiba (31 October 2026) and São P
+ aulo (1 November 2026)\; November is only a placeholder\n\nUsually: No fi
+ xed date (last held on 1 November 2026)\n\nhttps://solomun.org
+URL:https://solomun.org
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:Solomun in Brazil this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tracker app//World events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:halo-sao-paulo-2027-12@events.tracker-app
+DTSTAMP:20261225T134258Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:HALŌ — São Paulo — dates TBA (December 2027)
+LOCATION:Komplexo Tempo\, Mooca (2026)\, São Paulo\, SP
+DESCRIPTION:Third Party\, Matisse & Sadko and DubVision playing together a
+ s one group: melodic\, big-room progressive house. Their first São Paulo
+  night had a three-hour set.\n\nThis edition is uncertain.\n\nNo 2027 dat
+ e announced anywhere. The first São Paulo show was on 18 December 2026\;
+  December is only a placeholder\n\nUsually: No fixed date (first held on 
+ 18 December 2026)\n\nhttps://haloofc.com
+URL:https://haloofc.com
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT9H
+DESCRIPTION:HALŌ — São Paulo this month — check the dates
+END:VALARM
+END:VEVENT
+END:VCALENDAR
