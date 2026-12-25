@@ -2,9 +2,10 @@
    repository (photos in catalog/photos/). Nothing about a cigar is written here.
    `review` is always the owner's own words; `info` is always online research. */
 "use strict";
-window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, norm, isoToday, saveError, store, getCigars, setCigars }) {
+window.CigarCatalogue = function ({ h, kit, ApiError, flagOf, norm, isoToday, saveError, getCigars, setCigars }) {
   const FILE = "/contents/catalog/cigars.json";
-  const PHOTO_CACHE = "cigar-photos";
+  const { photoUrl, slug } = kit;
+  const change = kit.listFile(FILE, "cigars", setCigars);
   const STRENGTHS = ["Mild", "Medium", "Medium-Full", "Full"];
   const view = { q: "", country: "", strength: "", sort: localStorage.getItem("ft.cigarSort") || "name" };
 
@@ -18,29 +19,7 @@ window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, no
   const listText = v => (Array.isArray(v) ? v.join(", ") : v) || "";
   const missing = c => h("span", { class: "cg-missing" }, researched(c) ? "Not found" : infoOf(c).status === "unidentified" ? "Unknown" : "Not researched yet");
 
-  /* ── photos: private, so they are read with the key and kept on this phone ── */
-  const urls = new Map();
-  function photoUrl(path) {
-    if (!urls.has(path)) urls.set(path, (async () => {
-      const cache = "caches" in window ? await caches.open(PHOTO_CACHE).catch(() => null) : null;
-      const key = `${location.origin}/_cigar/${encodeURIComponent(store.repo)}/${path}`;
-      let res = cache && await cache.match(key);
-      if (!res) {
-        res = await fetch(`https://api.github.com/repos/${store.repo}/contents/${path.split("/").map(encodeURIComponent).join("/")}`, {
-          headers: { Authorization: `Bearer ${store.token}`, Accept: "application/vnd.github.raw+json", "X-GitHub-Api-Version": "2022-11-28" } });
-        if (!res.ok) throw new ApiError(res.status, `GitHub answered ${res.status}`);
-        if (cache) await cache.put(key, res.clone()).catch(() => {});
-      }
-      const type = /\.png$/i.test(path) ? "image/png" : /\.webp$/i.test(path) ? "image/webp" : "image/jpeg";
-      return URL.createObjectURL(new Blob([await res.arrayBuffer()], { type }));
-    })().catch(e => { urls.delete(path); throw e; }));
-    return urls.get(path);
-  }
-  function forgetPhotos() {
-    for (const p of urls.values()) p.then(u => URL.revokeObjectURL(u)).catch(() => {});
-    urls.clear();
-    if ("caches" in window) caches.delete(PHOTO_CACHE).catch(() => {});
-  }
+  /* ── photos ──────────────────────────────────────────────── */
   function photo(c, path, cls) {
     const box = h("div", { class: "cg-photo " + (cls || "") });
     const blank = text => box.replaceChildren(h("div", { class: "cg-nophoto" }, cigarShape(infoOf(c)), h("span", null, text)));
@@ -201,37 +180,6 @@ window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, no
   }
 
   /* ── add / edit (saved to the private repository) ────────── */
-  async function change(edit, message) {
-    for (let attempt = 0; ; attempt++) {
-      let sha, json = { version: 1, cigars: [] };
-      try { const j = JSON.parse(await api(FILE, false)); sha = j.sha; json = JSON.parse(b64dec(j.content)); }
-      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      edit(json.cigars);
-      try {
-        await api(FILE, false, "PUT", { message, content: b64enc(JSON.stringify(json, null, 2) + "\n"), ...(sha ? { sha } : {}) });
-        setCigars(json);
-        return;
-      } catch (e) {
-        if (e instanceof ApiError && (e.status === 409 || e.status === 422) && attempt === 0) continue;  // changed meanwhile
-        throw e;
-      }
-    }
-  }
-  // resized through a canvas, which also drops the location stored inside phone photos
-  async function shrink(file) {
-    const url = URL.createObjectURL(file);
-    try {
-      const img = new Image(); img.src = url; await img.decode();
-      const k = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight));
-      const cv = document.createElement("canvas");
-      cv.width = Math.round(img.naturalWidth * k); cv.height = Math.round(img.naturalHeight * k);
-      cv.getContext("2d").drawImage(img, 0, 0, cv.width, cv.height);
-      return cv.toDataURL("image/jpeg", 0.85).split(",")[1];
-    } catch { throw new Error(`“${file.name}” isn't a picture this phone can open`); }
-    finally { URL.revokeObjectURL(url); }
-  }
-  const slug = s => norm(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "cigar";
-
   function openEditor(c) {
     const dlg = dialog(), editing = !!c;
     const text = (value, attrs) => { const n = h("input", { type: "text", autocomplete: "off", maxlength: "80", ...attrs }); n.value = value || ""; return n; };
@@ -251,14 +199,8 @@ window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, no
       if (!b && !n) { err.textContent = "Write the brand or the name of the cigar."; return; }
       save.disabled = true; save.textContent = "Saving…"; err.textContent = "";
       try {
-        const id = editing ? c.id : `${slug(`${b} ${n}`)}-${Date.now().toString(36)}`;
-        const added = [];
-        for (const [k, file] of [...files.files].entries()) {
-          save.textContent = `Saving picture ${k + 1} of ${files.files.length}…`;
-          const path = `catalog/photos/${id}-${Date.now().toString(36)}${k}.jpg`;
-          await api(`/contents/${path}`, false, "PUT", { message: "App: cigar picture", content: await shrink(file) });
-          added.push(path);
-        }
+        const id = editing ? c.id : `${slug(`${b} ${n}`, "cigar")}-${Date.now().toString(36)}`;
+        const added = await kit.savePhotos(id, files.files, "App: cigar picture", (k, n) => { save.textContent = `Saving picture ${k} of ${n}…`; });
         await change(list => {
           let x = list.find(y => y.id === id);
           if (!x) { x = { id, added: isoToday(), photos: [], info: { status: "pending" } }; list.push(x); }
@@ -284,5 +226,5 @@ window.CigarCatalogue = function ({ h, api, ApiError, b64enc, b64dec, flagOf, no
     dlg.scrollTop = 0;
   }
 
-  return { render, forgetPhotos };
+  return { render };
 };

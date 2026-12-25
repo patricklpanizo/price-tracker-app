@@ -19,10 +19,12 @@
                mode: localStorage.getItem("ft.mode") || "flights", ntnbRange: localStorage.getItem("ft.ntnb") || "1Y",
                wevCat: localStorage.getItem("ft.wevCat") || "all",
                wevWhere: JSON.parse(localStorage.getItem("ft.wevWhere") || '{"br":true,"abroad":true}'), wevPin: null,
-               carsOthers: false, area: localStorage.getItem("ft.area") || "trackers" };
+               carsOthers: false, area: localStorage.getItem("ft.area") || "trackers",
+               collection: localStorage.getItem("ft.collection") || "cigars" };
   const setArea = a => { ui.area = a; localStorage.setItem("ft.area", a); };
-  // a notification can open a tab directly: …/#cars, #events, #debentures, #flights, #cigars
-  const hashMode = () => { const m = location.hash.slice(1); if (["flights", "debentures", "events", "cars"].includes(m)) { ui.mode = m; localStorage.setItem("ft.mode", m); setArea("trackers"); } else if (m === "cigars") setArea("collection"); };
+  const setCollection = c => { ui.collection = c; localStorage.setItem("ft.collection", c); };
+  // a notification can open a tab directly: …/#cars, #events, #debentures, #flights, #cigars, #whiskies
+  const hashMode = () => { const m = location.hash.slice(1); if (["flights", "debentures", "events", "cars"].includes(m)) { ui.mode = m; localStorage.setItem("ft.mode", m); setArea("trackers"); } else if (["cigars", "whiskies"].includes(m)) { setCollection(m); setArea("collection"); } };
   hashMode();
   window.addEventListener("hashchange", () => { hashMode(); if (data) render(); });
   // colour theme per destination (see style.css); unknown cities take the next one in turn
@@ -185,10 +187,10 @@
       let cars = null;  // F-100 watch (data/cars.json, written every morning)
       try { cars = JSON.parse(await api("/contents/data/cars.json")); }
       catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      let cigars = null;  // cigar catalogue (catalog/cigars.json, edited in the app)
-      try { cigars = JSON.parse(await api("/contents/catalog/cigars.json")); }
-      catch (e) { if (!(e instanceof ApiError && e.status === 404)) throw e; }
-      data = { dashboard: dash, prices, btgPrices, content, tripsFile, debentures, cars, cigars, fetchedAt: Date.now() };
+      // My Collection: cigars and whiskies (edited in the app) and the whiskies it can suggest
+      const [cigars, whiskies, whiskyIdeas] = await Promise.all(["cigars", "whiskies", "whisky-ideas"].map(f => api(`/contents/catalog/${f}.json`).then(JSON.parse)
+        .catch(e => { if (e instanceof ApiError && e.status === 404) return null; throw e; })));
+      data = { dashboard: dash, prices, btgPrices, content, tripsFile, debentures, cars, cigars, whiskies, whiskyIdeas, fetchedAt: Date.now() };
       store.cache = data;
       lastFetch = Date.now();
       render();
@@ -843,7 +845,7 @@
     ["trackers", "Trackers", "M4 19V5M4 19h16M8 15l3.5-4 3 2.5L20 7"],
     ["collection", "My Collection", "M4 4h16v5H4zM5.5 9v11h13V9M10 13h4"],
   ];
-  const COLLECTIONS = [["cigars", "🚬", "Cigar Catalogue"]];
+  const COLLECTIONS = [["cigars", "🚬", "Cigar Catalogue"], ["whiskies", "🥃", "Whiskey Catalogue"]];
   function renderBottomNav() {
     $("bottom-nav").hidden = false;
     $("bottom-nav").replaceChildren(...AREAS.map(([key, label, icon]) => h("button", {
@@ -854,9 +856,16 @@
     document.querySelector('meta[name="theme-color"]').content = lounge ? "#17100d" : "#eaf5ff";
     document.documentElement.classList.toggle("lounge", lounge);
   }
-  const cigarCatalogue = window.CigarCatalogue({ h, api, ApiError, b64enc, b64dec, flagOf: cc => flagOf(cc), norm: s => norm(s), isoToday, saveError, store,
+  const kit = window.CollectionKit({ api, ApiError, b64enc, b64dec, norm: s => norm(s), store });
+  const shared = { h, kit, ApiError, flagOf: cc => flagOf(cc), norm: s => norm(s), isoToday, saveError };
+  const cigarCatalogue = window.CigarCatalogue({ ...shared,
     getCigars: () => (data && data.cigars && data.cigars.cigars) || [],
     setCigars: json => { data.cigars = json; store.cache = data; } });
+  const whiskeyCatalogue = window.WhiskeyCatalogue({ ...shared,
+    getWhiskies: () => (data && data.whiskies && data.whiskies.whiskies) || [],
+    getIdeas: () => (data && data.whiskyIdeas && data.whiskyIdeas.ideas) || [],
+    setWhiskies: json => { data.whiskies = json; store.cache = data; } });
+  const collectionNow = () => ({ cigars: cigarCatalogue, whiskies: whiskeyCatalogue }[ui.collection] || cigarCatalogue);
   function renderCollection(offlineNote) {
     $("title").textContent = document.title = "My Collection";
     $("updated").textContent = "Things I have tried and kept notes on";
@@ -865,14 +874,15 @@
     document.body.className = "theme-lounge";
     setBanner(offlineNote ? [offlineNote] : []);
     chartJobs = [];
-    cigarCatalogue.render($("content"), () => { if (ui.area === "collection") render(); });
+    collectionNow().render($("content"), () => { if (ui.area === "collection") render(); });
   }
 
   function renderModes() {
     if (ui.area === "collection") {
       $("modes").hidden = false;
       $("modes").style.gridTemplateColumns = `repeat(${COLLECTIONS.length}, 1fr)`;
-      $("modes").replaceChildren(...COLLECTIONS.map(([, icon, label]) => h("button", { "aria-pressed": "true" }, h("span", { "aria-hidden": "true" }, icon), label)));
+      $("modes").replaceChildren(...COLLECTIONS.map(([key, icon, label]) => h("button", { "aria-pressed": String(ui.collection === key),
+        onclick: () => { if (ui.collection !== key) { setCollection(key); render(); } window.scrollTo({ top: 0 }); } }, h("span", { "aria-hidden": "true" }, icon), label)));
       return;
     }
     $("modes").style.gridTemplateColumns = "";
@@ -1652,7 +1662,7 @@
   }
   $("open-settings").onclick = () => openSettings();
   $("forget").onclick = () => {
-    store.token = ""; localStorage.removeItem("ft.cache"); data = null; cigarCatalogue.forgetPhotos();
+    store.token = ""; localStorage.removeItem("ft.cache"); data = null; kit.forgetPhotos();
     $("settings").close(); renderWelcome();
   };
   $("settings-form").addEventListener("submit", async e => {
