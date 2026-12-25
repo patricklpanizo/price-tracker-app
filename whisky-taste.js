@@ -245,5 +245,5 @@ window.WhiskyTaste = (function () {
     return { established: est, preliminary: pre, note };
   }
 
-  return { FLAVOURS, FAMILIES, TAGS, DIMS, iconOf, familyOf, mentioned, facts, features, wordsOf, spiritOf, isWhiskey, ratingOf, nameOf, ageBand, abvBand, peatBand, BODY, signal, analyse, plain, and };
+  return { FLAVOURS, FAMILIES, TAGS, DIMS, iconOf, familyOf, mentioned, tasted, facts, features, wordsOf, spiritOf, isWhiskey, ratingOf, nameOf, ageBand, abvBand, peatBand, BODY, signal, analyse, plain, and };
 })();

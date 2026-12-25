@@ -8,7 +8,7 @@ window.WhiskeyCatalogue = function ({ h: make, kit, ApiError, flagOf, norm, isoT
   const h = (tag, attrs, ...kids) => make(tag, attrs, ...kids.flat(Infinity));   // groups inside groups are fine
   const T = window.WhiskyTaste, FILE = "/contents/catalog/whiskies.json";
   const change = kit.listFile(FILE, "whiskies", setWhiskies);
-  const PAGES = [["catalogue", "Catalogue"], ["ranking", "Ranking"], ["taste", "My taste"], ["next", "Try next"]];
+  const PAGES = [["catalogue", "Catalogue"], ["map", "Map"], ["ranking", "Ranking"], ["taste", "My taste"], ["next", "Try next"]];
   const CATEGORIES = ["Single Malt", "Blended Malt", "Blended Scotch", "Blended Whisky", "Single Grain", "Single Pot Still", "Blended Irish", "Bourbon", "Tennessee", "Rye", "Canadian"];
   const SPIRITS = { whiskey: ["Whiskey", "whiskey", "whiskies"], cognac: ["Cognac", "cognac", "cognacs"], rum: ["Rum", "rum", "rums"], calvados: ["Calvados", "calvados", "calvados"], other: ["Other", "other bottle", "other bottles"] };
   const OTHER_CATEGORIES = { cognac: ["VS Cognac", "VSOP Cognac", "XO Cognac", "Extra Cognac"], calvados: ["Calvados"], rum: ["Aged Rum", "Solera Rum", "Overproof Rum", "Blended Rum", "Single Estate Rum", "White Rum", "Agricole Rum", "Cachaça"], other: ["Brandy", "Armagnac", "Tequila", "Mezcal"] };
@@ -232,18 +232,28 @@ window.WhiskeyCatalogue = function ({ h: make, kit, ApiError, flagOf, norm, isoT
     return out;
   }
 
+  /* ── map of Scotland (whisky-map.js) ─────────────────────── */
+  const scotland = window.WhiskyMap({ h, norm, T, many, getIdeas, openWhiskey: id => openWhiskey(id), photo });
+  function mapButton(w) {   // only for a Scottish whiskey whose distillery is on the map
+    if (!isWhiskey(w) || F(w).cc !== "GB-SCT") return null;
+    const slot = h("div", { class: "wm-goto" });
+    scotland.load().then(() => { const d = scotland.find(w); if (d) slot.append(h("button", { type: "button", class: "btn small", onclick: () => { dialog().close(); scotland.show(d); view.page = "map"; localStorage.setItem("ft.wkPage", "map"); refreshView(); scrollTo(0, 0); } }, "See it on the map")); }).catch(() => {});
+    return slot;
+  }
+
   /* ── the page ────────────────────────────────────────────── */
   function render(container, rerender) {
     refreshView = rerender;
     const all = getWhiskies(), active = document.activeElement, typing = active && active.id === "wk-search" ? active.selectionStart : null;
     if (!PAGES.some(p => p[0] === view.page)) view.page = "catalogue";
     const go = p => { view.page = p; view.open = ""; localStorage.setItem("ft.wkPage", p); refreshView(); };
-    const HEAD = { catalogue: ["Tasting journal", "Bottles I have tasted"], ranking: ["My ratings", "Favorites ranking"], taste: ["From my reviews and ratings only", "My Whiskey Preferences"], next: ["Recommendations", "What to try next"] }[view.page];
+    const HEAD = { catalogue: ["Tasting journal", "Bottles I have tasted"], ranking: ["My ratings", "Favorites ranking"], taste: ["From my reviews and ratings only", "My Whiskey Preferences"], next: ["Recommendations", "What to try next"], map: ["Where they come from", "Whisky map of Scotland"] }[view.page];
     const countries = new Set(all.map(w => F(w).country).filter(Boolean)).size, rated = all.filter(w => ratingOf(w) != null).length;
     const out = [h("nav", { class: "wk-pages", "aria-label": "Whiskey Catalogue" }, ...PAGES.map(([k, l]) => h("button", { type: "button", "aria-current": view.page === k ? "page" : null, onclick: () => go(k) }, l))),
       h("section", { class: "cg-hero" }, h("p", { class: "cg-kicker" }, HEAD[0]), h("h2", null, HEAD[1]),
         view.page === "catalogue" ? [h("p", { class: "cg-stats" }, all.length ? `${countText(all)}${countries ? ` · ${countries} ${countries === 1 ? "country" : "countries"}` : ""} · ${rated} rated` : "Your impressions, your photos, and the story of each bottle."), h("button", { class: "btn primary", onclick: () => openEditor() }, "Add a bottle")] : null)];
     if (view.page === "next") out.push(...next(all));
+    else if (view.page === "map") out.push(scotland.render(all));
     else if (!all.length) out.push(h("div", { class: "card cg-empty" }, bottle(), h("h2", null, "The shelf is empty"), h("p", { class: "muted" }, view.page === "catalogue" ? "Add your first bottle with a photo, your own review and a rating. Everything you save stays in your private repository." : "This fills itself as you add whiskies and rate them.")));
     else if (view.page === "taste" && !all.some(isWhiskey)) out.push(others(all));
     else out.push(...{ catalogue, ranking, taste }[view.page](all));
@@ -286,7 +296,7 @@ window.WhiskeyCatalogue = function ({ h: make, kit, ApiError, flagOf, norm, isoT
         h("header", { class: "cg-head wk-head" }, h("div", null, w.brand ? h("p", { class: "cg-brand" }, w.brand) : null, h("h2", null, w.name || w.brand), h("p", { class: "cg-line" }, [place(f), f.category, ageText(f), f.abv != null && `${num(f.abv)}%`].filter(Boolean).join(" · "))), rating != null ? medal(rating) : null),
 
         section("Overview", h("dl", { class: "cg-facts" }, fact("Distillery or producer", f.distillery || i.producer), fact("Country", f.country && `${flag(f.cc)} ${f.country}`), fact("Region", f.region), fact("Category", f.category), fact("Age", ageText(f)), fact("Alcohol (ABV)", f.abv != null && `${num(f.abv)}%`),
-          fact("Bottle size", i.bottle_ml && `${i.bottle_ml / 10} cl`), fact("Price", i.price), fact("Availability", i.availability)), i.release ? h("p", { class: "cg-idnote" }, h("strong", null, "This exact release: "), i.release) : null),
+          fact("Bottle size", i.bottle_ml && `${i.bottle_ml / 10} cl`), fact("Price", i.price), fact("Availability", i.availability)), i.release ? h("p", { class: "cg-idnote" }, h("strong", null, "This exact release: "), i.release) : null, mapButton(w)),
 
         (n++, h("section", { class: "cg-sec cg-mine" }, h("h3", null, h("span", { class: "cg-num" }, n), "My personal review"),
           r.text ? h("blockquote", null, r.text) : h("p", { class: "cg-missing" }, "You haven't written a review for this one."),

@@ -865,7 +865,7 @@ html.lounge { background: #17100d; }
 /* ── Whiskey Catalogue (reuses the lounge and .cg-* pieces) ─ */
 .wk { --up: #c08c2a; --down: #b0455f; --rail: rgba(233, 214, 180, 0.09); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.wk-pages { display: grid; grid-template-columns: repeat(4, auto); gap: 2px; border-bottom: 1px solid var(--border); margin: 2px 0 6px; }
+.wk-pages { display: grid; grid-template-columns: repeat(5, auto); gap: 2px; border-bottom: 1px solid var(--border); margin: 2px 0 6px; }
 .wk-pages button { border: 0; background: none; color: var(--ink-2); min-height: 44px; padding: 0 2px; font: 600 14px/1 inherit; font-family: inherit; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
 .wk-pages button[aria-current] { color: var(--ink); border-color: var(--gold); }
 .wk :is(button, summary, select, input):focus-visible, .cigar-dialog :is(button, summary):focus-visible { outline: 2px solid var(--series); outline-offset: 2px; }
@@ -945,3 +945,25 @@ html.lounge { background: #17100d; }
 .wk-moods { border: 0; padding: 0; margin: 14px 0; min-width: 0; } .wk-moods legend { padding: 0; font-size: 14px; } .wk-moods .hint { margin: 2px 0 9px; font-size: 13px; color: var(--ink-2); } .wk-moods > div { display: flex; flex-wrap: wrap; gap: 6px; } .wk-moods .yes { background: var(--gold); color: #21150d; border-color: transparent; font-weight: 700; } .wk-moods .no { background: #7d2c40; border-color: transparent; font-weight: 700; }
 .wk-label-facts { margin: 6px 0 12px; } .wk-label-facts summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--series-strong); font-weight: 600; }
 @media (max-width: 380px) { .wk-div li { grid-template-columns: minmax(0, 1fr) 76px 44px; } .wk-div .wk-conf { display: none; } .wk-level { grid-template-columns: 96px 1fr 92px; gap: 8px; } .wk-tiles { grid-template-columns: 1fr 1fr; } .wk-profile > div { grid-template-columns: 1fr auto; } .wk-profile dt { grid-column: 1 / -1; } .wk-rank { gap: 9px; } .wk-pages button { font-size: 13px; } }
+
+/* ── whisky map of Scotland (whisky-map.js) ─────────────────── */
+.wm-frame { position: relative; margin: 12px 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--border); background: #0d161c; }
+.wm { display: block; width: min(100%, 82vh * 360 / 530); margin: 0 auto; scroll-margin: 90px 0 110px; aspect-ratio: 360 / 530; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } .wm.zoomed { cursor: grab; }
+.wm-region { fill: var(--c); fill-opacity: 0.3; stroke: var(--c); stroke-width: 1.3px; vector-effect: non-scaling-stroke; stroke-linejoin: round; cursor: pointer; transition: fill-opacity 0.2s; }
+.wm-region.on { fill-opacity: 0.45; stroke-width: 1.7px; } .wm-region.off { fill-opacity: 0.1; stroke-opacity: 0.45; }
+.wm.zoomed .wm-region { fill-opacity: 0.17; } .wm.zoomed .wm-region.on { fill-opacity: 0.22; } .wm.zoomed .wm-region.off { fill-opacity: 0.06; }
+.wm-rivers path { fill: none; stroke: #6fa3bd; stroke-opacity: 0.75; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; } .wm-rivers .a { stroke-width: 1.4px; } .wm-rivers .b { stroke-width: 0.8px; } .wm-rivers .c { stroke-width: 0.45px; }
+.wm.zoomed .wm-rivers .a { stroke-width: 2.6px; } .wm.zoomed .wm-rivers .b { stroke-width: 1.6px; } .wm.zoomed .wm-rivers .c { stroke-width: 1px; }
+.wm text { font: 500 11.5px/1 Inter, system-ui, sans-serif; fill: #f3e7d3; paint-order: stroke; stroke: rgba(12, 14, 16, 0.85); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.wm .wm-regionname text { font: 600 16px/1 var(--serif); fill: #fff5e2; stroke-width: 4px; }
+.wm .wm-name.mine text { font-weight: 700; font-size: 13px; fill: #ffd98a; } .wm .wm-town text { font-size: 10.5px; fill: #cfd6d8; font-style: italic; } .wm-town rect { fill: #cfd6d8; stroke: #11181c; } .wm-town { pointer-events: none; }
+.wm-other { cursor: pointer; } .wm-other .ball { fill: #f3e7d3; stroke: #1b120c; stroke-width: 1px; } .wm-other.on .ball { fill: #fff; stroke: var(--gold); stroke-width: 3px; }
+.wm-pin { cursor: pointer; outline: none; } .wm-pin path, .wm-pin .ball { fill: #e6b450; stroke: #2a190d; stroke-width: 1.6px; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.5)); } .wm-pin text { font-weight: 800; font-size: 13px; fill: #21150d; stroke: none; } .wm-pin.many text { font-size: 14px; }
+.wm-pin.on path { fill: #fff1cf; stroke: #7d2233; stroke-width: 2.6px; } .wm-pin:focus-visible path, .wm-pin:focus-visible .ball { stroke: #fff; stroke-width: 3px; }
+.wm-zoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 8px; } .wm-zoom button { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border); background: rgba(33, 21, 13, 0.88); color: var(--ink); font: 600 22px/1 inherit; font-size: 22px; cursor: pointer; } .wm-zoom .all { font-size: 14px; } .wm-zoom button:disabled { opacity: 0.4; } .wm-zoom [hidden] { display: none; }
+.wm-dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 7px; flex: none; } .wm-chips button { display: inline-flex; align-items: center; } .wm-chips small { margin-left: 6px; opacity: 0.75; }
+.wm-panel { min-height: 96px; } .wm-panel h3 { display: flex; align-items: center; margin: 0; font: 600 21px/1.2 var(--serif); } .wm-panel header p { margin: 3px 0 8px; }
+.wm-panel ul, .wm-list ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
+.wm-bottle { display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center; width: 100%; padding: 6px 0; min-height: 56px; background: none; border: 0; color: var(--ink); font: inherit; text-align: left; cursor: pointer; } .wm-bottle strong { display: block; font: 600 16px/1.25 var(--serif); } .wm-bottle small { color: var(--ink-2); font-size: 13.5px; } .wm-bottle b { color: var(--gold); font: 700 18px/1 var(--serif); }
+.wm-bottle .cg-photo { width: 44px; height: 52px; border-radius: 8px; overflow: hidden; }
+.wm-list h4 { display: flex; align-items: center; margin: 16px 0 0; font: 600 17px/1.3 var(--serif); } .wm-list h4 small { margin-left: 8px; color: var(--ink-2); font: 400 14px/1 inherit; font-size: 14px; } .wm-goto { margin-top: 12px; } .wm-credit { margin-top: 20px; }
